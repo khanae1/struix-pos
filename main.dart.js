@@ -51768,8 +51768,8 @@ bap:function bap(){},
 baq:function baq(){},
 cu0(a){var s
 if(a<1600)return 0
-s=(a-1720)/2
-return s<48?48:s},
+s=(a-1380)/2
+return s<84?84:s},
 azl(a){if(a>=1440)return 84
 if(a>=1040)return 76
 if(a>=640)return 40
