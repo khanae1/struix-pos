@@ -447,7 +447,7 @@ cG6(a){var s,r,q=a.graphemeLayoutBounds,p=B.c.hx(q,t.i)
 q=p.a
 s=J.D(q)
 r=p.$ti.y[1]
-return new A.v_(new A.ac(r.a(s.h(q,0)),r.a(s.h(q,1)),r.a(s.h(q,2)),r.a(s.h(q,3))),new A.dv(J.bR(a.graphemeClusterTextRange.start),J.bR(a.graphemeClusterTextRange.end)),B.xI[J.bR(a.dir.value)])},
+return new A.v_(new A.ac(r.a(s.h(q,0)),r.a(s.h(q,1)),r.a(s.h(q,2)),r.a(s.h(q,3))),new A.dv(J.bR(a.graphemeClusterTextRange.start),J.bR(a.graphemeClusterTextRange.end)),B.xJ[J.bR(a.dir.value)])},
 cYh(a){var s,r,q,p,o=a.unresolvedCodepoints()
 o=t.Ly.b(o)?o:new A.cQ(o,A.a0(o).i("cQ<1,J>"))
 s=J.D(o)
@@ -468,7 +468,7 @@ break
 default:s=null}s=A.K(s,t.N)
 return s},
 d1v(){var s=A.hB().b,r=s==null?null:s.canvasKitVariant
-s=A.d5o(A.cTo(B.akp,r==null?"auto":r))
+s=A.d5o(A.cTo(B.ako,r==null?"auto":r))
 return new A.a_(s,new A.coZ(),A.a0(s).i("a_<1,i>"))},
 d4h(a,b){return b+a},
 az4(){var s=0,r=A.p(t.m),q,p,o,n
@@ -540,7 +540,7 @@ return $.cr.bJ().ColorFilter.MakeMatrix(A.cRD(p))
 case 2:return $.cr.bJ().ColorFilter.MakeLinearToSRGBGamma()
 case 3:return $.cr.bJ().ColorFilter.MakeSRGBToLinearGamma()}},
 cRD(a){var s,r=new Float32Array(20)
-for(s=0;s<20;++s)if(B.c.t(B.agy,s))r[s]=a[s]/255
+for(s=0;s<20;++s)if(B.c.t(B.agx,s))r[s]=a[s]/255
 else r[s]=a[s]
 return r},
 cFw(a,b,c){var s=new v.G.window.flutterCanvasKit.Font(c),r=A.l9(A.a([0],t.t))
@@ -1016,7 +1016,7 @@ break
 case 1:return A.n(q,r)}})
 return A.o($async$crV,r)},
 d4Z(a){var s,r,q,p,o,n,m
-A:for(s=a.length,r=0;r<6;++r){q=B.agA[r]
+A:for(s=a.length,r=0;r<6;++r){q=B.agz[r]
 p=q.c
 o=p.length
 if(s<o)continue A
@@ -1240,11 +1240,11 @@ o.aLF()
 return o},
 cTl(a){return new A.aIh($.aV,a)},
 cvu(){var s,r,q,p,o,n=v.G,m=n.window,l=A.cSP(m.navigator)
-if(l==null||l.length===0)return B.xG
+if(l==null||l.length===0)return B.xH
 s=A.a([],t.ss)
 for(m=l.length,p=0;p<l.length;l.length===m||(0,A.N)(l),++p){r=l[p]
 try{q=new n.Intl.Locale(r)
-J.b9(s,new A.vg(q.language,q.script,q.region))}catch(o){}}if(J.Y(s)===0)return B.xG
+J.b9(s,new A.vg(q.language,q.script,q.region))}catch(o){}}if(J.Y(s)===0)return B.xH
 return s},
 d2n(a,b){var s=a.nn(b),r=A.ij(A.bH(s.b))
 switch(s.a){case"setDevicePixelRatio":$.hl().d=r
@@ -1999,12 +1999,12 @@ return s},
 cyz(a){var s=!1
 if($.cR().geB()===B.dd||$.cR().geB()===B.fB)if(a!=null)s=a===".SF Pro Text"||a===".SF Pro Display"||a===".SF UI Text"||a===".SF UI Display"
 return s},
-cJb(){if(A.cLc())return B.H3
-if($.cR().geB()===B.dd||$.cR().geB()===B.fB)return B.ahR
+cJb(){if(A.cLc())return B.H4
+if($.cR().geB()===B.dd||$.cR().geB()===B.fB)return B.ahQ
 throw A.t(A.aM("Should only be called on Mac or iOS."))},
-d37(){if(A.cLc())return B.H3
+d37(){if(A.cLc())return B.H4
 if($.cR().geB()===B.dd||$.cR().geB()===B.fB)return A.cJb()
-return B.ahK},
+return B.ahJ},
 cKB(a,b){var s,r,q,p,o=new A.dD("")
 A.cKb(a,o)
 if(!A.cyA(a)&&!A.cyz(a)){s=b==null
@@ -15468,8 +15468,8 @@ break
 case 4:s=l.a
 s===$&&A.b()
 s=A.dN(s,200)
-r=A.dN(A.aGS(l,B.H9,B.ahV),24)
-q=A.dN(A.aGS(l,B.H9,B.ale),32)
+r=A.dN(A.aGS(l,B.Ha,B.ahU),24)
+q=A.dN(A.aGS(l,B.Ha,B.ald),32)
 p=A.dN(l.a,10)
 o=A.dN(l.a,12)
 l.d===$&&A.b()
@@ -15479,8 +15479,8 @@ break
 case 5:s=l.a
 s===$&&A.b()
 s=A.dN(A.Ta(s+240),40)
-r=A.dN(A.aGS(l,B.Hb,B.ant),24)
-q=A.dN(A.aGS(l,B.Hb,B.anv),32)
+r=A.dN(A.aGS(l,B.Hc,B.anr),24)
+q=A.dN(A.aGS(l,B.Hc,B.anu),32)
 p=A.dN(l.a+15,8)
 o=A.dN(l.a+15,12)
 l.d===$&&A.b()
@@ -15618,7 +15618,7 @@ am7:function am7(){},
 a9L(a,b){return(A.au(b)-A.au(a))*12+A.aA(b)-A.aA(a)},
 cCv(a,b,c){return B.m.av(A.hW(A.be(a,b,1,0,0,0,0))-1-6,7)},
 Qy(a,b){if(b===2)return B.m.av(a,4)===0&&B.m.av(a,100)!==0||B.m.av(a,400)===0?29:28
-return B.HI[b-1]},
+return B.HJ[b-1]},
 GU:function GU(){},
 RL:function RL(){},
 rC:function rC(a,b){this.a=a
@@ -16820,7 +16820,7 @@ cCV(a,b,c){if(b!=null&&!b.p(0,B.w))return A.rv(b.b_(A.cTc(c)),a)
 return a},
 cTc(a){var s,r,q,p,o,n
 if(a<0)return 0
-for(s=0;r=B.Ha[s],q=r.a,a>=q;){if(a===q||s+1===6)return r.b;++s}p=B.Ha[s-1]
+for(s=0;r=B.Hb[s],q=r.a,a>=q;){if(a===q||s+1===6)return r.b;++s}p=B.Hb[s-1]
 o=p.a
 n=p.b
 return n+(a-o)/(q-o)*(r.b-n)},
@@ -31186,7 +31186,7 @@ t.Dn.a(a)
 s=J.D(a)
 r=s.h(a,0)
 r.toString
-switch(B.agJ[A.eL(r)].a){case 0:s=s.jk(a,1)
+switch(B.agI[A.eL(r)].a){case 0:s=s.jk(a,1)
 r=s[0]
 r.toString
 A.eL(r)
@@ -35313,7 +35313,7 @@ cra:function cra(a){this.a=a},
 cr9:function cr9(a,b){this.a=a
 this.b=b},
 cQW(a){var s,r
-for(s=0;s<8;++s){r=B.H7[s]
+for(s=0;s<8;++s){r=B.H8[s]
 if(r.b===a)return r}return null},
 nn:function nn(a,b,c){this.c=a
 this.a=b
@@ -35439,7 +35439,7 @@ aKY:function aKY(){},
 aMT:function aMT(a,b){this.d=a
 this.w=b},
 cTu(a){var s=new A.aIH(a),r=J.D(a)
-return new A.uT(A.bH(r.h(a,"id")),A.bo(r.h(a,"friendly_name")),B.c.iK(B.ao5,new A.aID(a),new A.aIE()),B.c.iK(B.aka,new A.aIF(a),new A.aIG()),s.$1("created_at"),s.$1("updated_at"))},
+return new A.uT(A.bH(r.h(a,"id")),A.bo(r.h(a,"friendly_name")),B.c.iK(B.ao5,new A.aID(a),new A.aIE()),B.c.iK(B.ak9,new A.aIF(a),new A.aIG()),s.$1("created_at"),s.$1("updated_at"))},
 rM:function rM(a,b){this.a=a
 this.b=b},
 pX:function pX(a,b){this.a=a
@@ -39229,7 +39229,7 @@ if(s!=null)return A.bC("MMM yyyy").am(s)}else{p=A.aR("^\\d{4}-Q[1-4]$",!0,!1)
 if(p.b.test(a)){r=B.b.ae(a,0,4)
 q=A.bB(B.b.bj(a,6),null)
 if(q==null)q=1
-return"Q"+q+" "+r+" ("+B.HE[B.m.Y(q-1,0,3)]+")"}else{p=A.aR("^\\d{4}$",!0,!1)
+return"Q"+q+" "+r+" ("+B.HF[B.m.Y(q-1,0,3)]+")"}else{p=A.aR("^\\d{4}$",!0,!1)
 if(p.b.test(a))return"Year "+a}}}return a},
 d22(a){var s,r,q=A.aR("^\\d{4}-\\d{2}-\\d{2}$",!0,!1)
 if(q.b.test(a)){s=A.ck(a)
@@ -41785,9 +41785,9 @@ if(c===B.fE&&!b)return B.H2
 s=A.be(A.au(d),A.aA(d),A.b3(d),0,0,0,0)
 r=B.m.bk(A.be(A.au(a),A.aA(a),A.b3(a),0,0,0,0).cE(s).a,864e8)+1
 if(r<=1)return B.aiK
-if(r<=13)return B.ai3
-if(r<=62)return B.ai4
-if(r<=180)return B.akC
+if(r<=13)return B.ai2
+if(r<=62)return B.ai3
+if(r<=180)return B.akB
 if(r<=366)return B.ajb
 return B.H2},
 aAX:function aAX(a,b,c,d,e){var _=this
@@ -44499,7 +44499,7 @@ cJH(a){if(a===B.f.cL(a))return B.f.W(a,0)
 return B.b.ej(B.b.ej(B.f.W(a,2),A.aR("0+$",!0,!1),""),A.aR("\\.$",!0,!1),"")},
 mj(a){var s,r,q,p,o
 if(a==null)return 0
-for(s=J.D(a),r=0;r<3;++r){q=s.h(a,B.ani[r])
+for(s=J.D(a),r=0;r<3;++r){q=s.h(a,B.ang[r])
 if(typeof q=="number")return q
 p=q==null?null:J.d(q)
 o=A.bb(p==null?"":p)
@@ -51188,7 +51188,7 @@ return s},
 cZ_(){var s=$.cGE
 if(s!=null&&s.length!==0)return s
 s=t.hD
-s=A.K(new A.dT(new A.a_(B.afa,A.cLO(),t.it),s),s.i("G.E"))
+s=A.K(new A.dT(new A.a_(B.aiD,A.cLO(),t.it),s),s.i("G.E"))
 s.$flags=1
 return s},
 aio(){var s=B.cE
@@ -51298,7 +51298,7 @@ cGH(a,b,c){var s,r,q
 switch(a){case"bug":return B.aDE
 case"payment_order":return B.aDD
 case"unsolvable":return B.aDC}s=c.toLowerCase()+" "+b.toLowerCase()
-for(r=0;r<26;++r){q=B.akM[r]
+for(r=0;r<26;++r){q=B.akL[r]
 if(A.f_(s,q,0))return new A.E_("urgent",'Flagged as urgent because your report mentions "'+q+'".')}return B.aDF},
 Xe(){var s=0,r=A.p(t.y),q,p=2,o=[],n,m,l,k
 var $async$Xe=A.l(function(a,b){if(a===1){o.push(b)
@@ -51869,8 +51869,8 @@ return A.h(s,s,a,s,s,s,s,s,"Inter",s,B.aJ,b,s,s,B.n,s,1.04,!0,s,-0.75,s,s,s,s,s,
 i3(a,b){var s=null
 return A.h(s,s,a,s,s,s,s,s,"Inter",s,B.aJ,b,s,s,B.n,s,1.08,!0,s,-0.35,s,s,s,s,s,s)},
 b5D(a,b,c){var s,r=A.a([],t.W)
-for(s=0;s<7;++s)r.push(B.t.m(B.f.Y(0+c*B.aij[s],0,1)))
-return new A.eS(a,b,B.bQ,r,B.aik,null)},
+for(s=0;s<7;++s)r.push(B.t.m(B.f.Y(0+c*B.aih[s],0,1)))
+return new A.eS(a,b,B.bQ,r,B.aii,null)},
 yZ(a,b){return new A.KS(a,b,null)},
 cuG(a,b,c,d,e,f){return new A.a7E(b,d,c,a,f,e,null)},
 cBa(a,b){return new A.a7K(a,null)},
@@ -53158,7 +53158,7 @@ if(c)s=b?0.17:0.14
 else s=b?0.25:0.2
 if(c)r=b?0.05:0.04
 else r=b?0.08:0.06
-return A.aBY(!1,null,0,new A.eS(B.b9,B.c2,B.bQ,A.a([a.m(s),a.m(r),a.m(0)],t.W),B.akO,null),!0,B.ps)},
+return A.aBY(!1,null,0,new A.eS(B.b9,B.c2,B.bQ,A.a([a.m(s),a.m(r),a.m(0)],t.W),B.akN,null),!0,B.ps)},
 ai_(a,b){var s,r,q,p,o,n=t.ij,m=A.a([],n),l=A.a([],n)
 for(n=a.length,s=b-0.0001,r=b+0.0001,q=0;q<a.length;a.length===n||(0,A.N)(a),++q){p=a[q]
 if(p.p(0,B.bm)){if(m.length!==0&&!B.c.gaz(m).p(0,B.bm))m.push(B.bm)
@@ -53426,7 +53426,7 @@ _.d=c
 _.a=d},
 cLI(a){var s=A.P(a).ax.a===B.H?B.aC:B.aD
 return A.iv(!1,!0,new A.ctH(A.P(a).ax.b,s),a,440,s.d,t.H)},
-cKl(a){switch(a.a){case 0:return B.akW
+cKl(a){switch(a.a){case 0:return B.akV
 case 1:return B.ajO
 case 2:return B.anQ
 case 3:return B.af4
@@ -53878,7 +53878,7 @@ if(s<=r+0.25)return r
 return Math.ceil(s)},
 KU(a,b,c){var s=null
 if(c<=b+0.15)return s
-return A.zb(a,B.xC,s,s,s,s,B.dC,1.2,b)},
+return A.zb(a,B.xD,s,s,s,s,B.dC,1.2,b)},
 w4(a,b,c,d,e,f,g,h,i,j,k,l,m){return new A.DW(c,i,g,b,f,h,m,l,j,k,e,d,a,null)},
 DW:function DW(a,b,c,d,e,f,g,h,i,j,k,l,m,n){var _=this
 _.c=a
@@ -54115,7 +54115,7 @@ return new A.aWa(s)},
 aWa:function aWa(a){this.a=a},
 cFf(a,b){var s=A.a([],t.ej)
 A.Uz(a,1,40,"typeNumber")
-A.cWQ(b,B.afi,"errorCorrectLevel",null)
+A.cWQ(b,B.afh,"errorCorrectLevel",null)
 return new A.aW7(a,b,a*4+17,s)},
 cWE(a,b){var s,r,q,p,o,n,m,l
 for(s=t.t,r=1;r<40;++r){q=A.cFi(r,a)
@@ -56587,7 +56587,7 @@ aL9(a){var s=a/100
 return(s<=0.0031308?s*12.92:1.055*Math.pow(s,0.4166666666666667)-0.055)*255},
 cvO(a){var s=Math.pow(Math.abs(a),0.42)
 return A.Cn(a)*400*s/(s+27.13)},
-cvP(a){var s=A.cw8(a,B.anq),r=A.cvO(s[0]),q=A.cvO(s[1]),p=A.cvO(s[2])
+cvP(a){var s=A.cw8(a,B.ano),r=A.cvO(s[0]),q=A.cvO(s[1]),p=A.cvO(s[2])
 return Math.atan2((r+q-2*p)/9,(11*r+-12*q+p)/11)},
 cU5(a,b){var s,r,q,p,o,n=B.m.av(b,4)<=1?0:100,m=(b&1)===0?0:100
 if(b<4){s=(a-n*0.7152-m*0.0722)/0.2126
@@ -56646,7 +56646,7 @@ j=23*(k+0.305)*l/(a1+11*l*a3+108*l*a2)
 i=j*a3
 h=j*a2
 g=460*k
-f=A.cw8(A.a([A.cvQ((g+451*i+288*h)/1403),A.cvQ((g-891*i-261*h)/1403),A.cvQ((g-220*i-6300*h)/1403)],p),B.afe)
+f=A.cw8(A.a([A.cvQ((g+451*i+288*h)/1403),A.cvQ((g-891*i-261*h)/1403),A.cvQ((g-220*i-6300*h)/1403)],p),B.afd)
 g=f[0]
 if(g<0||f[1]<0||f[2]<0)return 0
 e=f[1]
@@ -56664,7 +56664,7 @@ if(p!==0)return p
 return A.cCd(A.cU2(q,r))},
 cCe(a,b,c){return((a&255)<<16|(b&255)<<8|c&255|4278190080)>>>0},
 cCd(a){return A.cCe(A.aEK(a[0]),A.aEK(a[1]),A.aEK(a[2]))},
-Qd(a){return A.cw8(A.a([A.Qc(B.m.hg(a,16)&255),A.Qc(B.m.hg(a,8)&255),A.Qc(a&255)],t.n),B.agL)},
+Qd(a){return A.cw8(A.a([A.Qc(B.m.hg(a,16)&255),A.Qc(B.m.hg(a,8)&255),A.Qc(a&255)],t.n),B.agK)},
 AX(a){return 100*A.cRR((a+16)/116)},
 cCf(a){return A.AW(a/100)*116-16},
 Qc(a){var s=a/255
@@ -58094,11 +58094,11 @@ acZ(a){var s,r,q,p,o,n,m,l=A.a([],t.Lx)
 for(s=a.a,r=J.D(s),q=a.$ti.y[1],p=0;p<r.gC(s);++p){o=q.a(r.h(s,p))
 n=o.rect
 m=J.bR(o.dir.value)
-l.push(new A.jq(n[0],n[1],n[2],n[3],B.xI[m]))}return l},
+l.push(new A.jq(n[0],n[1],n[2],n[3],B.xJ[m]))}return l},
 fd(a){var s,r,q=this.a
 q===$&&A.b()
 s=q.a.getGlyphPositionAtCoordinate(a.a,a.b)
-r=B.ak7[J.bR(s.affinity.value)]
+r=B.ak6[J.bR(s.affinity.value)]
 return new A.bz(J.bR(s.pos),r)},
 abS(a){var s=this.a
 s===$&&A.b()
@@ -58890,7 +58890,7 @@ beY(a,b,c){var s,r,q,p,o,n,m,l=this.aY7(c.c)
 for(s=l.length,r=A.a0(a).i("a9<1>"),q=r.i("G.E"),p=0;p<s;++p){o=A.K(new A.a9(a,new A.aIS(l[p],b),r),q)
 if(o.length!==0)return B.c.gX(this.ajf(o,b))}n=this.ajf(a,b)
 if(n.length===1)return B.c.gX(n)
-for(p=0;p<7;++p){m=A.cTE(n,new A.aIT(B.air[p]))
+for(p=0;p<7;++p){m=A.cTE(n,new A.aIT(B.aip[p]))
 if(m!=null)return m}return B.c.gX(n)},
 aY7(a){var s,r,q
 if(B.rJ.aJ(0,a)){s=B.rJ.h(0,a)
@@ -60452,7 +60452,7 @@ if(c.b){q=t.f
 b=q.a(J.f(q.a(B.hm.ka(a4)),"data"))
 a=A.bo(J.f(b,"message"))
 if(a!=null&&a.length!==0){a0=A.cw0(b,"assertiveness")
-c.a.auc(a,B.ahL[a0==null?0:a0])}}a1.jc(a5,B.hm.dK(!0))
+c.a.auc(a,B.ahK[a0==null?0:a0])}}a1.jc(a5,B.hm.dK(!0))
 return
 case"flutter/navigation":q=a1.geS().b
 p=t.e8
@@ -66166,7 +66166,7 @@ o=A.eL(r.h(s,"textAlignIndex"))
 n=A.eL(r.h(s,"textDirectionIndex"))
 m=A.h_(r.h(s,"fontWeightIndex"))
 l=m!=null?A.cKU(m):"normal"
-p=new A.b84(new A.aHJ(A.aMR(s,"fontSize"),l,A.bo(r.h(s,"fontFamily")),B.ahx[o],B.xI[n],A.aMR(s,"letterSpacing"),A.aMR(s,"wordSpacing"),A.aMR(s,"lineHeight")))
+p=new A.b84(new A.aHJ(A.aMR(s,"fontSize"),l,A.bo(r.h(s,"fontFamily")),B.ahw[o],B.xJ[n],A.aMR(s,"letterSpacing"),A.aMR(s,"wordSpacing"),A.aMR(s,"lineHeight")))
 break
 case"TextInput.clearClient":p=B.ZD
 break
@@ -72836,7 +72836,7 @@ D(a,b){this.hw(b,0,J.Y(b),!1)},
 hw(a,b,c,d){var s,r,q=J.D(a)
 A.ia(b,c,q.gC(a),null,null)
 for(s=this.a,r=b;r<c;++r)if((q.h(a,r)&4294967168)>>>0!==0){if(r>b)s.hw(a,b,r,!1)
-s.D(0,B.afw)
+s.D(0,B.afv)
 b=r+1}if(b<c)s.hw(a,b,c,!1)}}
 A.c5f.prototype={
 aT(a){this.a.aT(0)},
@@ -73265,7 +73265,7 @@ if(r>255||r<0){if(s>b){q=this.a
 q.toString
 q.D(0,A.kL(a,b,s))}q=this.a
 q.toString
-q.D(0,A.kL(B.agU,0,1))
+q.D(0,A.kL(B.agT,0,1))
 b=s+1}}if(b<c)this.aeS(a,b,c,!1)}}
 A.acV.prototype={
 bx(a){var s,r,q,p,o=A.a([],t.s),n=a.length
@@ -76632,8 +76632,8 @@ a1=B.f.Y((a0-2)/1,0,12)
 a2=B.m.Y(B.f.dv(a1),0,11)
 a3=a1-a2
 r=1-a3
-o=B.HJ[a2]
-l=B.HJ[a2+1]
+o=B.HK[a2]
+l=B.HK[a2+1]
 a4=Math.sqrt(a0)
 a5=(r*o.a+a3*l.a)*Math.sqrt(a0)
 a6=(r*o.b+a3*l.b)*(k/p)
@@ -77879,7 +77879,7 @@ h=r[4]
 g=r[5]
 f=r[6]
 e=r[7]
-for(d=l,q=0;q<64;++q,e=f,f=g,g=h,h=b,i=j,j=k,k=d,d=a){c=(e+(((h>>>6|h<<26)^(h>>>11|h<<21)^(h>>>25|h<<7))>>>0)>>>0)+(((h&g^~h&f)>>>0)+(B.aiD[q]+s[q]>>>0)>>>0)>>>0
+for(d=l,q=0;q<64;++q,e=f,f=g,g=h,h=b,i=j,j=k,k=d,d=a){c=(e+(((h>>>6|h<<26)^(h>>>11|h<<21)^(h>>>25|h<<7))>>>0)>>>0)+(((h&g^~h&f)>>>0)+(B.aiB[q]+s[q]>>>0)>>>0)>>>0
 b=i+c>>>0
 a=c+((((d>>>2|d<<30)^(d>>>13|d<<19)^(d>>>22|d<<10))>>>0)+((d&k^d&j^k&j)>>>0)>>>0)>>>0}r.$flags&2&&A.aW(r)
 r[0]=d+l>>>0
@@ -80932,7 +80932,7 @@ q=j.b.x
 q===$&&A.b()
 p=B.f.dv(8*q)
 for(q=j.e,o=8*q,n=j.f,q=q<1,m=j.c,l=0;l<o;++l){k=B.m.av(l-p,8)
-s.r=m.fh(q?147:B.amS[k]).gv(0)
+s.r=m.fh(q?147:B.amR[k]).gv(0)
 a.ef(n,s)
 r.rotate(45,0,0)}r.restore()},
 e5(a){return a.b!==this.b||!a.c.p(0,this.c)||a.e!==this.e}}
@@ -85888,7 +85888,7 @@ n=o.w
 o=o.cx
 r=q.gb5D()
 q.a.toString
-return new A.Ys(p,n,p,new A.bJd(),p,p,p,p,p,p,B.ar4,p,p,p,B.xM,q.gb67(),o,p,B.aH8,s,p,r,p,p,B.xG,!1,!1,p,p,p,new A.BM(q,t.bT))},
+return new A.Ys(p,n,p,new A.bJd(),p,p,p,p,p,p,B.ar4,p,p,p,B.xM,q.gb67(),o,p,B.aH8,s,p,r,p,p,B.xH,!1,!1,p,p,p,new A.BM(q,t.bT))},
 B(a){var s=this.aQn(a),r=this.a.to,q=this.d
 q===$&&A.b()
 return A.Ds(r,new A.BP(q,s,null))}}
@@ -86278,7 +86278,7 @@ A.LT.prototype={
 S(){return"_CornerId."+this.b}}
 A.wp.prototype={}
 A.IO.prototype={
-ru(){var s,r,q,p=this,o=A.d3_(B.akR,new A.aRB(p,p.b.gbw().ad(0,p.a.gbw()))),n=p.a
+ru(){var s,r,q,p=this,o=A.d3_(B.akQ,new A.aRB(p,p.b.gbw().ad(0,p.a.gbw()))),n=p.a
 n.toString
 s=o.a
 r=p.BH(n,s)
@@ -88625,7 +88625,7 @@ A.c_I.prototype={
 $2(a,b){return this.a.J$.dg(a,this.b)},
 $S:40}
 A.alk.prototype={
-gZQ(){return B.aip},
+gZQ(){return B.ain},
 a6O(a){var s
 switch(a.a){case 0:s=this.d.b
 break
@@ -89902,14 +89902,14 @@ A.a2Y.prototype={
 oI(){return this.cy},
 tl(a){this.aG()},
 mh(a){a.toString
-return B.akD[A.eL(a)]},
+return B.akC[A.eL(a)]},
 mA(){var s=this.y
 return(s==null?A.F(this).i("b1.T").a(s):s).a}}
 A.atk.prototype={
 oI(){return this.cy},
 tl(a){this.aG()},
 mh(a){a.toString
-return B.Hx[A.eL(a)]},
+return B.Hy[A.eL(a)]},
 mA(){var s=this.y
 return(s==null?A.F(this).i("b1.T").a(s):s).a}}
 A.amb.prototype={
@@ -94299,7 +94299,7 @@ r.toString
 a.$1(r)}},
 aSr(a,b,c){var s,r,q,p,o,n,m,l,k,j,i,h=null,g=this.df$,f=g.h(0,B.hg)
 A:{if(f instanceof A.af){f=new A.b0(c.$2(f,a),b.$2(f,a))
-break A}if(f==null){f=B.awA
+break A}if(f==null){f=B.awz
 break A}f=h}s=f.a
 r=h
 q=f.b
@@ -94752,7 +94752,7 @@ A.c_X.prototype={
 $0(){return A.a([],t.q1)},
 $S:843}
 A.amm.prototype={
-gZQ(){return B.aj1},
+gZQ(){return B.aj2},
 a6O(a){var s,r=this
 switch(a.a){case 0:s=r.d.ax
 break
@@ -95573,7 +95573,7 @@ return s.b}}
 A.qU.prototype={
 S(){return"_ListTileSlot."+this.b}}
 A.apj.prototype={
-gZQ(){return B.aku},
+gZQ(){return B.akt},
 a6O(a){var s,r=this
 switch(a.a){case 0:s=r.d
 break
@@ -95901,7 +95901,7 @@ r.f=s.d},
 $S:0}
 A.ad5.prototype={
 B(a){var s=this.c.a3(0,new A.z(0,40.95))
-return A.cFm(A.fE(null,B.a1T,!0),B.u,new A.IK(1,B.amD,new A.aJ(B.WK,B.v)),s,1.25,B.aBs)}}
+return A.cFm(A.fE(null,B.a1T,!0),B.u,new A.IK(1,B.amC,new A.aJ(B.WK,B.v)),s,1.25,B.aBs)}}
 A.Cm.prototype={
 S(){return"MaterialType."+this.b}}
 A.l7.prototype={
@@ -96045,7 +96045,7 @@ ZK(a){return!1},
 l(a){return"DefaultMaterialLocalizations.delegate(en_US)"}}
 A.a9T.prototype={
 aXz(a,b){if(b===2){if(B.m.av(a,4)===0&&B.m.av(a,100)!==0||B.m.av(a,400)===0)return 29
-return 28}return B.HI[b-1]},
+return 28}return B.HJ[b-1]},
 zH(a,b){var s=b?B.Ae:B.ju
 switch(s.a){case 4:return this.LQ(a.gWR()===0?12:a.gWR())
 case 0:return this.a1U(a.a)
@@ -96058,7 +96058,7 @@ a8u(a){return this.a1U(A.aA(a))+"/"+this.a1U(A.b3(a))+"/"+B.b.bh(B.m.l(A.au(a)),
 a8v(a){return B.da[A.aA(a)-1]+" "+A.b3(a)+", "+A.au(a)},
 Wr(a){return B.od[A.hW(a)-1]+", "+B.da[A.aA(a)-1]+" "+A.b3(a)},
 Wq(a){var s=B.rm[A.aA(a)-1]
-return B.H5[A.hW(a)-1]+", "+s+" "+A.b3(a)+", "+A.au(a)},
+return B.H6[A.hW(a)-1]+", "+s+" "+A.b3(a)+", "+A.au(a)},
 Ws(a){var s=B.m.l(A.au(a))
 return B.rm[A.aA(a)-1]+" "+s},
 axA(a){return B.da[A.aA(a)-1]+" "+A.b3(a)},
@@ -103040,7 +103040,7 @@ n=new A.o0(new A.fO(o,l,l,B.b7,l,l,l,l,l,l,b),B.a5,B.aU,n,l,l,l,l,B.br,l,B.cQ)
 n.p9()
 k.push(new A.px(p,p>=12,n,new A.bwA(m,q)))}return k},
 afO(a,b){var s,r,q,p,o,n=this,m=null,l=A.a([],t.sK)
-for(s=t.w,r=0;r<12;++r){q=B.amE[r]
+for(s=t.w,r=0;r<12;++r){q=B.amD[r]
 p=n.e
 p===$&&A.b()
 o=n.c
@@ -103448,11 +103448,11 @@ return r.bwv(s.d.y.a.a)},
 $S:0}
 A.XW.prototype={
 U(){var s=null
-return new A.a4z(new A.bO(s,t.am),new A.vJ(B.hX,A.j0(B.Hx,t.iF),$.an(),t.dX),s,A.y(t.yb,t.M),s,!0,s)}}
+return new A.a4z(new A.bO(s,t.am),new A.vJ(B.hX,A.j0(B.Hy,t.iF),$.an(),t.dX),s,A.y(t.yb,t.M),s,!0,s)}}
 A.a4z.prototype={
 gpJ(){var s,r,q,p=this,o=p.d
 if(o===$){s=p.a.z
-r=A.j0(B.ahz,t.LC)
+r=A.j0(B.ahy,t.LC)
 q=$.an()
 p.d!==$&&A.b4()
 o=p.d=new A.vJ(s,r,q,t.dy)}return o},
@@ -103460,7 +103460,7 @@ gi_(){var s=this.e
 return s===$?this.e=new A.JZ(this.a.c,$.an()):s},
 gv_(){var s,r,q,p=this,o=p.w
 if(o===$){s=p.a.Q
-r=A.j0(B.Hc,t.Md)
+r=A.j0(B.Hd,t.Md)
 q=$.an()
 p.w!==$&&A.b4()
 o=p.w=new A.yv(s,r,q,t.iw)}return o},
@@ -103628,7 +103628,7 @@ return new A.a4D(new A.vJ(B.mV,q,p,t.Ed),new A.yv(s,A.j0(B.Hh,r),p,t.Bv),new A.V
 A.a4D.prototype={
 gv_(){var s,r,q,p=this,o=p.y
 if(o===$){s=p.a.as
-r=A.j0(B.Hc,t.Md)
+r=A.j0(B.Hd,t.Md)
 q=$.an()
 p.y!==$&&A.b4()
 o=p.y=new A.yv(s,r,q,t.iw)}return o},
@@ -111852,9 +111852,9 @@ for(q=q.wQ(k),m=q.length,i=0;i<q.length;q.length===m||(0,A.N)(q),++i){h=q[i]
 j.push(new A.ac(h.a,h.b,h.c,h.d))}A:{if(a0){q=B.avX
 break A}q=l
 g=q
-if(q){q=B.axb
+if(q){q=B.axa
 break A}q=!1===g
-if(q){q=B.awO
+if(q){q=B.awN
 break A}q=a}f=q.a
 e=a
 d=q.b
@@ -118844,7 +118844,7 @@ A.nO.prototype={
 S(){return"ModifierKey."+this.b}}
 A.UB.prototype={
 gbvJ(){var s,r,q=A.y(t.np,t.Dk)
-for(s=0;s<9;++s){r=B.HC[s]
+for(s=0;s<9;++s){r=B.HD[s]
 if(this.bum(r))q.q(0,r,B.m7)}return q}}
 A.vE.prototype={}
 A.aWh.prototype={
@@ -118882,7 +118882,7 @@ i=$.he
 if(i!=null)i.$1(new A.cn(r,q,"services library",j,p,!1))}}return!1},
 bi2(a1){var s,r,q,p,o,n,m,l,k,j,i,h,g=a1.c,f=g.gbvJ(),e=t.v3,d=A.y(e,t.bd),c=A.aH(e),b=this.d,a=A.ds(new A.bK(b,A.F(b).i("bK<1>")),e),a0=a1 instanceof A.yk
 if(a0)a.D(0,g.gph())
-for(s=g.a,r=null,q=0;q<9;++q){p=B.HC[q]
+for(s=g.a,r=null,q=0;q<9;++q){p=B.HD[q]
 o=$.cNi()
 n=o.h(0,new A.hN(p,B.ij))
 if(n==null)continue
@@ -120097,7 +120097,7 @@ h6(a){return this.c.$1(a)}}
 A.azM.prototype={
 ayF(a,b,c){return a.I1(b,c)},
 bu0(a,b,c){if(a.I2(b,c))return new A.b0(!0,a.I1(b,c))
-return B.awU}}
+return B.awT}}
 A.Aa.prototype={
 U(){return new A.YB(A.aH(t.od),new A.aa())},
 ga_(){return this.e}}
@@ -122932,7 +122932,7 @@ q.bM()
 q.cq$.D(0,s.gb7l())
 s.e=q}return q},
 galR(){var s=this.f
-return s===$?this.f=new A.bwQ(1,B.ahu,B.fG):s},
+return s===$?this.f=new A.bwQ(1,B.aht,B.fG):s},
 gjV(){var s=this.z
 s=s==null?null:$.ez().d===s
 return s===!0},
@@ -125536,13 +125536,13 @@ A.M0.prototype={}
 A.amE.prototype={}
 A.aG_.prototype={
 axg(a,b){var s,r,q={},p=a.gqP().gAD().dF(0),o=q.a=q.b=null
-switch(b.a){case 0:o=B.ax9
+switch(b.a){case 0:o=B.ax8
 break
-case 2:o=B.axa
+case 2:o=B.ax9
 break
-case 3:o=B.awT
+case 3:o=B.awS
 break
-case 1:o=B.awV
+case 1:o=B.awU
 break}s=o.a
 q.b=s
 r=o.b
@@ -134550,13 +134550,13 @@ return!1}return!0},
 q9(){this.fr.q9()
 this.a5W()},
 a5W(){var s,r,q,p,o,n,m=this
-switch(m.gfp().a){case 0:s=B.ax2
+switch(m.gfp().a){case 0:s=B.ax1
 break
-case 2:s=B.awX
+case 2:s=B.awW
 break
-case 3:s=B.awS
+case 3:s=B.awR
 break
-case 1:s=B.awQ
+case 1:s=B.awP
 break
 default:s=null}r=s.a
 q=null
@@ -142138,7 +142138,7 @@ p.q(0,"x",B.f.l(r))
 q=b.b
 p.q(0,"y",B.f.l(q))
 p.q(0,"z",B.m.l(s))
-r=B.ala[B.f.av(r+q,3)]
+r=B.al9[B.f.av(r+q,3)]
 p.q(0,"s",r)
 r=c.dx
 r===$&&A.b()
@@ -143935,7 +143935,7 @@ case"USER_UPDATED":s=B.uu
 break
 case"MFA_CHALLENGE_VERIFIED":s=B.B7
 break
-default:s=A.Sj(B.H7,new A.aKQ(n))
+default:s=A.Sj(B.H8,new A.aKQ(n))
 break}r=s
 if(r!=null){q=null
 if(o.h(a,"session")!=null)q=A.W4(o.h(a,"session"))
@@ -144505,7 +144505,7 @@ s=A.c_(a.c,r,"%0D%0A")
 p=p+'; filename="'+A.c_(s,'"',"%22")+'"'
 return p+"\r\n\r\n"},
 aOb(){var s,r=J.acv(51,t.S)
-for(s=0;s<51;++s)r[s]=B.amJ[$.cN9().wn(66)]
+for(s=0;s<51;++s)r[s]=B.amI[$.cN9().wn(66)]
 return"dart-http-boundary-"+A.kL(r,0,null)}}
 A.aT0.prototype={
 $2(a,b){var s=this.a
@@ -147329,7 +147329,7 @@ case 3:p.r=a
 o=p.a.ch
 o===$&&A.b()
 n=o.jy(0,"catalog-version-"+a,B.e9).ms(new A.aEa(p,a,b),B.cR,new A.jn(B.ew,"branch_id",a),"public","catalog_versions")
-for(m=0;m<4;++m){l=B.an3[m]
+for(m=0;m<4;++m){l=B.an1[m]
 n.ms(new A.aEb(p,l,a,b),B.cR,new A.jn(B.ew,"branch_id",a),"public",l)}p.f=n
 n.o2(0)
 A.ak().$1("CATALOG REALTIME: Listening for branch "+a+".")
@@ -149510,7 +149510,7 @@ d4=J.D(d3)
 if(d4.gac(d3)){s=1
 break}a5=t.N
 a6=A.y(a5,t.D)
-for(a7=t.Y,a8=0;a8<5;++a8)a6.q(0,B.H8[a8],A.a([],a7))
+for(a7=t.Y,a8=0;a8<5;++a8)a6.q(0,B.H9[a8],A.a([],a7))
 for(d4=d4.gaE(d3);d4.A();){a9=d4.gO(d4)
 b0=J.D(a9)
 b1=A.bH(b0.h(a9,"table_name"))
@@ -149522,7 +149522,7 @@ a6.h(0,b1).push(a9)}m=A.aH(a5)
 l=A.aH(a5)
 d4=t.P,a9=t.s,b0=n.w,b3=t.a,a8=0
 case 4:if(!(a8<5)){s=6
-break}k=B.H8[a8]
+break}k=B.H9[a8]
 b4=a6.h(0,k)
 if(b4.length===0){s=5
 break}b5=A.a([],a7)
@@ -149982,13 +149982,13 @@ return new A.YD(r,new A.bO(null,t.am),new A.bu(B.at,s),new A.bu(new A.cz("0",B.b
 A.YD.prototype={
 gJL(){switch(this.z){case"weight":return J.nk(B.yd.gcF(B.yd))
 case"volume":return J.nk(B.yg.gcF(B.yg))
-case"pcs":return B.Hy
-case"sachet":return B.HB
+case"pcs":return B.Hz
+case"sachet":return B.HC
 default:return B.aj}},
 gJ7(){switch(this.z){case"weight":return J.nk(B.yf.gcF(B.yf))
 case"volume":return J.nk(B.yc.gcF(B.yc))
-case"pcs":return B.Hy
-case"sachet":return B.HB
+case"pcs":return B.Hz
+case"sachet":return B.HC
 default:return B.aj}},
 J8(){var s,r,q=this,p=q.Q
 if(p==null||q.as==null){q.at=1
@@ -150091,7 +150091,7 @@ o=p.h(0,"low_stock_threshold")
 r.k1=J.d(o==null?0:o)
 r.f.sbN(0,r.fr)
 r.y=r.fx
-r.z=B.c.bS(B.HF,new A.bbh(r))?r.fy:"pcs"
+r.z=B.c.bS(B.HG,new A.bbh(r))?r.fy:"pcs"
 if(B.c.t(r.gJL(),r.go))o=r.go
 else o=r.gJL().length!==0?B.c.gX(r.gJL()):q
 r.Q=o
@@ -150346,7 +150346,7 @@ d=t.O
 p=A.h(f,f,a2,f,f,f,f,f,f,f,f,15,f,f,f,f,f,!0,f,f,f,f,f,f,f,f)
 o=g.xj("Unit Kind*",a1,a4,c,a3)
 n=t.o9
-n=A.K(new A.a_(B.HF,new A.bbz(),n),n.i("ao.E"))
+n=A.K(new A.a_(B.HG,new A.bbz(),n),n.i("ao.E"))
 m=t.N
 p=A.a([A.HE(o,a0,r,n,new A.bd("kind_"+r,d),g.gb94(),p,f,f,m),B.W],i)
 r=g.z
@@ -151179,7 +151179,7 @@ if(a7.cx==="Variants"){k=a7.db==="flavor"
 j=k?"Variants \xb7 Flavors":"Variants \xb7 Sizes"
 k=k?"Add Flavor":"Add Size"
 h=A.a([],q)
-for(g=[B.ax7,B.awW],f=g.length,e=0;e<f;++e){d=g[e]
+for(g=[B.ax6,B.awV],f=g.length,e=0;e<f;++e){d=g[e]
 c=d.a
 b=c==="size"?8:0
 a=a7.db===c?b1.m(0.16):b5
@@ -151190,7 +151190,7 @@ a2=new A.bM(a1,a1,a1,a1)}else a2=a8
 c=c?b1:b7
 h.push(new A.cq(1,B.aw,new A.C(new A.E(0,0,b,12),A.bJ(a8,A.v(B.E,A.c(d.b,a8,a8,a8,a8,a8,new A.M(!0,c,a8,a8,a8,a8,12.5,B.n,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8),a8,a8,a8),B.h,a8,a8,new A.x(a,a8,a2,new A.bA(a0,a0,a0,a0),a8,a8,a8,B.l),a8,a8,a8,a8,B.w7,a8,a8,a8),B.C,!1,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,new A.bef(a7,d),a8,a8,a8,a8,a8,a8,a8,!1,B.a6),a8),a8))}h=A.a([A.w(h,B.i,a8,B.d,B.e,0,a8,a8)],q)
 if(!(a7.ghe()==="advance"&&a7.cy==="recipe")){g=A.a([],q)
-for(f=[B.awz,B.awu],c=f.length,e=0;e<c;++e){a3=f[e]
+for(f=[B.awy,B.awt],c=f.length,e=0;e<c;++e){a3=f[e]
 b=a3.a
 a=b==="shared"?8:0
 a0=a7.dx===b?b1.m(0.14):b5
@@ -151205,7 +151205,7 @@ B.c.u(h,A.a([g,new A.C(B.eI,A.c(f,a8,a8,a8,a8,a8,A.h(a8,a8,b7,a8,a8,a8,a8,a8,a8,
 h.push(g===0?a7.GO("No variations added yet.",b5,b8,b7):A.qa(new A.beh(a7,b5,b8,b1,b6,b7),g,a8,B.eu,!0))
 B.c.u(i,A.a([A.MX(b1,b8,A.u(h,B.G,a8,B.d,B.e,0,B.j),B.fU,a9,a8,b4,b6,a8,j,new A.zg(k,b1,new A.bei(a7),a8)),B.X],q))}if(a7.cx==="Bundle"){k=a7.dy==="flexible"?"Bundle \xb7 Flexible (Mix & Match)":"Bundle \xb7 Fixed Items"
 j=A.a([],q)
-for(h=[B.axi,B.awr],g=h.length,e=0;e<g;++e){a5=h[e]
+for(h=[B.axh,B.awq],g=h.length,e=0;e<g;++e){a5=h[e]
 f=a5.a
 c=f==="fixed"?8:0
 b=a7.dy===f?b1.m(0.16):b5
@@ -156183,7 +156183,7 @@ $C:"$3",
 $R:3,
 $S:94}
 A.bhO.prototype={
-$1(a){return A.nA(this.a.a.d.e.m(0.1),B.xC,null,1)},
+$1(a){return A.nA(this.a.a.d.e.m(0.1),B.xD,null,1)},
 $S:87}
 A.bhQ.prototype={
 $2(a,b){var s=J.cg(b,new A.bhM(this.a),t.Cx)
@@ -156192,7 +156192,7 @@ return s},
 $S:86}
 A.bhM.prototype={
 $1(a){var s=this.a
-return new A.ph(A.nA(s.a.d.a.m(0.45),B.ags,null,1.5),new A.f6(!0,A.mk(),new A.bhK(s)))},
+return new A.ph(A.nA(s.a.d.a.m(0.45),B.agr,null,1.5),new A.f6(!0,A.mk(),new A.bhK(s)))},
 $S:298}
 A.bhK.prototype={
 $4(a,b,c,d){var s=this.a.a.d
@@ -157108,7 +157108,7 @@ o.k3.sbN(0,a7)
 a7=J.f(e,"reader_type")
 a8=a7==null?null:B.b.j(J.d(a7))
 d=a8==null?"":a8
-if(B.c.t(B.ais,d))o.k4=d
+if(B.c.t(B.aiq,d))o.k4=d
 c=a3.b(o.y.h(0,"receipt"))?A.az(a3.a(o.y.h(0,"receipt")),a5,a6):A.y(a5,a6)
 a7=J.f(c,"header_text")
 a7=a7==null?null:J.d(a7)
@@ -157493,7 +157493,7 @@ p=t.p
 s=A.a([A.f4(r,A.c(q,n,n,n,n,n,B.mJ,n,n,n),c,s)],p)
 if(k){c=o.ai?n:new A.bn9(o)
 r=B.D.m(0.35)
-s.push(A.fr(B.ad9,B.aLR,c,A.e1(n,n,n,n,n,n,n,n,n,B.D,n,n,B.hB,n,new A.aJ(A.r(12),B.v),new A.a3(r,1,B.x,-1),n,n,n,n)))}h=A.a([h,B.N,new A.jW(B.and,g,new A.bna(o,k),44,n,n),B.W,e,B.N,A.aX(B.a1,s,B.ag,8,8)],p)
+s.push(A.fr(B.ad9,B.aLR,c,A.e1(n,n,n,n,n,n,n,n,n,B.D,n,n,B.hB,n,new A.aJ(A.r(12),B.v),new A.a3(r,1,B.x,-1),n,n,n,n)))}h=A.a([h,B.N,new A.jW(B.anb,g,new A.bna(o,k),44,n,n),B.W,e,B.N,A.aX(B.a1,s,B.ag,8,8)],p)
 if(o.at){g=A.bw(d,n,1,n,n)
 i=A.c("KIOSK WELCOME TEXT",n,n,n,n,n,A.h(n,n,i,n,n,n,n,n,m,n,n,10,n,n,B.r,n,n,!0,n,0.35,n,n,n,n,n,n),n,n,n)
 e=a.w
@@ -158824,7 +158824,7 @@ p=e.f
 o=t.p
 n=A.a([A.I(A.u(A.a([A.c("Shifts",h,h,h,h,h,A.h(h,h,q,h,h,h,h,h,h,h,h,11,h,h,B.n,h,h,!0,h,0.3,h,h,h,h,h,h),h,h,h),B.ak,A.c(d,h,h,B.z,h,h,A.h(h,h,p,h,h,h,h,h,h,h,h,24,h,h,B.n,h,h,!0,h,h,h,h,h,h,h,h),h,h,h)],o),B.p,h,B.d,B.e,0,B.j),1,h)],o)
 if(i.z!=null)n.push(B.u5)
-r=A.a([B.N,r,new A.C(B.a5Y,A.w(n,B.i,h,B.d,B.e,0,h,h),h),new A.C(B.Ep,new A.avy(e,i.f,B.agM,new A.bsN(i),h),h)],o)
+r=A.a([B.N,r,new A.C(B.a5Y,A.w(n,B.i,h,B.d,B.e,0,h,h),h),new A.C(B.Ep,new A.avy(e,i.f,B.agL,new A.bsN(i),h),h)],o)
 n=i.w
 if(n!=null)r.push(new A.aqc(n,h))
 if(i.r)g=B.aCA
@@ -158857,7 +158857,7 @@ s=l.a
 r=A.dw(s,m,16,!1)
 r=r.KG(j?A.aj(l.b.m(0.6),1):m)
 q=t.p
-p=A.a([A.c(B.H6[a-1],m,m,m,m,m,A.h(m,m,l.f,m,m,m,m,m,m,m,m,14,m,m,B.n,m,m,!0,m,0.5,m,m,m,m,m,m),m,m,m)],q)
+p=A.a([A.c(B.H7[a-1],m,m,m,m,m,A.h(m,m,l.f,m,m,m,m,m,m,m,m,14,m,m,B.n,m,m,!0,m,0.5,m,m,m,m,m,m),m,m,m)],q)
 if(j)p.push(A.c("Today",m,m,m,m,m,A.h(m,m,l.b,m,m,m,m,m,m,m,m,11,m,m,B.n,m,m,!0,m,1,m,m,m,m,m,m),m,m,m))
 p=A.u(p,B.p,m,B.d,B.e,0,B.j)
 if(k.length===0)l=new A.C(B.lx,A.c("Off",m,m,m,m,m,A.h(m,m,l.r,m,m,m,m,m,m,m,m,13,m,m,m,m,m,!0,m,m,m,m,m,m,m,m),m,m,m),m)
@@ -159015,7 +159015,7 @@ Pp(a){return this.agz(null,a)},
 B(a){var s,r,q,p,o,n,m,l,k=this,j=null,i=k.w,h=i==null,g=h?0:A.n9(J.f(i,"total_sales")),f=J.ue(k.x,0,new A.bsx(),t.i),e=J.Y(k.x),d=!h,c=e+(d?1:0)
 e=k.gqU()
 s=e.b
-if(k.f)h=A.e0(B.aks,j,j,j,j,B.J,!1)
+if(k.f)h=A.e0(B.akr,j,j,j,j,B.J,!1)
 else{r=e.f
 q=e.r
 p=t.p
@@ -159485,7 +159485,7 @@ if(n)B.c.u(i,A.a([A.fr(B.Gu,A.c(""+A.au(g)+"-"+B.b.bh(B.m.l(A.aA(g)),2,"0")+"-"+
 else i.push(A.w(A.a([A.I(A.fr(B.Gu,A.c(""+A.au(g)+"-"+B.b.bh(B.m.l(A.aA(g)),2,"0")+"-"+B.b.bh(B.m.l(A.b3(g)),2,"0"),b,b,b,b,b,b,b,b,b),r,b),1,b),B.Q,A.I(A.fr(B.Gp,A.c(new A.cW(A.cx(g),A.iI(g)).am(a1),b,b,b,b,b,b,b,b,b),q,b),1,b)],h),B.i,b,B.d,B.e,0,b,b))
 i.push(B.N)
 r=a0.b
-i.push(A.HE(a.a_R("Repeat schedule",s),m,b,B.akX,new A.bd(r,t.O),new A.bkb(a0,a2),b,b,r,t.N))
+i.push(A.HE(a.a_R("Repeat schedule",s),m,b,B.akW,new A.bd(r,t.O),new A.bkb(a0,a2),b,b,r,t.N))
 i.push(B.W)
 i.push(A.c("Products and ingredients",b,b,b,b,b,A.h(b,b,l,b,b,b,b,b,b,b,b,b,b,b,B.n,b,b,!0,b,b,b,b,b,b,b,b),b,b,b))
 i.push(B.as)
@@ -162229,7 +162229,7 @@ k=p.x
 j=t.p
 i=A.w(A.a([A.I(A.c("Log Waste",a8,a8,a8,a8,a8,A.h(a8,a8,l,a8,a8,a8,a8,a8,"Inter",a8,a8,19,a8,a8,B.n,a8,1.12,!0,a8,-0.65,a8,a8,a8,a8,a8,a8),a8,a8,a8),1,a8),A.ce(a8,a8,A.Q(B.b_,k,a8,a8,18),a8,a8,new A.cl8(b2),a8,a8,a8,a8,a8)],j),B.i,a8,B.d,B.e,0,a8,a8)
 h=A.a([],j)
-for(g=[B.awZ,B.ax5],f=g.length,e=p.e,d=a7.d,c=a7.e,b=0;b<f;++b){a=g[b]
+for(g=[B.awY,B.ax4],f=g.length,e=p.e,d=a7.d,c=a7.e,b=0;b<f;++b){a=g[b]
 a0=a.a
 a1=a0==="ingredient"?8:0
 a2=new A.aT(12,12)
@@ -164192,7 +164192,7 @@ return new A.C(B.EK,A.c(a,s,s,s,s,s,A.h(s,s,b,s,s,s,s,s,s,s,s,11,s,s,B.n,s,s,!0,
 b43(a,b,c,d,e){var s=this,r=null,q=s.Q==="advance",p=A.as(A.Q(B.eo,c,r,r,18),r,r),o=A.c("Inventory System",r,r,r,r,r,A.h(r,r,a,r,r,r,r,r,r,r,r,15,r,r,B.n,r,r,!0,r,r,r,r,r,r,r,r),r,r,r),n=q?"Recipes & ingredient tracking enabled":"Direct product stock only",m=t.p
 n=A.w(A.a([new A.R(28,r,p,r),B.a8,A.I(A.u(A.a([o,A.c(n,r,r,r,r,r,A.h(r,r,b,r,r,r,r,r,r,r,r,12,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r,r)],m),B.p,r,B.d,B.e,0,B.j),1,r),A.ce(r,r,A.Q(B.d9,b,r,r,18),r,r,s.gbgg(),r,r,r,"About inventory modes",B.dn)],m),B.i,r,B.d,B.e,0,r,r)
 p=q?1:0
-p=A.a([n,B.N,new A.bI(B.aR,r,r,new A.aK(B.Xx,new A.jW(B.amW,p,s.at?r:new A.c3C(s),44,r,r),r),r)],m)
+p=A.a([n,B.N,new A.bI(B.aR,r,r,new A.aK(B.Xx,new A.jW(B.amV,p,s.at?r:new A.c3C(s),44,r,r),r),r)],m)
 if(s.at)B.c.u(p,A.a([B.N,A.as(new A.R(18,18,A.cT(r,c,r,r,r,r,r,2.2,r,r),r),r,r)],m))
 return new A.C(B.cc,A.u(p,B.p,r,B.d,B.e,0,B.j),r)},
 Do(a,b,c,d,e,f,g,h){var s,r,q,p,o=null,n=this.c
@@ -172427,7 +172427,7 @@ A.bDF.prototype={
 $3(a,b,c){var s,r,q,p,o,n=this,m=null,l=c?14:4,k=c?18:12,j=n.a,i=j.c,h=A.pa(b,c,84,i.length,56),g=n.b,f=A.oD(m,!1),e=A.a([],t.uM)
 for(s=n.c,r=j.f,q=j.e.w,p=0;p<i.length;++p){o=i[p]
 if(o.r)e.push(A.zb(q.m(r?0.58:0.72),m,m,m,m,m,B.dC,1.3,p))
-else if(o.w)e.push(A.zb(s.m(0.28),B.afE,m,m,m,m,B.dC,1.1,p))}i=n.d?A.a([A.KG(1,r,j.d,2)],t.MS):B.jd
+else if(o.w)e.push(A.zb(s.m(0.28),B.afD,m,m,m,m,B.dC,1.1,p))}i=n.d?A.a([A.KG(1,r,j.d,2)],t.MS):B.jd
 return new A.C(new A.E(l,10,k,2),A.vc(A.q9(m,m,m,i,f,B.hk,new A.lC(B.h0,e,!0),new A.lE(!0,!0,g,new A.bDt(j),A.jc(),!1,m,A.r4(),A.jc()),n.e,new A.lM(A.w1(m,new A.bDu(j),r,280),new A.bDv(j),26,A.wR(),!0,A.u6(),A.u5(),!0,m,m,m),h,g*3.4,0,0,B.hN,0,B.hI,new A.lF(!0,B.d5,B.d5,B.d5,new A.hE(16,m,new A.hK(!0,new A.bDw(j),40,1,!0,!0),!0,B.d1))),B.a0,B.cp),m)},
 $C:"$3",
 $R:3,
@@ -172897,7 +172897,7 @@ p=A.kW(m)
 q=q.ch
 q===$&&A.b()
 s=q.jy(0,"pos_schedule_"+a+"_"+p,B.e9)
-for(o=0;o<2;++o){r=B.amz[o]
+for(o=0;o<2;++o){r=B.amy[o]
 s.ms(new A.bs8(m,a),B.cR,new A.jn(B.ew,"branch_id",a),"public",r)}m.w=s
 J.Oy(s)}catch(n){}},
 b80(){var s=this.nv$
@@ -176455,7 +176455,7 @@ this.c_()
 this.e_()}}
 A.ctM.prototype={
 $1(a){var s,r,q,p,o
-for(s=J.D(a),r=0;r<4;++r){q=s.h(a,B.afg[r])
+for(s=J.D(a),r=0;r<4;++r){q=s.h(a,B.aff[r])
 q=q==null?null:J.d(q)
 p=B.b.j(q==null?"":q)
 o=A.bB(p,null)
@@ -176545,7 +176545,7 @@ if(l>1)l=n
 k=t.p
 l=A.a([new A.eJ(new A.bB2(o),A.TT(m,new A.bB3(o),l,n,new A.bB4(o),B.yz,B.a9),n,t.WA)],k)
 o.a.toString
-l.push(new A.dR(!0,A.eI(n,new A.x(n,n,n,n,n,new A.eS(B.b9,B.c2,B.bQ,A.a([B.t.m(0.04),B.w,B.t.m(0.62)],t.W),B.ane,n),n,B.l),B.bt),n))
+l.push(new A.dR(!0,A.eI(n,new A.x(n,n,n,n,n,new A.eS(B.b9,B.c2,B.bQ,A.a([B.t.m(0.04),B.w,B.t.m(0.62)],t.W),B.anc,n),n,B.l),B.bt),n))
 m=o.a
 if(m.Q&&q.length!==0){m=m.c.length
 m=m>1?36:18
@@ -176650,7 +176650,7 @@ j=h.a.w
 m=A.h(g,g,m.m(0.7),g,g,g,g,g,f,g,g,14.5,g,g,B.B,g,1.4,!0,g,g,g,g,g,g,g,g)
 i=e.e
 k=A.d9(g,B.aj,!0,g,!0,B.u,g,A.db(),r,j,g,g,g,g,2,A.dc(g,new A.bl(4,A.r(16),B.v),g,B.qy,g,g,"",g,!0,new A.bl(4,A.r(16),B.v),g,g,g,g,g,i,!0,g,g,g,g,new A.bl(4,A.r(16),new A.a3(h.a.w.m(0.55),1.5,B.x,-1)),g,g,g,g,g,g,g,g,m,a0,g,g,g,g,g,g,g,g,g,!0,!0,!1,g,g,g,g,g,g,g,g,g,g,g,g,g,g),B.C,!0,g,!0,g,!1,g,B.aI,g,g,g,g,g,g,30,g,1,g,g,!1,"\u2022",g,new A.bLI(h),g,new A.bLJ(h),g,!1,g,g,!1,g,!0,g,B.aq,g,g,g,g,g,g,g,g,g,g,g,k,!0,B.a5,g,B.A_,g,B.hc,g,g)
-m=c?B.alH:B.afS
+m=c?B.alH:B.afR
 j=A.a0(m).i("a_<1,m2>")
 m=A.K(new A.a_(m,new A.bLK(h,e),j),j.i("ao.E"))
 m=A.aX(B.a1,m,B.ag,8,8)
@@ -176988,7 +176988,7 @@ s.toString
 r=A.ae(s,B.ah,t.w).w.a.gf_()>=600
 if(q.to===r)return
 q.to=r
-A.E0(r?B.aid:B.ai6)},
+A.E0(r?B.aib:B.ai5)},
 a2(){var s=this
 s.ag()
 s.Tc()
@@ -177813,7 +177813,7 @@ s=s==null?null:s.r
 s=s==null?null:s.z
 return s==null?"":s},
 aeA(){var s,r,q,p,o
-for(s=0;s<4;++s){r=B.amC[s]
+for(s=0;s<4;++s){r=B.amB[s]
 q=this.a.d.h(0,r)
 p=q==null?null:B.b.j(J.d(q))
 if(p!=null&&p.length!==0)return p}o=this.a_u()
@@ -179527,7 +179527,7 @@ a6=A.c(c0.c.r,b8,b8,b8,b8,b8,A.h(b8,b8,o.x,b8,b8,b8,b8,b8,b9,b8,b8,12,b8,b8,B.B,
 a7=o.c
 a8=A.r(12)
 h=A.a([],a)
-for(b1=0;b1<2;++b1){g=B.al_[b1]
+for(b1=0;b1<2;++b1){g=B.akZ[b1]
 b2=c0.d
 b3=b2===g.b?p:B.w
 b4=new A.aT(9,9)
@@ -180202,7 +180202,7 @@ return A.cb(s,s,B.h,s,s,B.a0,new A.x(n,s,A.aj(q?r.r:this.b.m(0.5),1.5),s,s,s,s,B
 $S:173}
 A.bWf.prototype={
 $2(a,b){var s=(b.b-20)/3,r=t.ax
-r=A.K(new A.a_(B.akH,new A.bWd(this.a,s,B.f.Y(s,54,66),this.b),r),r.i("ao.E"))
+r=A.K(new A.a_(B.akG,new A.bWd(this.a,s,B.f.Y(s,54,66),this.b),r),r.i("ao.E"))
 return A.aX(B.a1,r,B.ag,10,10)},
 $S:23}
 A.bWd.prototype={
@@ -180266,7 +180266,7 @@ r=s.f?B.Df:B.eZ
 q=r
 r=s
 s=q}s=A.aj(s,1)
-p=B.H6[a]
+p=B.H7[a]
 p=A.c(p,l,l,l,l,l,A.h(l,l,g?r.e:m.e,l,l,l,l,l,l,l,l,13,l,l,B.bF,l,l,!0,l,0.5,l,l,l,l,l,l),l,l,l)
 o=h.length===0?"Off":B.c.aO(h,"  \xb7  ")
 n=h.length===0?m.f:m.e
@@ -183571,8 +183571,8 @@ c=a.a.x
 b=A.r(7)
 B.c.u(e,A.a([A.I(A.w(A.a([new A.c0(1,B.an,d,a0),B.Q,A.v(a0,A.c(j,a0,a0,a0,a0,a0,A.h(a0,a0,c.r,a0,a0,a0,a0,a0,a2,a0,a0,10.5,a0,a0,B.r,a0,a0,!0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0),B.h,a0,a0,new A.x(c.x,a0,a0,b,a0,a0,a0,B.l),a0,a0,a0,a0,B.e4,a0,a0,a0)],f),B.i,a0,B.d,B.e,0,a0,a0),1,a0),B.a4,s.$0(),B.bI,A.c("\u20b1"+B.f.W(a4,2),a0,a0,a0,a0,a0,A.i3(a.a.x.f,19).avG(B.r,-0.5),a0,a0,a0),B.bI,A.Q(B.b4,a.a.x.r,a0,a0,15)],f))}else{d=a.a.x
 c=A.r(8)
-B.c.u(e,A.a([A.v(a0,A.c(j,a0,a0,a0,a0,a0,A.h(a0,a0,d.f,a0,a0,a0,a0,a0,a2,a0,a0,11.5,a0,a0,B.r,a0,a0,!0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0),B.h,a0,a0,new A.x(d.x,a0,a0,c,a0,a0,a0,B.l),a0,a0,a0,a0,B.hE,a0,a0,a0),B.a4,A.I(A.c(B.c.aO(h," \xb7 "),a0,1,B.z,a0,a0,A.h(a0,a0,a.a.x.r,a0,a0,a0,a0,a0,a2,a0,B.xE,11.5,a0,a0,a0,a0,a0,!0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0),1,a0),s.$0()],f))}s=A.a([A.w(e,B.i,a0,B.d,B.e,0,a0,a0)],f)
-if(r&&h.length!==0)B.c.u(s,A.a([B.cA,A.c(B.c.aO(h,"  \xb7  "),a0,1,B.z,a0,a0,A.h(a0,a0,a.a.x.r,a0,a0,a0,a0,a0,a2,a0,B.xE,11.5,a0,a0,a0,a0,a0,!0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0)],f))
+B.c.u(e,A.a([A.v(a0,A.c(j,a0,a0,a0,a0,a0,A.h(a0,a0,d.f,a0,a0,a0,a0,a0,a2,a0,a0,11.5,a0,a0,B.r,a0,a0,!0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0),B.h,a0,a0,new A.x(d.x,a0,a0,c,a0,a0,a0,B.l),a0,a0,a0,a0,B.hE,a0,a0,a0),B.a4,A.I(A.c(B.c.aO(h," \xb7 "),a0,1,B.z,a0,a0,A.h(a0,a0,a.a.x.r,a0,a0,a0,a0,a0,a2,a0,B.xF,11.5,a0,a0,a0,a0,a0,!0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0),1,a0),s.$0()],f))}s=A.a([A.w(e,B.i,a0,B.d,B.e,0,a0,a0)],f)
+if(r&&h.length!==0)B.c.u(s,A.a([B.cA,A.c(B.c.aO(h,"  \xb7  "),a0,1,B.z,a0,a0,A.h(a0,a0,a.a.x.r,a0,a0,a0,a0,a0,a2,a0,B.xF,11.5,a0,a0,a0,a0,a0,!0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0)],f))
 s.push(B.N)
 s.push(A.w(A.a([A.I(a.arj("Order",a7,!0),1,a0),B.Q,A.I(a.bhp("Payment",a.gbaZ()),1,a0)],f),B.i,a0,B.d,B.e,0,a0,a0))
 return new A.C(new A.E(16,i,14,g),A.u(s,B.G,a0,B.d,B.e,0,B.j),a0)},
@@ -183676,7 +183676,7 @@ if(!s&&r&&i!=null)d.push(c.aPt(j,k,i,l))
 d.push(c.aPg(p,o,q,m))
 return new A.C(B.hx,A.v(b,A.bs(!1,B.M,!0,b,A.b5(!1,b,!0,A.u(d,B.G,b,B.d,B.q,0,B.j),b,!0,b,b,b,b,b,b,b,b,b,b,b,c.gb9S(),b,b,b,b,b,b,b),B.h,B.w,0,b,b,b,b,b,B.ac),B.T,b,b,new A.x(h.b,b,f,g,e,b,b,B.l),b,b,b,b,b,b,b,b),b)},
 aP3(b3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8=this,a9=null,b0="SC / PWD Discount (20% \xb7 VAT-Exempt)",b1=a8.e,b2=a8.a.x
-b2=A.i1(new A.jW(B.ahY,b1,new A.bUo(a8),48,b2.b,a9),b2.e)
+b2=A.i1(new A.jW(B.ahX,b1,new A.bUo(a8),48,b2.b,a9),b2.e)
 if(b1===1){if(a8.x==null)a8.kx()
 b1=a8.w
 s=b1!=null?a8.hv(J.f(b1,"amount")):a8.Rm()
@@ -186328,7 +186328,7 @@ k=A.P(k).ax.b.m(0.15)
 s=A.r(18)
 r=n.c
 r.toString
-r=A.P(r).ax.a===B.H?B.ajU:B.amH
+r=A.P(r).ax.a===B.H?B.ajU:B.amG
 q=n.c
 q.toString
 p=A.aj(A.P(q).ax.a===B.H?B.va:B.eZ,1)
@@ -186893,12 +186893,12 @@ l=A.c("Enter your invitation token and account info below.",c,c,c,c,c,A.h(c,c,m,
 k=d.ay?c:d.gapT()
 j=a3.as
 k=A.apL(c,d.z,B.aaf,c,"Owner invitation link or token",!1,c,a3,A.ce(c,c,A.Q(B.FV,j,c,c,21),c,c,k,c,c,c,"Scan invitation QR",c),B.ao,B.eU,new A.bI4())
-i=A.apL(B.an4,d.e,B.FT,c,"Full name",!1,c,a3,c,B.A_,B.eU,new A.bI5())
+i=A.apL(B.an2,d.e,B.FT,c,"Full name",!1,c,a3,c,B.A_,B.eU,new A.bI5())
 h=A.apL(B.Hi,d.f,B.xi,B.iv,"Email address",!1,c,a3,c,B.ao,B.eU,new A.bI6())
 g=A.cGv(j,16,d.r,d.w,B.D,a3.w,o,"Contact number",m,new A.bI7(d),a3.c,a1,B.eU,new A.bI8(d))
 f=d.ch
 e=t.p
-f=A.a([n,B.as,l,B.bq,k,B.N,i,B.N,h,B.N,g,B.N,A.apL(B.an5,a,B.r1,c,"Password (min 8 chars)",f,c,a3,A.ce(c,c,A.Q(f?B.o0:B.o1,m,c,c,20),c,c,new A.bI9(d),c,c,c,c,c),B.ao,B.eU,new A.bIa())],e)
+f=A.a([n,B.as,l,B.bq,k,B.N,i,B.N,h,B.N,g,B.N,A.apL(B.an3,a,B.r1,c,"Password (min 8 chars)",f,c,a3,A.ce(c,c,A.Q(f?B.o0:B.o1,m,c,c,20),c,c,new A.bI9(d),c,c,c,c,c),B.ao,B.eU,new A.bIa())],e)
 if(a.a.a.length!==0)B.c.u(f,A.a([B.R,A.w(A.a([A.I(A.d5(A.r(99),A.IC(a3.Q,r,5,B.f.Y(a2/5,0.15,1),c),B.T),1,c),B.a4,A.c(s,c,c,c,c,c,A.h(c,c,r,c,c,c,c,c,b,c,c,12,c,c,B.n,c,c,!0,c,c,c,c,c,c,c,c),c,c,c)],e),B.i,c,B.d,B.e,0,c,c)],e))
 f.push(B.N)
 a=d.y
@@ -188651,9 +188651,9 @@ i=A.a([],p)
 k.a.toString
 h=A.a([],p)
 g=A.a([new A.b0("ALL",k.a.f?"Admin & Cashier":"All Roles")],t.Wy)
-if(!k.a.f)g.push(B.ax4)
-g.push(B.awN)
-g.push(B.awP)
+if(!k.a.f)g.push(B.ax3)
+g.push(B.awM)
+g.push(B.awO)
 f=g.length
 e=a.r
 d=0
@@ -189004,7 +189004,7 @@ c=A.K(new A.a_(m,new A.bNS(a0,a1),q),q.i("ao.E"))
 c=A.a([r,B.N,l,B.R,A.aX(B.a1,c,B.ag,6,6),B.X],k)
 for(r=J.da(o),j=0;j<3;++j){q=A.a([],k)
 if(j>0)q.push(B.W)
-l=B.Hz[j]
+l=B.HA[j]
 i=r.fb(o,new A.bNT(j))
 i=A.K(i,i.$ti.i("G.E"))
 q.push(this.bj3(a0,a1,d,a2,i,l))
@@ -189150,7 +189150,7 @@ A.bNT.prototype={
 $1(a){var s=J.f(a,"tool_type")
 s=s==null?null:J.d(s)
 if(s==null)s="pos"
-return s.toLowerCase()===B.Hz[this.a]},
+return s.toLowerCase()===B.HA[this.a]},
 $S:1}
 A.bO_.prototype={
 $0(){return this.a.us(this.b,this.c)},
@@ -191882,7 +191882,7 @@ k=h.d.ch
 k===$&&A.b()
 r=k.jy(0,"owner-overview-"+m+"-"+l,B.e9)
 q=new A.bRE(h)
-for(j=0;j<2;++j){p=B.all[j]
+for(j=0;j<2;++j){p=B.alk[j]
 r.ms(q,B.cR,new A.jn(B.ew,"company_id",s),"public",p)}for(j=0;j<2;++j){o=B.anS[j]
 r.wp(q,B.cR,"public",o)}h.bQ=r
 J.Oy(r)}catch(i){n=A.T(i)
@@ -192137,7 +192137,7 @@ break
 case 6:a9.a=!1
 f=n.d,d=t.f,c=t.P,b=0
 case 8:if(!(b<3)){s=10
-break}k=B.akv[b]
+break}k=B.aku[b]
 p=12
 j=f.G("payments").Z(0,k)
 a=k
@@ -195122,7 +195122,7 @@ A.bQg.prototype={
 $1(a){var s,r,q=null,p=this.a,o=p.as.a,n=o>0,m=o<2,l=this.b,k=l.d,j=A.r(12),i=A.aj(l.a?B.o.m(0.12):B.t.m(0.1),1),h=A.c8(k,0.25),g=n?new A.bQd(p,o):q
 g=A.ce(q,B.BU,A.Q(B.m2,n?l.w:l.x.m(0.35),q,q,17),q,q,g,B.V,q,q,"Previous period",B.dn)
 s=l.w
-r=A.c(B.ali[o],q,q,q,q,q,A.h(q,q,s,q,q,q,q,q,"Inter",q,q,13,q,q,B.n,q,q,!0,q,q,q,q,q,q,q,q),B.S,q,q)
+r=A.c(B.alh[o],q,q,q,q,q,A.h(q,q,s,q,q,q,q,q,"Inter",q,q,13,q,q,B.n,q,q,!0,q,q,q,q,q,q,q,q),B.S,q,q)
 p=m?new A.bQe(p,o):q
 return A.v(q,A.w(A.a([g,new A.aK(B.XJ,r,q),A.ce(q,B.BU,A.Q(B.lW,m?s:l.x.m(0.35),q,q,17),q,q,p,B.V,q,q,"Next period",B.dn)],t.p),B.i,q,B.d,B.q,0,q,q),B.h,q,q,new A.x(k,q,i,j,h,q,q,B.l),q,40,q,q,B.eK,q,q,q)},
 $S:158}
@@ -195845,7 +195845,7 @@ m=new A.VB(a3,b.e,a)
 l=new A.ST(a3,a1,a)
 k=new A.y7(a3,!1,b.f,a)
 j=A.cFU(a3,!1,a,r,q)
-i=o?B.aiG:B.ajs
+i=o?B.aiF:B.ajs
 a1=t.sq
 h=o?A.a([n,m,l,k],a1):A.a([n,m,l,k,j],a1)
 g=B.m.Y(b.d,0,i.length-1)
@@ -196241,7 +196241,7 @@ for(b2=0;b2<a6;++b2){b3=a5.bY(864e8*b2)
 b4=A.au(b3)===A.au(i)&&A.aA(b3)===A.aA(i)&&A.b3(b3)===A.b3(i)?b1:3
 for(b5=0;b5<=b4;++b5){b0=""+A.au(b3)+"-"+A.aA(b3)+"-"+A.b3(b3)+"-"+b5
 q.push(B.da[A.aA(b3)-1]+" "+A.b3(b3)+" "+B.xK[b5])
-p.push(B.da[A.aA(b3)-1]+" "+A.b3(b3)+" \xb7 "+B.akV[b5])
+p.push(B.da[A.aA(b3)-1]+" "+A.b3(b3)+" \xb7 "+B.akU[b5])
 for(o=j3.length,r=0;r<j3.length;j3.length===o||(0,A.N)(j3),++r){c=j3[r]
 l=c.a
 k=n.h(0,l)
@@ -196342,7 +196342,7 @@ o=e0.c
 l=e0.b
 k="Q"+l
 q.push(k+" '"+B.b.bh(B.m.l(B.m.av(o,100)),2,"0"))
-p.push(k+" "+o+" ("+B.HE[l-1]+")")
+p.push(k+" "+o+" ("+B.HF[l-1]+")")
 for(o=j3.length,l=e0.a,e1=0;e1<j3.length;j3.length===o||(0,A.N)(j3),++e1){k=j3[e1].a
 d=n.h(0,k)
 d.toString
@@ -196415,7 +196415,7 @@ f7.push(new A.cm(b2,e7[b2],h6,h6))}}}f2.push(A.ex(h6,1.4,A.iL(f5,j8.p(0,B.o),e5.
 f3.push(new A.a2e(c,!1))
 if(f8.length!==0){l=f5.m(0.55)
 k=B.h6.m(0.5)
-f2.push(A.ex(h6,1.4,new A.Pt(!1,k,h6,B.ps,0,!1),l,0.35,B.afI,new A.f6(!0,new A.c1U(f6),new A.c1V(j7,f5)),B.bu,h6,B.bv,!1,!1,!0,!1,B.bw,!1,10,B.bA,!0,B.bh,f8))
+f2.push(A.ex(h6,1.4,new A.Pt(!1,k,h6,B.ps,0,!1),l,0.35,B.afH,new A.f6(!0,new A.c1U(f6),new A.c1V(j7,f5)),B.bu,h6,B.bv,!1,!1,!0,!1,B.bw,!1,10,B.bA,!0,B.bh,f8))
 f3.push(new A.a2e(c,!0))}}g5=h&&h5.r===B.hb
 j1=t.p
 o=A.u(A.a([A.c("Company Revenue Trend",h6,h6,h6,h6,h6,A.h(h6,h6,j8,h6,h6,h6,h6,h6,h6,h6,h6,16,h6,h6,B.n,h6,h6,!0,h6,h6,h6,h6,h6,h6,h6,h6),h6,h6,h6),B.aT,A.c(a4,h6,h6,h6,h6,h6,A.h(h6,h6,j6,h6,h6,h6,h6,h6,h6,h6,h6,12.5,h6,h6,h6,h6,h6,!0,h6,h6,h6,h6,h6,h6,h6,h6),h6,h6,h6)],j1),B.p,h6,B.d,B.e,0,B.j)
@@ -197454,10 +197454,10 @@ a2=t.LA
 a0=A.K(new A.a_(B.ajr,new A.c3f(h,a5,a7,g,i,f),a2),a2.i("ao.E"))
 a0=A.aX(B.a1,a0,B.ag,7,7)
 a2=A.c("BRAND COLOR",l,l,l,l,l,A.h(l,l,b,l,l,l,l,l,k,l,l,11,l,l,B.r,l,l,!0,l,0.35,l,l,l,l,l,l),l,l,l)
-a4=A.K(new A.a_(B.HD,new A.c3g(h,j,i,a7,f),t._D),t.l)
+a4=A.K(new A.a_(B.HE,new A.c3g(h,j,i,a7,f),t._D),t.l)
 r=h.e?l:new A.c3h(h,j,i,a7)
 o=A.r(999)
-n=A.aj(B.c.dR(B.HD,new A.c3i(h))?g:f.f,1.3)
+n=A.aj(B.c.dR(B.HE,new A.c3i(h))?g:f.f,1.3)
 a4.push(A.bJ(l,A.v(l,A.w(A.a([A.v(l,l,B.h,l,l,new A.x(j.R4(h.a),l,l,l,l,l,l,B.a2),l,14,l,l,l,l,l,14),B.bI,A.v(l,l,B.h,l,l,new A.x(j.R4(h.b),l,l,l,l,l,l,B.a2),l,14,l,l,l,l,l,14),B.cI,A.c("Custom",l,l,l,l,l,A.h(l,l,d,l,l,l,l,l,l,l,l,12,l,l,B.n,l,l,!0,l,l,l,l,l,l,l,l),l,l,l)],p),B.i,l,B.d,B.q,0,l,l),B.h,l,l,new A.x(a1,l,n,o,l,l,l,B.l),l,l,l,l,B.wa,l,l,l),B.C,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,r,l,l,l,l,l,l,l,!1,B.a6))
 a4=A.aX(B.a1,a4,B.aH,10,10)
 d=h.e?l:new A.c3j(a6)
@@ -198359,7 +198359,7 @@ $2(a8,a9){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3=this,a4=null,a5=
 if(a6>=1220)s=3
 else s=a6>=780?2:1
 r=a3.a
-q=new A.jW(B.anc,r.at.a,new A.bSI(r),46,a4,a4)
+q=new A.jW(B.ana,r.at.a,new A.bSI(r),46,a4,a4)
 p=a3.b
 o=a3.d
 if(p){n=a3.c
@@ -198388,7 +198388,7 @@ if(a7)l.push(A.w(A.a([new A.R(310,a4,q,a4),B.a8,A.I(new A.bI(B.aR,a4,a4,new A.aK
 else B.c.u(l,A.a([q,B.P,j],m))
 l.push(B.W)
 g=A.a([],m)
-for(b=0;b<3;++b){a=B.afZ[b]
+for(b=0;b<3;++b){a=B.afY[b]
 e=r.ax===a.a
 d=e?h:B.w
 a0=e?B.n:B.L
@@ -198791,7 +198791,7 @@ if(k)j=new A.R(18,18,A.cT(g,m,g,g,g,g,g,2.2,g,g),g)
 else j=A.Q(h.cy<3?B.b4:B.ig,g,g,g,18)
 if(k)k="Creating Workspace\u2026"
 else{k=h.cy
-k=k<3?"Continue to "+B.aiv[k+1]:"Create Workspace"}e.push(A.I(new A.R(g,50,A.f4(j,A.c(k,g,g,g,g,g,A.h(g,g,m,g,g,g,g,g,f,g,g,14,g,g,B.A,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),n,l),g),1,g))
+k=k<3?"Continue to "+B.ait[k+1]:"Create Workspace"}e.push(A.I(new A.R(g,50,A.f4(j,A.c(k,g,g,g,g,g,A.h(g,g,m,g,g,g,g,g,f,g,g,14,g,g,B.A,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),n,l),g),1,g))
 q.push(A.w(e,B.i,g,B.d,B.e,0,g,g))
 return A.v(g,A.u(q,B.G,g,B.d,B.q,0,B.j),B.h,g,g,new A.x(s,g,p,r,o,g,g,B.l),g,g,g,g,B.bM,g,g,g)},
 bhr(a){switch(a){case 0:return"Workspace Identity"
@@ -199047,15 +199047,15 @@ m=o?32:34
 l=A.r(10)
 k=A.aj(s,1.1)
 if(a)j=A.Q(B.ig,c.y,g,g,16)
-else{j=B.xF[e]
+else{j=B.xG[e]
 j=A.c(j.b,g,g,g,g,g,A.h(g,g,b?c.z:c.f,g,g,g,g,g,f,g,g,12.5,g,g,B.A,g,g,!0,g,g,g,g,g,g,g,g),g,g,g)}n=A.cb(B.E,j,B.h,g,g,B.O,new A.x(a1,g,k,l,g,g,g,B.l),B.M,g,m,g,g,g,g,n)
-m=B.xF[e]
+m=B.xG[e]
 if(b)l=c.f
 else l=a?c.f:c.r
 o=o?13.5:14.5
 k=t.p
 o=A.a([A.c(m.c,g,g,g,g,g,A.h(g,g,l,g,g,g,g,g,f,g,g,o,g,g,b?B.A:B.n,g,g,!0,g,g,g,g,g,g,g,g),g,g,g)],k)
-if(q)B.c.u(o,A.a([B.ak,A.c(B.xF[e].a,g,g,g,g,g,A.h(g,g,c.r,g,g,g,g,g,f,g,g,12.5,g,g,B.L,g,1.4,!0,g,g,g,g,g,g,g,g),g,g,g)],k))
+if(q)B.c.u(o,A.a([B.ak,A.c(B.xG[e].a,g,g,g,g,g,A.h(g,g,c.r,g,g,g,g,g,f,g,g,12.5,g,g,B.L,g,1.4,!0,g,g,g,g,g,g,g,g),g,g,g)],k))
 i=A.hD(A.w(A.a([n,B.a8,A.I(A.u(o,B.p,g,B.d,B.q,0,B.j),1,g)],k),p,g,B.d,B.e,0,g,g),B.a0,B.bg,g,r)
 if(!a0)return i
 return A.d0(A.bJ(B.aE,i,B.C,!1,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,new A.bSm(d,e),g,g,g,g,g,g,g,!1,B.a6),B.aW,g,g,g,g,g,!0)},
@@ -200409,7 +200409,7 @@ break
 case 1:r=q.aPW(s,m)
 break
 default:r=q.aPI(s,m)
-break}return A.fE(A.u(A.a([new A.C(B.a5G,new A.jW(B.anu,n,q.gb38(),44,p,p),p),A.I(A.et(new A.hs(r,new A.bd(n,t.f3)),B.bz,A.fc(),p,B.O,B.cw,A.oi()),1,p)],t.p),B.G,p,B.d,B.e,0,B.j),s.c,!0)},
+break}return A.fE(A.u(A.a([new A.C(B.a5G,new A.jW(B.ans,n,q.gb38(),44,p,p),p),A.I(A.et(new A.hs(r,new A.bd(n,t.f3)),B.bz,A.fc(),p,B.O,B.cw,A.oi()),1,p)],t.p),B.G,p,B.d,B.e,0,B.j),s.c,!0)},
 aPf(a,b){var s,r=this,q=null,p=A.b7(b,q),o=r.xR(a),n=r.at
 n=n!=null?r.aPd(a,b,n):r.aPe(a,b)
 s=t.p
@@ -201716,7 +201716,7 @@ return A.o($async$$1,r)},
 $S:1250}
 A.akQ.prototype={
 B(a){var s=null,r=(A.P(a).ax.a===B.H?B.o:B.t).m(0.1),q=A.r(999),p=A.r(999),o=A.r(999),n=this.d,m=A.a([n.m(0),n,this.e,n.m(0)],t.W)
-return A.v(s,A.d5(p,A.bY(B.au,A.a([A.cV(0,A.eI(s,new A.x(s,s,s,o,A.a([new A.by(0,B.ad,n.m(0.55),B.F,8)],t.V),new A.eS(B.aR,B.bj,B.bQ,m,B.ait,s),s,B.l),B.bt),s,s,this.c*216-64,s,0,64)],t.p),B.u,B.aF,s),B.T),B.h,s,s,new A.x(r,s,s,q,s,s,s,B.l),s,4,s,s,s,s,s,152)}}
+return A.v(s,A.d5(p,A.bY(B.au,A.a([A.cV(0,A.eI(s,new A.x(s,s,s,o,A.a([new A.by(0,B.ad,n.m(0.55),B.F,8)],t.V),new A.eS(B.aR,B.bj,B.bQ,m,B.air,s),s,B.l),B.bt),s,s,this.c*216-64,s,0,64)],t.p),B.u,B.aF,s),B.T),B.h,s,s,new A.x(r,s,s,q,s,s,s,B.l),s,4,s,s,s,s,s,152)}}
 A.apl.prototype={
 aP(a0,a1){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,c=a1.a,b=a1.b,a=0+c
 $.aE()
@@ -202711,14 +202711,14 @@ A.bFA.prototype={
 $0(){return this.a.CA(this.b)},
 $S:0}
 A.F7.prototype={
-U(){return new A.aoT(new A.bu(B.at,$.an()),B.c.gX(B.HG))}}
+U(){return new A.aoT(new A.bu(B.at,$.an()),B.c.gX(B.HH))}}
 A.aoT.prototype={
 n(){var s=this.d
 s.T$=$.an()
 s.L$=0
 this.a5()},
 B(a){var s,r,q,p,o=this,n=null,m="Inter",l=A.d4(a),k=A.r(24),j=l.f,i=l.w,h=t.p,g=A.a([A.c("Deny order & notify cashier?",n,n,n,n,n,A.h(n,n,i,n,n,n,n,n,m,n,n,17,n,n,B.r,n,1.25,!0,n,-0.15,n,n,n,n,n,n),n,n,n),B.N],h)
-for(s=t.GW,r=0;r<3;++r){q=B.HG[r]
+for(s=t.GW,r=0;r<3;++r){q=B.HH[r]
 p=A.c(q,n,n,n,n,n,new A.M(!0,i,n,m,n,n,13.5,B.B,n,n,n,n,1.4,n,n,n,n,n,n,n,n,n,n,n,n,n),n,n,n)
 g.push(new A.JE(q,o.e,new A.bEx(o),B.D,p,!0,B.V,n,s))}g.push(B.Z)
 i=A.h(n,n,i,n,n,n,n,n,m,n,n,13.5,n,n,B.B,n,1.4,!0,n,n,n,n,n,n,n,n)
@@ -205182,7 +205182,7 @@ o=p.b.c8()
 n=B.b.bh(B.m.l(A.cx(o)),2,"0")
 o=B.b.bh(B.m.l(A.iI(o)),2,"0")
 m=t.p
-o=A.a([new A.z2(b,j.b,56,!1,i),B.W,c,B.R,q,B.az,B.VQ,B.P,A.L5(A.cp(A.a([s,A.cp(i,i,i,i,i,i,i,i,i,A.h(i,i,r,i,i,i,i,i,h,i,B.xE,13,i,i,B.n,i,1.12,!0,i,0.2,i,i,i,i,i,i),n+":"+o)],t.VO),i,i,i,i,i,i,i,i,i,i),i,i,i,e)],m)
+o=A.a([new A.z2(b,j.b,56,!1,i),B.W,c,B.R,q,B.az,B.VQ,B.P,A.L5(A.cp(A.a([s,A.cp(i,i,i,i,i,i,i,i,i,A.h(i,i,r,i,i,i,i,i,h,i,B.xF,13,i,i,B.n,i,1.12,!0,i,0.2,i,i,i,i,i,i),n+":"+o)],t.VO),i,i,i,i,i,i,i,i,i,i),i,i,i,e)],m)
 c=d.z
 if(c!=null)B.c.u(o,A.a([B.P,new A.L4(c,B.I,B.d9,i)],m))
 o.push(B.N)
@@ -205752,7 +205752,7 @@ if(b<540||s.a<=s.b){g=t.p
 r=A.a([],g)
 if(k.ok!==0)B.c.u(r,A.a([A.ce(j,B.XN,A.Q(B.ep,a.d,j,j,22),j,j,new A.cn1(k),B.V,20,j,"Back to Home",j),B.bI],g))
 g=k.ok
-if(g!==0)r.push(A.bJ(B.aE,A.c(B.HA[g].toUpperCase(),j,j,j,j,j,A.h(j,j,a.d,j,j,j,j,j,i,j,j,16.5,j,j,B.A,j,j,!0,j,1.2,j,j,j,j,j,j),j,j,j),B.C,!1,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,new A.cn2(k),j,j,j,j,j,j,j,!1,B.a6))
+if(g!==0)r.push(A.bJ(B.aE,A.c(B.HB[g].toUpperCase(),j,j,j,j,j,A.h(j,j,a.d,j,j,j,j,j,i,j,j,16.5,j,j,B.A,j,j,!0,j,1.2,j,j,j,j,j,j),j,j,j),B.C,!1,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,new A.cn2(k),j,j,j,j,j,j,j,!1,B.a6))
 r.push(B.b8)
 r.push(A.ce(j,j,A.Q(B.m0,k.ok===6?a.x:a.d,j,j,19),j,j,new A.cn3(k),j,20,j,h,j))
 r.push(A.ce(j,j,A.cGz(a.d,0,j,!0,20),j,j,new A.cn4(k),j,20,j,"Menu",j))
@@ -205901,13 +205901,13 @@ o=t.p
 q=A.a([q,B.R,A.c("Everything you need to know before launch.",d,d,d,d,d,A.h(d,d,p,d,d,d,d,d,c,d,d,a0?30:23,d,d,B.A,d,d,!0,d,-0.6,d,d,d,d,d,d),d,d,d),B.p0],o)
 for(n=a.e,m=a.f,l=0;l<6;++l){k=l===5?new A.a3(m,1,B.x,-1):B.v
 j=b.m(0.06)
-i=B.HH[l]
+i=B.Hx[l]
 h=e.e===l
 g=h?b:p
 i=A.c(i.b,d,d,d,d,d,new A.M(!0,g,d,c,d,d,15,B.r,d,d,d,d,1.4,d,d,d,d,d,d,d,d,d,d,d,d,d),d,d,d)
 g=h?0.125:0
 i=A.a([new A.cq(1,B.aw,i,d),B.d2,new A.Ak(A.Q(B.cj,h?b:n,d,d,18),g,B.O,B.bz,d,d)],o)
-g=B.HH[l]
+g=B.Hx[l]
 h=A.c(g.a,d,d,d,d,d,new A.M(!0,n,d,c,d,d,13.5,B.L,d,d,d,d,1.65,d,d,d,d,d,d,d,d,d,d,d,d,d),d,d,d)
 g=e.e===l?B.vE:B.Dz
 B.c.u(q,A.a([A.v(d,A.b5(!1,d,!0,new A.C(B.a75,A.u(A.a([new A.cC(B.a9,B.d,B.e,B.i,d,B.j,d,0,i,d),new A.OW(B.af,new A.C(B.a4c,h,d),g,B.bz,B.O,d)],o),B.p,d,B.d,B.e,0,B.j),d),d,!0,d,d,B.w,d,d,d,d,d,d,d,d,new A.clX(e,l),d,d,d,d,j,d,d),B.h,d,d,new A.x(d,d,new A.bM(new A.a3(m,1,B.x,-1),B.v,k,B.v),d,d,d,d,B.l),d,d,d,d,d,d,d,d)],o))}q=A.as(new A.aK(B.Xj,A.u(q,B.p,d,B.d,B.e,0,B.j),d),d,d)
@@ -205919,7 +205919,7 @@ j=k?e.gRY():new A.clY(e)
 k=k?"Open Dashboard":"Get Started"
 f=new A.C(new A.E(r,28,r,44),A.as(new A.aK(B.iI,A.u(A.a([q,B.aBN,p,B.aBL,new A.aY(new A.clZ(e,a,new A.cm_(a)),d),B.aBJ,m,B.bq,A.aX(B.cm,A.a([n,A.d8(A.w(A.a([A.c(k,d,d,d,d,d,A.h(d,d,b,d,d,d,d,d,c,d,d,13,d,d,B.n,d,d,!0,d,d,d,d,d,d,d,d),d,d,d),B.a3,A.Q(B.b4,b,d,d,15)],o),B.i,d,B.d,B.q,0,d,d),!1,!0,0,d,j,0.96,d,d)],o),B.aH,12,16)],o),B.p,d,B.d,B.e,0,B.j),d),d,d),d)
 return A.ca(f,B.u,a1,B.C,d,d,d,!1,B.J)},
-aQi(a1,a2,a3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,c="Inter",b=B.m.Y(e.d,0,5),a=B.Hd[b],a0=e.c
+aQi(a1,a2,a3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,c="Inter",b=B.m.Y(e.d,0,5),a=B.H3[b],a0=e.c
 a0.toString
 s=A.ae(a0,B.ah,t.w).w.a
 a0=s.a
@@ -205934,7 +205934,7 @@ l=t.p
 k=A.a([],l)
 for(j=0;j<6;++j){i=j===b
 h=i?a0:B.w
-g=B.Hd[j].a[1]
+g=B.H3[j].a[1]
 f=i?p:n
 i=i?B.n:B.L
 k.push(new A.m2(A.cb(d,A.c(g,d,d,d,d,d,new A.M(!0,f,d,c,d,d,13.5,i,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d),d,d,d),B.h,d,d,B.a0,new A.x(d,d,new A.bM(B.v,B.v,new A.a3(h,2,B.x,-1),B.v),d,d,d,d,B.l),B.cD,d,d,d,B.Eb,d,d,d),new A.cna(e,j),0.97,0,!0,!1,d,d,d))}i=a.a
@@ -206314,7 +206314,7 @@ m===$&&A.b()
 s=o.p3
 r=o.r
 r=!r?new A.cnH(o):p
-q=new A.a4_(this.b,B.HA,n,m,s,new A.cnI(o),new A.cnJ(o),r,o.fy,new A.cnK(o),p)
+q=new A.a4_(this.b,B.HB,n,m,s,new A.cnI(o),new A.cnJ(o),r,o.fy,new A.cnK(o),p)
 if(A.ae(a,B.aO,t.w).w.ax)return q
 return A.b3y(A.nz(A.jf(q,A.cU(0,26e4,0,0),p),B.O,p,A.cU(0,42e4,0,0)),0.45,B.eh,A.cU(0,46e4,0,0),0)},
 $S:426}
@@ -206629,17 +206629,17 @@ r=d?48:32
 q=(e-r*(s-1))/s
 e=t.p
 d=A.a([],e)
-for(p=this.a,o=p.e,n=t.VO,m=p.x,l=p.f,p=p.d,k=0;k<5;++k){j=B.xD[k].a
+for(p=this.a,o=p.e,n=t.VO,m=p.x,l=p.f,p=p.d,k=0;k<5;++k){j=B.xE[k].a
 i=A.Q(j[1],m,g,g,17)
 h=j[3]
 h=A.c(h,g,1,B.z,g,g,new A.M(!0,p,g,f,g,g,15,B.n,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g),g,g,g)
 j=j[4]
 j=A.a([i,B.ea,new A.cq(1,B.aw,h,g),B.Q,A.c(j.toUpperCase(),g,g,g,g,g,new A.M(!0,o,g,f,g,g,10,B.n,g,0.9,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g),g,g,g)],e)
 i=o.m(0.85)
-h=B.xD[k].a[2]
+h=B.xE[k].a[2]
 i=A.a([new A.fO("Best on  ",g,g,B.b7,g,g,g,g,g,g,new A.M(!0,i,g,f,g,g,11,B.L,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g)),new A.fO(h,g,g,B.b7,g,g,g,g,g,g,new A.M(!0,m,g,f,g,g,11.5,B.r,g,0.2,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g))],n)
 i=A.L5(new A.fO(g,i,g,B.b7,g,g,g,g,g,g,g),g,g,g,g)
-h=B.xD[k].a[0]
+h=B.xE[k].a[0]
 j=A.jf(A.v(g,A.u(A.a([new A.cC(B.a9,B.d,B.e,B.i,g,B.j,g,0,j,g),B.Z,i,B.R,A.c(h,g,g,g,g,g,new A.M(!0,o,g,f,g,g,12.8,B.L,g,g,g,g,1.55,g,g,g,g,g,g,g,g,g,g,g,g,g),g,g,g)],e),B.p,g,B.d,B.e,0,B.j),B.h,g,g,new A.x(g,g,new A.bM(new A.a3(l,1,B.x,-1),B.v,B.v,B.v),g,g,g,g,B.l),g,g,g,g,B.k3,g,g,g),new A.b_(B.m.P(k*55*1000)),g)
 d.push(new A.R(q,g,A.p5(j.oA(new A.pY(g,new A.b_(32e4),g,0,1)),0.05,B.O,g,g,0),g))}return A.aX(B.a1,d,B.ag,38,r)},
 $S:23}
@@ -206662,13 +206662,13 @@ A.clz.prototype={
 $2(a,b){var s,r,q,p,o,n,m,l,k,j,i=null,h="Inter",g=b.b,f=g>=900?3:1,e=(g-52*(f-1))/f
 g=t.p
 s=A.a([],g)
-for(r=this.a,q=r.x,p=r.e,r=r.d,o=0;o<3;++o){n=B.xJ[o].a
+for(r=this.a,q=r.x,p=r.e,r=r.d,o=0;o<3;++o){n=B.xB[o].a
 m=A.Q(n[1],q,i,i,16.5)
 n=n[0]
 n=A.a([m,B.Q,A.c(n,i,i,i,i,i,new A.M(!0,q,i,h,i,i,10,B.n,i,1.15,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i),i,i,i)],g)
-m=B.xJ[o].a[3]
+m=B.xB[o].a[3]
 n=A.a([new A.cC(B.a9,B.d,B.q,B.i,i,B.j,i,0,n,i),B.R,A.c(m,i,i,i,i,i,new A.M(!0,r,i,h,i,i,16.5,B.n,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i),i,i,i),B.N],g)
-for(m=B.xJ[o].a[2],l=0;l<3;++l){k=m[l]
+for(m=B.xB[o].a[2],l=0;l<3;++l){k=m[l]
 j=A.Q(B.c6,q,i,i,14)
 n.push(new A.C(B.fn,new A.cC(B.a9,B.d,B.e,B.p,i,B.j,i,0,A.a([new A.C(B.eJ,j,i),B.Q,new A.cq(1,B.aw,A.c(k,i,i,i,i,i,new A.M(!0,p,i,h,i,i,13,B.L,i,i,i,i,1.5,i,i,i,i,i,i,i,i,i,i,i,i,i),i,i,i),i)],g),i),i))}n=A.jf(A.u(n,B.p,i,B.d,B.e,0,B.j),new A.b_(B.m.P(o*70*1000)),i)
 s.push(new A.R(e,i,A.p5(n.oA(new A.pY(i,new A.b_(34e4),i,0,1)),0.06,B.O,i,i,0),i))}return A.aX(B.a1,s,B.ag,38,52)},
@@ -206677,7 +206677,7 @@ A.cn_.prototype={
 $2(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g=null,f="Inter",e=b.b,d=e>=900?3:1,c=(e-52*(d-1))/d
 e=t.p
 s=A.a([],e)
-for(r=this.a,q=r.x,p=r.d,o=r.e,r=r.f,n=0;n<3;++n){m=B.HK[n].a
+for(r=this.a,q=r.x,p=r.d,o=r.e,r=r.f,n=0;n<3;++n){m=B.HI[n].a
 l=m[1]
 l=A.c(l,g,g,g,g,g,new A.M(!0,q,g,f,g,g,10,B.n,g,1.15,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g),g,g,g)
 k=m[4]
@@ -206686,7 +206686,7 @@ j=m[0]
 j=A.c(j,g,g,g,g,g,new A.M(!0,q,g,f,g,g,12.5,B.n,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g),g,g,g)
 m=m[5]
 m=A.a([l,B.P,k,B.aT,j,B.R,A.c(m,g,g,g,g,g,new A.M(!0,o,g,f,g,g,13,B.L,g,g,g,g,1.5,g,g,g,g,g,g,g,g,g,g,g,g,g),g,g,g),B.X],e)
-for(l=B.HK[n].a[3],i=0;i<5;++i){h=l[i]
+for(l=B.HI[n].a[3],i=0;i<5;++i){h=l[i]
 k=A.Q(B.ig,q,g,g,15)
 m.push(new A.C(B.w1,new A.cC(B.a9,B.d,B.e,B.p,g,B.j,g,0,A.a([new A.C(B.eJ,k,g),B.Q,new A.cq(1,B.aw,A.c(h,g,g,g,g,g,new A.M(!0,p,g,f,g,g,12.8,B.L,g,g,g,g,1.45,g,g,g,g,g,g,g,g,g,g,g,g,g),g,g,g),g)],e),g),g))}m=A.jf(A.v(g,A.u(m,B.p,g,B.d,B.e,0,B.j),B.h,g,g,new A.x(g,g,new A.bM(new A.a3(r,1,B.x,-1),B.v,B.v,B.v),g,g,g,g,B.l),g,g,g,g,B.E7,g,g,g),new A.b_(B.m.P(n*75*1000)),g)
 s.push(new A.R(c,g,A.p5(m.oA(new A.pY(g,new A.b_(36e4),g,0,1)),0.07,B.O,g,g,0),g))}return A.aX(B.a1,s,B.ag,40,52)},
@@ -206695,7 +206695,7 @@ A.cn0.prototype={
 $2(a,b){var s,r,q,p,o,n,m,l,k=null,j="Inter",i=b.b,h=i>=760?3:1,g=(i-48*(h-1))/h
 i=t.p
 s=A.a([],i)
-for(r=this.a,q=r.x,p=r.e,r=r.d,o=0;o<3;++o){n=B.amO[o]
+for(r=this.a,q=r.x,p=r.e,r=r.d,o=0;o<3;++o){n=B.amN[o]
 m=A.c(n.b,k,k,k,k,k,new A.M(!0,r,k,j,k,k,14,B.n,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k),k,k,k)
 l=A.c(n.a,k,k,k,k,k,new A.M(!0,p,k,j,k,k,12.5,B.L,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k),k,k,k)
 s.push(new A.R(g,k,A.u(A.a([m,B.aT,l,B.Z,A.c(n.c,k,k,k,k,k,new A.M(!0,q,k,j,k,k,16,B.A,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k),k,k,k)],i),B.p,k,B.d,B.e,0,B.j),k))}return A.aX(B.a1,s,B.ag,28,48)},
@@ -206708,7 +206708,7 @@ r=f?52:34
 q=(g-r*(s-1))/s
 g=t.p
 f=A.a([],g)
-for(p=this.a,o=p.e,n=p.f,m=p.x,p=p.d,l=0;l<8;++l){k=B.agd[l]
+for(p=this.a,o=p.e,n=p.f,m=p.x,p=p.d,l=0;l<8;++l){k=B.agc[l]
 j=A.Q(k.b,m,h,h,19)
 i=A.c(k.c,h,h,h,h,h,new A.M(!0,p,h,"Inter",h,h,16,B.n,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h),h,h,h)
 k=A.jf(A.v(h,A.u(A.a([j,B.N,i,B.Z,A.c(k.a,h,h,h,h,h,new A.M(!0,o,h,"Inter",h,h,13.5,B.L,h,h,h,h,1.55,h,h,h,h,h,h,h,h,h,h,h,h,h),h,h,h)],g),B.p,h,B.d,B.e,0,B.j),B.h,h,h,new A.x(h,h,new A.bM(new A.a3(n,1,B.x,-1),B.v,B.v,B.v),h,h,h,h,B.l),h,h,h,h,B.k3,h,h,h),new A.b_(B.m.P(l*60*1000)),h)
@@ -207323,7 +207323,7 @@ p.toString
 n.c=p
 n.d=B.hR
 p=g.z
-n.sdt(new A.eS(B.b9,B.c2,B.bQ,A.a([p.m(0),p.m(o),p.m(B.f.Y(o+0.1+g.x*0.18,0,1)),p.m(o),p.m(0)],t.W),B.amI,null).hy(0,new A.ac(s-2,r,s+2,q)))
+n.sdt(new A.eS(B.b9,B.c2,B.bQ,A.a([p.m(0),p.m(o),p.m(B.f.Y(o+0.1+g.x*0.18,0,1)),p.m(o),p.m(0)],t.W),B.amH,null).hy(0,new A.ac(s-2,r,s+2,q)))
 a.fs(new A.z(s,r),new A.z(s,q),n)
 m=B.f.Y(e,0,1)
 if(m>0.01&&g.e.length!==0){l=B.f.Y(f-s-64,0,f)
@@ -209330,7 +209330,7 @@ return new A.i4(s.a,r,q,p)},
 boh(a){return this.a7h(null,null,a)},
 bnN(a){return this.a7h(a,null,null)},
 bo7(a){return this.a7h(null,a,null)},
-gKX(){return B.H5[B.m.Y(this.a-1,0,6)]},
+gKX(){return B.H6[B.m.Y(this.a-1,0,6)]},
 gbqj(){if(!this.b)return"Closed"
 return A.CF(this.c)+" \u2013 "+A.CF(this.d)}}
 A.yB.prototype={
@@ -210343,7 +210343,7 @@ case 16:case 13:s=5
 break
 case 6:b=0
 case 17:if(!(b<4)){s=19
-break}a=B.anh[b]
+break}a=B.anf[b]
 a0="struix_pending_pair_token_"+a
 l.R(a1,a0)
 s=20
@@ -212857,8 +212857,8 @@ l=A.aj(s.f,1)
 k=A.c8(n,0.7)
 return A.cV(16,A.aJA(!1,!1,A.bs(!1,B.M,!0,a2,A.jQ(new A.bFJ(),A.d8(A.v(a2,A.w(A.a([A.Q(B.a9x,r,a2,a2,16),B.a3,A.c("Keyboard",a2,a2,a2,a2,a2,A.h(a2,a2,s.w,a2,a2,a2,a2,a2,a3,a2,a2,11.5,a2,a2,B.r,a2,1.25,!0,a2,-0.15,a2,a2,a2,a2,a2,a2),a2,a2,a2)],t.p),B.i,a2,B.d,B.q,0,a2,a2),B.h,a2,a2,new A.x(n,a2,l,m,k,a2,a2,B.l),a2,a2,a2,a2,B.hz,a2,a2,a2),!0,!0,0,a2,new A.bFK(a1),0.93,a2,"Open on-screen keyboard"),B.bL,o,a2,new A.ax(a4,1,t.Z),t.i),B.h,B.w,0,a2,a2,a2,a2,a2,B.ac),a2,!1,!0,a2,a2,a2,a2),a2,a2,a2,16,a2,a2)}a4=a1.y
 j=a4?B.ajq:B.anU
-i=a4?B.afY:B.agZ
-h=a4?B.an2:B.amt
+i=a4?B.afX:B.agY
+h=a4?B.an0:B.ams
 p=A.ae(a5,B.aO,t.w).w.ax
 a4=p?1:0
 o=p?B.Y:B.cD
@@ -213695,7 +213695,7 @@ s=A.fX(n,B.E,p,new A.c7E(q),B.aV,B.bd,p,!1,p,new A.bd("custom_"+n,t.O),p,p)}else
 if(n===1)s=A.fX(B.c.gX(o).b,B.E,p,new A.c7F(q),B.aV,B.bd,p,!1,p,p,p,p)
 else if(l){B.m.av(q.r,n)
 q.a2G()
-s=A.Ds(A.kG(a).a79(B.zh),new A.eJ(new A.c7G(q),A.TT(q.d,new A.c7H(q,o),p,p,new A.c7I(q,o),B.bR,B.a9),p,t.WA))}else s=q.Q6()}n=A.a([s,new A.dR(!0,A.eI(p,new A.x(p,p,p,p,p,new A.eS(B.b9,B.c2,B.bQ,A.a([B.t.m(0.46),B.t.m(0.06),B.t.m(0.14),B.t.m(0.56),B.t.m(0.88),B.t.m(0.98)],t.W),B.akI,p),p,B.l),B.bt),p)],t.p)
+s=A.Ds(A.kG(a).a79(B.zh),new A.eJ(new A.c7G(q),A.TT(q.d,new A.c7H(q,o),p,p,new A.c7I(q,o),B.bR,B.a9),p,t.WA))}else s=q.Q6()}n=A.a([s,new A.dR(!0,A.eI(p,new A.x(p,p,p,p,p,new A.eS(B.b9,B.c2,B.bQ,A.a([B.t.m(0.46),B.t.m(0.06),B.t.m(0.14),B.t.m(0.56),B.t.m(0.88),B.t.m(0.98)],t.W),B.akH,p),p,B.l),B.bt),p)],t.p)
 if(l&&!q.a.z)n.push(A.cV(p,A.bX(!1,new A.dR(!0,A.w(A.nK(o.length,new A.c7J(q,o),!0,t.l),B.i,p,B.b5,B.e,0,p,p),p),!0,B.V,!0,!0),p,p,0,0,62,p))
 m=q.a
 m=m.y
@@ -213821,7 +213821,7 @@ default:s=q}return new A.bI(B.aR,q,q,A.hr(B.aR,new A.R(p,q,s,q),B.c3),q)},
 $S:295}
 A.b5y.prototype={
 $3(a,b,c){var s=null
-return A.fU(s,s,s,new A.apS(B.amu,this.a.w,b,s),B.ar)},
+return A.fU(s,s,s,new A.apS(B.amt,this.a.w,b,s),B.ar)},
 $S:1323}
 A.apS.prototype={
 aP(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d
@@ -214672,7 +214672,7 @@ o=o.a
 n=o.c
 r=o.d
 q=this.b
-return A.v(p,p,B.h,p,p,new A.x(p,p,p,o.e,p,new A.eS(new A.hn(s-0.8,-0.3),new A.hn(s+0.8,0.3),B.bQ,A.a([q,this.c,q],t.W),B.ai1,p),p,B.l),p,r,p,p,p,p,p,n)},
+return A.v(p,p,B.h,p,p,new A.x(p,p,p,o.e,p,new A.eS(new A.hn(s-0.8,-0.3),new A.hn(s+0.8,0.3),B.bQ,A.a([q,this.c,q],t.W),B.ai0,p),p,B.l),p,r,p,p,p,p,p,n)},
 $S:1326}
 A.KO.prototype={
 B(a){var s=null,r=A.P(a).ax.a===B.H,q=r?B.o.m(0.08):B.t.m(0.06),p=this.d,o=p?20:12,n=t.p,m=A.w(A.a([new A.cu(148,24,A.r(8),r,s),new A.cu(56,14,A.r(6),r,s)],n),B.i,s,B.b1,B.e,0,s,s),l=p?20:12
@@ -226159,8 +226159,8 @@ B.aK_=new A.aN("Bundled Font & Icon Licenses",null,B.aEr,null,null,null,null,nul
 B.as=new A.R(null,4,null,null)
 B.aGW=new A.M(!0,null,null,null,null,null,11.5,null,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aLg=new A.aN("\u2022 Space Grotesk \u2014 SIL Open Font License 1.1\n\u2022 JetBrains Mono \u2014 SIL Open Font License 1.1\n\u2022 Lucide Icons \u2014 ISC License\n\u2022 Product photos are uploaded and owned by each merchant.",null,B.aGW,null,null,null,null,null,null,null,null)
-B.amP=s([B.aK_,B.as,B.aLg],t.p)
-B.a2p=new A.jy(B.J,B.d,B.e,B.p,null,B.j,null,0,B.amP,null)
+B.amO=s([B.aK_,B.as,B.aLg],t.p)
+B.a2p=new A.jy(B.J,B.d,B.e,B.p,null,B.j,null,0,B.amO,null)
 B.iQ=new A.aEO(4,"replace")
 B.q8=new A.B_(0,"none")
 B.jW=new A.B_(1,"waiting")
@@ -227036,8 +227036,8 @@ B.a1v=new A.O(1,0.21568627450980393,0.2784313725490196,0.30980392156862746,B.y)
 B.a1p=new A.O(1,0.14901960784313725,0.19607843137254902,0.2196078431372549,B.y)
 B.arf=new A.dV([50,B.a0M,100,B.a0o,200,B.a12,300,B.a0V,400,B.a_U,500,B.a_T,600,B.a1s,700,B.a0B,800,B.a1v,900,B.a1p],t.pl)
 B.h6=new A.t3(B.arf,1,0.3764705882352941,0.49019607843137253,0.5450980392156862,B.y)
-B.ahs=s([8,4],t.t)
-B.a8k=new A.rO(B.h6,null,0.4,B.ahs)
+B.ahr=s([8,4],t.t)
+B.a8k=new A.rO(B.h6,null,0.4,B.ahr)
 B.a8l=new A.rO(B.w,null,0,null)
 B.bm=new A.cm(0/0,0/0,null,null)
 B.aA4=new A.hK(!0,A.cyM(),44,null,!0,!0)
@@ -227707,10 +227707,10 @@ B.a0f=new A.O(1,0,1,0,B.y)
 B.a11=new A.O(1,0,1,1,B.y)
 B.a0x=new A.O(1,0,0,1,B.y)
 B.a_Z=new A.O(1,1,0,1,B.y)
-B.an9=s([B.CG,B.D5,B.a0f,B.a11,B.a0x,B.a_Z,B.CG],t.W)
-B.aeR=new A.eS(B.aR,B.bj,B.bQ,B.an9,null,null)
-B.akn=s([B.w,B.t],t.W)
-B.aeS=new A.eS(B.b9,B.c2,B.bQ,B.akn,null,null)
+B.an7=s([B.CG,B.D5,B.a0f,B.a11,B.a0x,B.a_Z,B.CG],t.W)
+B.aeR=new A.eS(B.aR,B.bj,B.bQ,B.an7,null,null)
+B.akm=s([B.w,B.t],t.W)
+B.aeS=new A.eS(B.b9,B.c2,B.bQ,B.akm,null,null)
 B.GO=new A.SL(0,"leading")
 B.aeU=new A.SL(1,"trailing")
 B.GP=new A.SL(2,"platform")
@@ -227722,11 +227722,18 @@ B.aeY=new A.Cc(2,"top")
 B.GR=new A.Cc(3,"center")
 B.aeZ=new A.Cc(4,"bottom")
 B.af0=s([B.x5,B.Fq,B.x6],A.aQ("a1<HV>"))
-B.axK=new A.FA(["Cashier POS or Self-Order Kiosk captures items, modifiers, bundles, and SC/PWD VAT-exempt discounts in seconds.",B.eM,"01","Order Placed"])
+B.ajx=s(["Counter POS writes orders & shifts directly to local SQLite first","Automatic cloud reconciliation with exponential backoff when back online","Single-original receipt tracking prevents duplicate prints across Kiosk & Cashier"],t.s)
+B.axK=new A.Nb(["OFFLINE-FIRST SYNC",B.fv,B.ajx,"Keep selling when internet drops."])
+B.ajv=s(["58mm & 80mm ESC/POS thermal receipt & order-ticket printers","Cash, Card, GCash & Maya tenders with split-friendly pending orders","Built-in 20% Senior Citizen / PWD VAT-exempt computation & audit trail"],t.s)
+B.axM=new A.Nb(["HARDWARE & PH TAX READY",B.eO,B.ajv,"Plug-and-play counter setup."])
+B.ant=s(["Per-company PostgreSQL Row-Level Security isolates every tenant","QR scan or pairing-token approval by an Owner or Branch Manager for POS, KDS, and Kiosk stations","4-digit Cashier PIN shift lock & immutable Owner activity audit logs"],t.s)
+B.axL=new A.Nb(["ENTERPRISE ISOLATION",B.dH,B.ant,"Your numbers stay strictly yours."])
+B.xB=s([B.axK,B.axM,B.axL],A.aQ("a1<+eyebrow,icon,points,title(i,a4,L<i>,i)>"))
+B.axJ=new A.FA(["Cashier POS or Self-Order Kiosk captures items, modifiers, bundles, and SC/PWD VAT-exempt discounts in seconds.",B.eM,"01","Order Placed"])
 B.axP=new A.FA(["Tickets route straight to wall-mounted Kitchen Display TVs marked Preparing \u2014 zero lost paper chits.",B.lX,"02","Live Kitchen Pass"])
 B.axO=new A.FA(["Run Pay Now at the counter/kiosk or Pay Later for dine-in tables. Payment Status and Order Status track independently.",B.eL,"03","Flexible Payment"])
 B.axN=new A.FA(["Once both order and payment complete, one original receipt prints, recipe stock deducts, and Owner dashboards update live.",B.kh,"04","Finalized & Deducted"])
-B.GS=s([B.axK,B.axP,B.axO,B.axN],A.aQ("a1<+detail,icon,step,title(i,a4,i,i)>"))
+B.GS=s([B.axJ,B.axP,B.axO,B.axN],A.aQ("a1<+detail,icon,step,title(i,a4,i,i)>"))
 B.avt=new A.k3("Mushroom & Swiss Burger",1,140,"No pickles, extra cheese")
 B.avu=new A.k3("House Iced Tea 16oz",1,55,"Less ice")
 B.af1=s([B.avt,B.avu],A.aQ("a1<k3>"))
@@ -227739,107 +227746,32 @@ B.anD=s(["Workspace Owners may cancel or downgrade per-branch modules at any tim
 B.aQi=new A.hk("01","Subscription Cancellations",null,B.db,B.anD)
 B.ao0=s(["Duplicate charges, verified billing errors, or first-time subscription refund requests submitted within 7 calendar days of initial payment may be reviewed by contacting support@struix.app.","Approved refunds are returned directly to the original payment method."],t.s)
 B.aQo=new A.hk("02","Subscription Refund Eligibility",null,B.db,B.ao0)
-B.aj_=s(["Food and beverage order refunds processed inside a branch POS are governed by that merchant restaurant's own store policy.","STRUIX records every refund along with inventory disposition (Resellable vs. Waste) in the branch audit log for complete accountability."],t.s)
-B.aQr=new A.hk("03","Restaurant Customer Order Refunds",null,B.db,B.aj_)
+B.aj0=s(["Food and beverage order refunds processed inside a branch POS are governed by that merchant restaurant's own store policy.","STRUIX records every refund along with inventory disposition (Resellable vs. Waste) in the branch audit log for complete accountability."],t.s)
+B.aQr=new A.hk("03","Restaurant Customer Order Refunds",null,B.db,B.aj0)
 B.af4=s([B.aQi,B.aQo,B.aQr],t.qD)
 B.af5=s(["Direct USB & system thermal printer support","Local SQLite offline database","Fast desktop keyboard & window controls"],t.s)
 B.ma=s([10,6],t.t)
-B.dc={id:0,title:1,summary:2,category:3,scopes:4,keywords:5,steps:6,escalate_hint:7}
-B.mc=s(["owner"],t.s)
-B.anK=s(["payment breakdown","empty","zero","blank","missing","gcash","maya","cash","card","paymongo","sales report","chart"],t.s)
-B.ajy=s(["Confirm the selected branch and date range include completed paid transactions.","Pull down or tap Refresh on Overview or Sales Report to reload the latest rows.","Verify that recent branch transactions were synced if the store experienced an internet outage.","If Sales totals show revenue while Payment Breakdown remains blank across every date range, submit a Payment / Order report so the developer can check your payment read access."],t.s)
-B.aq8=new A.bF(B.dc,["owner_payment_breakdown","Payment breakdown is empty or missing totals","Why the payment method chart can appear blank and what to check first.","Analytics & Reports",B.mc,B.anK,B.ajy,"Include a screenshot of the selected date range and whether Sales totals show figures above zero."],t.yf)
-B.alo=s(["sales","total","mismatch","difference","branch","delay","not updating","wrong total","overview"],t.s)
-B.agW=s(["Confirm you selected the exact same branch filter instead of All Branches.","Compare matching date windows \u2014 an active shift can span midnight while Owner reports group by business day.","Verify that the branch finished syncing any queued offline orders.","Check that voided or refunded orders are excluded on both views before escalating."],t.s)
-B.aqi=new A.bF(B.dc,["owner_analytics_refresh","Owner totals do not match a branch report","Common causes for delays or differences between branch figures and Owner analytics.","Analytics & Reports",B.mc,B.alo,B.agW,"If totals still differ after syncing, attach a screenshot of both figures along with the exact date."],t.yf)
-B.akU=s(["edit product","add product","add item","inventory","recipe","owner","permission","access","manager","admin"],t.s)
-B.aiN=s(["Owner accounts focus on monitoring: cross-branch sales and analytics, branch status and metadata, team access, merged notifications, audit logs, and billing.","Menu items, recipes, ingredients, stock updates, and branch device management live inside the branch Admin account.","Sign in with a branch Admin account whenever you need to modify products or inventory for that branch."],t.s)
-B.aq9=new A.bF(B.dc,["owner_branch_scope","Why menu editing is handled inside the Admin account","STRUIX separates Owner monitoring from daily branch management.","Account & Access",B.mc,B.akU,B.aiN,"Need an Admin login for yourself or a branch lead? Open the Team tab and send an invite."],t.yf)
-B.akP=s(["invite","invitation","manager","admin","staff","team","email","access","role","remove"],t.s)
-B.akS=s(["Open the Team tab and select the branch you want to assign.","Check the email address for typos or trailing spaces before sending the invite.","Ask the recipient to check their spam or promotions folder if the invitation does not arrive within a few minutes.","If an invited user shows the wrong branch or role after accepting, revoke and resend the invitation or submit a report."],t.s)
-B.aqo=new A.bF(B.dc,["owner_team_invite","Invite a branch manager or manage team access","Add an Admin to a branch or revoke access when staff changes.","Account & Access",B.mc,B.akP,B.akS,"Include the branch name and the approximate time the invite was sent (never share passwords)."],t.yf)
-B.ao2=s(["billing","plan","slot","add-on","price","pricing","catalog tier","limit","upgrade","subscription"],t.s)
-B.anM=s(["Each active branch base includes 1 primary terminal slot and up to 50 menu products.","Open Billing & Plan to review active usage per branch, or Settings > Prices / Billing to view full add-on and catalog tier pricing.","After completing an upgrade, ask the branch Admin to refresh or reopen the app so updated limits load immediately."],t.s)
-B.aqh=new A.bF(B.dc,["owner_billing_slots","Manage branch plans and extra capacity","How base branch limits, add-on slots, and product catalog tiers apply.","Billing & Plan",B.mc,B.ao2,B.anM,"If a completed payment does not unlock your upgrade within a few minutes, submit a Payment / Order report with a screenshot of the receipt."],t.yf)
-B.ahP=s(["offline","no internet","wifi","sync","slow","stale","reconnect","connection","loading"],t.s)
-B.ami=s(["Confirm your device has working internet access by opening another website or app.","Wait 15 to 30 seconds after reconnecting, then trigger a manual refresh on the active dashboard tab.","Close and reopen STRUIX POS if charts stay frozen on an offline state even with active internet."],t.s)
-B.aq7=new A.bF(B.dc,["owner_offline_sync","Owner dashboard is offline or slow to update","Steps to refresh branch metrics after a dropped connection.","Sync & Connection",B.mc,B.ahP,B.ami,"Mention whether the issue affects all branches or only one specific branch."],t.yf)
-B.oe=s(["admin"],t.s)
-B.aig=s(["simple","advance","inventory","mode","recipe","ingredients","makeable","left","difference","switch"],t.s)
-B.akB=s(["Simple mode tracks stock directly on each product (for example, '40 left'). Best for pre-packed goods or items without per-serving measurements.","Advance mode links each product to an ingredient recipe and computes how many servings are 'makeable' from your live ingredient batches.","You can view or change your branch mode in System Preferences. Add your ingredients and recipes before switching a live branch to Advance."],t.s)
-B.aqe=new A.bF(B.dc,["admin_simple_vs_advance","Difference between Simple and Advance inventory mode","Choose direct product stock counts or automatic recipe-based ingredient tracking.","Inventory & Recipes",B.oe,B.aig,B.akB,"If a product displays an unexpected count after switching modes, include the product name in a report."],t.yf)
-B.asH={id:0,title:1,summary:2,category:3,scopes:4,inventory_modes:5,keywords:6,steps:7,escalate_hint:8}
-B.alc=s(["advance"],t.s)
-B.al5=s(["no recipe","warning","badge","makeable","zero","ingredients","orange","deduct","missing recipe"],t.s)
-B.ahF=s(["In Advance inventory mode, 'No recipe' means the product has no ingredient quantities attached yet, so stock cannot be calculated or deducted automatically.","Make sure every required ingredient exists under Ingredients with a consistent unit (g, ml, pcs).","Open the product card, tap Edit, enter the exact ingredient quantities per serving, and save.","Return to the product grid \u2014 the warning clears automatically and shows the live makeable count."],t.s)
-B.ari=new A.bF(B.asH,["admin_no_recipe_badge","Product shows a 'No recipe' warning","Why Advance mode flags an item and how to attach ingredients.","Inventory & Recipes",B.oe,B.alc,B.al5,B.ahF,"If the warning remains after saving a recipe and reloading, attach a screenshot of the product edit screen."],t.yf)
-B.alv=s(["variant","variants","bundle","bundles","combo","size","flavor","value meal","box","stock"],t.s)
-B.akx=s(["Use Variants when a single dish has selectable sizes or flavors with their own pricing or ingredient portions.","Use Bundles for meal combos or group boxes built from existing products so selling 1 bundle deducts every included item.","If a bundle shows fewer servings left than expected, check each component item \u2014 bundle availability is capped by its lowest-stock item."],t.s)
-B.aqm=new A.bF(B.dc,["admin_variants_bundles","Set up product variants or meal bundles","How sizes, flavors, and combo boxes calculate remaining stock.","Inventory & Recipes",B.oe,B.alv,B.akx,"List the bundle name and whichever included component looks miscalculated."],t.yf)
-B.aiC=s(["restock","batch","delivery","waste","spoilage","expired","expiry","adjustment","stock"],t.s)
-B.aok=s(["Open Ingredients, select the delivered item, and log a restock batch with the exact unit, quantity, and expiry date (when tracked).","Log spoiled, dropped, or expired stock as Waste instead of overwriting counts manually so loss metrics and forecasts remain accurate.","Confirm the measurement unit matches your recipe unit (for example, enter 1000 g when a recipe deducts in grams)."],t.s)
-B.aq6=new A.bF(B.dc,["admin_restock_waste","Record a batch restock or log wasted ingredients","Keep inventory accurate when deliveries arrive or stock spoils.","Inventory & Recipes",B.oe,B.aiC,B.aok,"If a restock batch fails to save or submits twice, report it as a Bug / Error immediately."],t.yf)
-B.afU=s(["offline","no internet","wifi","sync","not updating","refresh","reconnect","connection"],t.s)
-B.ajo=s(["Do not clear local app storage while branch updates are pending sync.","Confirm the device has an active internet connection by loading a regular webpage.","Leave STRUIX POS open for 30 to 60 seconds after reconnecting so background sync finishes cleanly.","If numbers still do not refresh, close and reopen the app normally without clearing data."],t.s)
-B.aqc=new A.bF(B.dc,["admin_offline_sync","Branch inventory or dashboard data is not updating","Safely restore syncing after an internet interruption.","Sync & Connection",B.oe,B.afU,B.ajo,"Include the approximate time updates stopped appearing and which tab is affected."],t.yf)
-B.oi=s(["pos"],t.s)
-B.ajD=s(["pending","checkout","stuck","paymongo","gcash","maya","card","order","double charge","freeze","payment"],t.s)
-B.ak_=s(["Pause before charging the same digital payment a second time.","For GCash, Maya, or QR payments, verify the customer's completed confirmation screen and reference number, then refresh Pending Orders.","Check the connection status inside the More drawer. Cash orders work offline, while digital QR payments need internet access to confirm.","If the customer was debited while the order remains stuck in Pending, notify your manager and submit an urgent Payment / Order report with a screenshot."],t.s)
-B.aqk=new A.bF(B.dc,["pos_checkout_pending","Order is stuck in Pending or will not finish checkout","Verify payment state safely without double-charging a customer.","Orders & Checkout",B.oi,B.ajD,B.ak_,"Include the order total, time, and whether the customer received a payment confirmation."],t.yf)
-B.akl=s(["printer","receipt","bluetooth","usb","not printing","disconnect","paper","auto print","thermal"],t.s)
-B.ahU=s(["Check that the printer is powered on, thermal paper is loaded facing the print head, and the cover latch is shut firmly.","Open the More drawer and verify the Receipt Printer card matches your setup (USB vs. Bluetooth).","For Bluetooth: confirm the printer is paired in system Bluetooth settings and not held by another device, then re-select it in More.","For USB: unplug and reconnect the cable directly to the terminal (bypass loose hubs), then refresh the printer status.","Verify Auto-Print Receipt or Auto-Print Order Ticket is enabled if manual reprints succeed while automatic prints do not."],t.s)
-B.aqd=new A.bF(B.dc,["pos_receipt_printer","Bluetooth or USB receipt printer is not printing","Quick checks for paper orientation, connection mode, and auto-print toggles.","Printers & Hardware",B.oi,B.akl,B.ahU,"Share the printer model, connection mode (USB or Bluetooth), and exact status text shown in More."],t.yf)
-B.aod=s(["x-reading","z-reading","x reading","z reading","shift","close","closing","report","cash count"],t.s)
-B.ans=s(["Run an X-Reading anytime during an open shift to view running totals without closing the shift.","Run a Z-Reading only at end-of-shift or closing time after settling open orders and counting the drawer.","Open the More drawer on the POS screen to launch the reading, and make sure your receipt printer is connected if you need a printout."],t.s)
-B.aqf=new A.bF(B.dc,["pos_shift_readings","Print an X-Reading mid-shift or Z-Reading when closing","When to run each reading and where to launch it on the POS.","Shifts & Readings",B.oi,B.aod,B.ans,"If printed totals disagree with on-screen transactions, attach a photo or screenshot of both."],t.yf)
-B.ai8=s(["pin","forgot","reset","switch cashier","end session","login","lock","profile"],t.s)
-B.aln=s(["Open the More drawer and tap End Session to switch to the next cashier without unpairing the terminal.","If you forgot your PIN, stop guessing repeatedly and ask your branch Admin to reset it from the Admin dashboard.","Check the branch name at the top of the More drawer to confirm the terminal is paired to the right branch."],t.s)
-B.aqj=new A.bF(B.dc,["pos_pin_switch","Switch cashier profile or reset a forgotten PIN","Hand off a POS terminal between shifts or recover PIN access.","Account & Access",B.oi,B.ai8,B.aln,"Submit a report only if your branch Admin also cannot update the cashier profile."],t.yf)
-B.ajT=s(["offline","no internet","wifi","sync","queue","queued orders","reconnect","connection"],t.s)
-B.amj=s(["Do not uninstall the app or clear app storage while orders are queued offline \u2014 doing so removes unsynced local records.","Test Wi-Fi or mobile data by opening a webpage on the terminal.","Keep the POS app open for 30 to 60 seconds after internet returns so queued orders upload in sequence.","If the status stays stuck on Offline despite active internet, restart the app without clearing data."],t.s)
-B.aql=new A.bF(B.dc,["pos_offline_sync","POS is offline or queued orders have not synced","Protect unsynced offline sales and flush the queue once Wi-Fi returns.","Sync & Connection",B.oi,B.ajT,B.amj,"Include how many orders appear queued and the time the outage started."],t.yf)
-B.xP=s(["kds"],t.s)
-B.aoi=s(["kds","orders","tickets","missing","not showing","realtime","refresh","kitchen","delay"],t.s)
-B.ak3=s(["Tap the Refresh Orders button in the top-right bar to force an immediate ticket reload.","Verify the branch name shown under the KDS header matches the branch taking orders on the POS or Kiosk.","Check that the display still has a stable Wi-Fi or Ethernet connection.","Confirm the order is actually paid and sent to kitchen rather than still sitting unpaid in Pending on the POS."],t.s)
-B.aqn=new A.bF(B.dc,["kds_orders_missing","New paid orders are not appearing on the KDS","Reconnect realtime ticket updates and verify branch matching.","Kitchen Display",B.xP,B.aoi,B.ak3,"Note the order number that appeared on the POS but failed to show on the KDS."],t.yf)
-B.ahi=s(["served","deny","replacement","flag","remote","d-pad","tv","touch","controls","complete"],t.s)
-B.ak9=s(["Tap directly on a ticket's action buttons on touch screens, or use your TV remote arrow keys to highlight a ticket first.","Use Served once every item on the ticket is plated and ready for pickup.","Use Flag Item for Replacement if a single dish must be remade rather than cancelling the entire ticket.","Only use Deny Order when the kitchen cannot fulfill the order and notify the cashier immediately."],t.s)
-B.aqg=new A.bF(B.dc,["kds_ticket_actions","Mark tickets served, deny orders, or flag replacements","Using touch or TV remote D-pad controls on the Kitchen Display.","Kitchen Display",B.xP,B.ahi,B.ak9,"Report if a button tap completes without clearing the ticket after refreshing."],t.yf)
-B.ahN=s(["unpair","clear access","pair","pairing","code","expired","reconnect","reset","offline"],t.s)
-B.an_=s(["For temporary freezes or dropped Wi-Fi, close and reopen the app first \u2014 do not clear access unless you need to re-pair.","Check that the device date and time are set automatically so session checks stay valid.","If moving this display to a different branch or replacing a slot, tap Clear KDS access and enter a fresh pairing code generated by the branch Admin."],t.s)
-B.aqp=new A.bF(B.dc,["kds_connection_unpair","Reconnect or reset KDS terminal pairing","When to restart the screen vs. using Clear KDS access.","Kitchen Display",B.xP,B.ahN,B.an_,"Include any pairing error message shown on screen."],t.yf)
-B.xQ=s(["kiosk"],t.s)
-B.ahy=s(["kiosk","menu","price","outdated","sold out","sync","catalog","update"],t.s)
-B.ahA=s(["Confirm the Kiosk has an active internet connection.","Wait for any active customer session to finish and return to the attract screen.","Restart the Kiosk app to pull a fresh catalog sync from the server if edited prices or photos have not refreshed."],t.s)
-B.aqb=new A.bF(B.dc,["kiosk_menu_outdated","Menu items or prices on the Kiosk look outdated","Pull the latest catalog snapshot after Admin menu updates.","Self-Order Kiosk",B.xQ,B.ahy,B.ahA,"List the product name still displaying the previous price or status."],t.yf)
-B.ajV=s(["kiosk","kds","kitchen display","disabled","paused","unavailable","pair"],t.s)
-B.ajR=s(["Self-Order Kiosk sends paid orders straight to the kitchen queue, so the branch KDS must be enabled and paired before turning on the Kiosk.","Ask your branch Admin to verify both KDS and Kiosk toggles and available station slots.","Confirm the KDS display is online so incoming paid orders are not missed."],t.s)
-B.aqq=new A.bF(B.dc,["kiosk_requires_kds","Kiosk ordering requires an active Kitchen Display","Why Kiosk must be paired alongside a branch KDS.","Self-Order Kiosk",B.xQ,B.ajV,B.ajR,"Note whether the KDS toggle is already active in the branch Admin preferences."],t.yf)
-B.alF=s(["kiosk","payment","qr","gcash","maya","timeout","failed","charged","checkout"],t.s)
-B.aiA=s(["Ask the customer to check their wallet app history before scanning a new QR code.","If no deduction occurred, they can safely place the order again on the Kiosk.","If money was deducted despite the timeout, check the KDS/POS orders list with the cashier and submit an urgent Payment / Order report if the order is missing."],t.s)
-B.aqa=new A.bF(B.dc,["kiosk_payment_timeout","Customer QR payment timed out during checkout","Verify payment status at the counter before letting a customer retry.","Self-Order Kiosk",B.xQ,B.alF,B.aiA,"Include the amount, timestamp, and payment reference number."],t.yf)
-B.afa=s([B.aq8,B.aqi,B.aq9,B.aqo,B.aqh,B.aq7,B.aqe,B.ari,B.aqm,B.aq6,B.aqc,B.aqk,B.aqd,B.aqf,B.aqj,B.aql,B.aqn,B.aqg,B.aqp,B.aqb,B.aqq,B.aqa],t.Y)
 B.GT=s([13,10],t.t)
-B.alb=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
+B.ala=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
 B.ajE=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
 B.aoq=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
-B.afe=s([B.alb,B.ajE,B.aoq],t.zg)
-B.afg=s(["sold_count","total_sold","order_count","popularity"],t.s)
-B.afi=s([1,0,3,2],t.t)
+B.afd=s([B.ala,B.ajE,B.aoq],t.zg)
+B.aff=s(["sold_count","total_sold","order_count","popularity"],t.s)
+B.afh=s([1,0,3,2],t.t)
 B.GU=s(["text","multiline","number","phone","datetime","emailAddress","url","visiblePassword","name","address","none","webSearch","twitter"],t.s)
-B.afw=s([239,191,189],t.t)
+B.afv=s([239,191,189],t.t)
 B.da=s(["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],t.s)
-B.afE=s([2,3],t.t)
-B.afI=s([2,5],t.t)
-B.afS=s(["Walk-in","Takeout Guest","Delivery"],t.s)
-B.afY=s(["-","/",":",";","(",")","\u20b1","&","@"],t.s)
+B.afD=s([2,3],t.t)
+B.afH=s([2,5],t.t)
+B.afR=s(["Walk-in","Takeout Guest","Delivery"],t.s)
+B.afX=s(["-","/",":",";","(",")","\u20b1","&","@"],t.s)
 B.u6=new A.Nk(0,"all")
-B.aww=new A.b0(B.u6,"All roles")
+B.awv=new A.b0(B.u6,"All roles")
 B.Vw=new A.Nk(1,"leader")
-B.axg=new A.b0(B.Vw,"Admin or Manager")
+B.axf=new A.b0(B.Vw,"Admin or Manager")
 B.Vx=new A.Nk(2,"cashiers")
-B.awM=new A.b0(B.Vx,"Cashiers")
-B.afZ=s([B.aww,B.axg,B.awM],A.aQ("a1<+(Nk,i)>"))
+B.awL=new A.b0(B.Vx,"Cashiers")
+B.afY=s([B.awv,B.axf,B.awL],A.aQ("a1<+(Nk,i)>"))
 B.aaJ=new A.a4(57930,"Lucide500","lucide_icons_flutter",!1)
 B.axv=new A.qW("Built for both quick counters and dine-in tables. Tracks Payment Status and Order Status independently\u2014finalizing once both complete.",B.aaJ,"Pay Now or Pay Later Flow")
 B.aaV=new A.a4(57637,"Lucide500","lucide_icons_flutter",!1)
@@ -227850,43 +227782,43 @@ B.axy=new A.qW("Supports both Simple stock counts and Advance recipe-level auto-
 B.axo=new A.qW("Combines 7-day demand forecasting with daily business insights on branch momentum, top movers, and stock risks.",B.f7,"STRUIX Insight AI")
 B.axw=new A.qW("58mm/80mm thermal receipt printers, Bluetooth card swipers, GCash & Maya, KDS, and Self-Order Kiosk stands.",B.eO,"Counter Hardware Ready")
 B.axq=new A.qW("Cashier PIN shift logs, expected-cash reconciliation, and resellable-vs-waste refund handling.",B.dk,"Shift & Refund Accountability")
-B.agd=s([B.axv,B.axx,B.axB,B.axH,B.axy,B.axo,B.axw,B.axq],A.aQ("a1<+detail,icon,title(i,a4,i)>"))
-B.ags=s([4,3],t.t)
-B.xC=s([4,4],t.t)
-B.agy=s([4,9,14,19],t.t)
+B.agc=s([B.axv,B.axx,B.axB,B.axH,B.axy,B.axo,B.axw,B.axq],A.aQ("a1<+detail,icon,title(i,a4,i)>"))
+B.agr=s([4,3],t.t)
+B.xD=s([4,4],t.t)
+B.agx=s([4,9,14,19],t.t)
 B.GX=s(["cash_sales","cash_total","total_cash_sales"],t.s)
-B.an7=s([137,80,78,71,13,10,26,10],t._)
+B.an5=s([137,80,78,71,13,10,26,10],t._)
 B.adG=new A.xF(0,"png")
 B.adP=new A.rU(B.adG,!1,0,"png")
-B.adE=new A.v5(B.an7,B.adP,0,"png")
-B.anf=s([71,73,70,56,55,97],t._)
-B.adD=new A.v5(B.anf,B.rh,1,"gif87a")
-B.akG=s([71,73,70,56,57,97],t._)
-B.adC=new A.v5(B.akG,B.rh,2,"gif89a")
-B.afx=s([255,216,255],t._)
+B.adE=new A.v5(B.an5,B.adP,0,"png")
+B.and=s([71,73,70,56,55,97],t._)
+B.adD=new A.v5(B.and,B.rh,1,"gif87a")
+B.akF=s([71,73,70,56,57,97],t._)
+B.adC=new A.v5(B.akF,B.rh,2,"gif89a")
+B.afw=s([255,216,255],t._)
 B.adH=new A.xF(2,"jpeg")
 B.adT=new A.rU(B.adH,!1,3,"jpeg")
-B.adF=new A.v5(B.afx,B.adT,3,"jpeg")
-B.aht=s([82,73,70,70,null,null,null,null,87,69,66,80],t._)
-B.adB=new A.v5(B.aht,B.Gz,4,"webp")
-B.agV=s([66,77],t._)
+B.adF=new A.v5(B.afw,B.adT,3,"jpeg")
+B.ahs=s([82,73,70,70,null,null,null,null,87,69,66,80],t._)
+B.adB=new A.v5(B.ahs,B.Gz,4,"webp")
+B.agU=s([66,77],t._)
 B.adI=new A.xF(4,"bmp")
 B.adR=new A.rU(B.adI,!1,6,"bmp")
-B.adA=new A.v5(B.agV,B.adR,5,"bmp")
-B.agA=s([B.adE,B.adD,B.adC,B.adF,B.adB,B.adA],A.aQ("a1<v5>"))
+B.adA=new A.v5(B.agU,B.adR,5,"bmp")
+B.agz=s([B.adE,B.adD,B.adC,B.adF,B.adB,B.adA],A.aQ("a1<v5>"))
 B.AL=new A.a31(0,"named")
 B.VA=new A.a31(1,"anonymous")
-B.agJ=s([B.AL,B.VA],A.aQ("a1<a31>"))
+B.agI=s([B.AL,B.VA],A.aQ("a1<a31>"))
 B.rm=s(["January","February","March","April","May","June","July","August","September","October","November","December"],t.s)
 B.ajL=s([0.41233895,0.35762064,0.18051042],t.n)
-B.ahX=s([0.2126,0.7152,0.0722],t.n)
+B.ahW=s([0.2126,0.7152,0.0722],t.n)
 B.anZ=s([0.01932141,0.11916382,0.95034478],t.n)
-B.agL=s([B.ajL,B.ahX,B.anZ],t.zg)
-B.agM=s(["SCHEDULE","LIVE & HISTORY"],t.s)
+B.agK=s([B.ajL,B.ahW,B.anZ],t.zg)
+B.agL=s(["SCHEDULE","LIVE & HISTORY"],t.s)
 B.GY=s([0,4,12,1,5,13,3,7,15],t.t)
 B.GZ=s(["All","Expired","Spoiled","Prep Error","Damaged","Returned","Other"],t.s)
-B.agU=s([65533],t.t)
-B.agZ=s(["a","s","d","f","g","h","j","k","l"],t.s)
+B.agT=s([65533],t.t)
+B.agY=s(["a","s","d","f","g","h","j","k","l"],t.s)
 B.aQ2=new A.mZ(0,1)
 B.aQ7=new A.mZ(0.5,1)
 B.aQa=new A.mZ(0.5375,0.75)
@@ -227898,30 +227830,30 @@ B.aQb=new A.mZ(0.8875,0.25)
 B.aQ9=new A.mZ(0.925,0.5)
 B.aQ3=new A.mZ(0.9625,0.75)
 B.aQ4=new A.mZ(1,1)
-B.ahu=s([B.aQ2,B.aQ7,B.aQa,B.aQc,B.aQ8,B.aQ6,B.aQ5,B.aQb,B.aQ9,B.aQ3,B.aQ4],A.aQ("a1<mZ>"))
+B.aht=s([B.aQ2,B.aQ7,B.aQa,B.aQc,B.aQ8,B.aQ6,B.aQ5,B.aQb,B.aQ9,B.aQ3,B.aQ4],A.aQ("a1<mZ>"))
 B.dO=new A.w6(0,"left")
 B.cL=new A.w6(1,"right")
 B.p6=new A.w6(3,"justify")
 B.a5=new A.w6(4,"start")
 B.iu=new A.w6(5,"end")
-B.ahx=s([B.dO,B.cL,B.S,B.p6,B.a5,B.iu],A.aQ("a1<w6>"))
+B.ahw=s([B.dO,B.cL,B.S,B.p6,B.a5,B.iu],A.aQ("a1<w6>"))
 B.dY=new A.qI(0,"dial")
 B.fd=new A.qI(1,"input")
 B.kO=new A.qI(2,"dialOnly")
 B.hU=new A.qI(3,"inputOnly")
-B.ahz=s([B.dY,B.fd,B.kO,B.hU],A.aQ("a1<qI>"))
+B.ahy=s([B.dY,B.fd,B.kO,B.hU],A.aQ("a1<qI>"))
 B.aiX=s([2,1.13276676],t.n)
-B.afX=s([2.18349805,1.20311921],t.n)
+B.afW=s([2.18349805,1.20311921],t.n)
 B.amr=s([2.33888662,1.28698796],t.n)
-B.amB=s([2.48660575,1.36351941],t.n)
-B.ahM=s([2.62226596,1.44717976],t.n)
-B.aie=s([2.7514899,1.53385819],t.n)
-B.akw=s([3.36298265,1.98288283],t.n)
+B.amA=s([2.48660575,1.36351941],t.n)
+B.ahL=s([2.62226596,1.44717976],t.n)
+B.aic=s([2.7514899,1.53385819],t.n)
+B.akv=s([3.36298265,1.98288283],t.n)
 B.aje=s([4.08649929,2.23811846],t.n)
-B.ak6=s([4.85481134,2.47563463],t.n)
-B.ahW=s([5.62945551,2.72948597],t.n)
+B.ak5=s([4.85481134,2.47563463],t.n)
+B.ahV=s([5.62945551,2.72948597],t.n)
 B.aiZ=s([6.43023796,2.98020421],t.n)
-B.H_=s([B.aiX,B.afX,B.amr,B.amB,B.ahM,B.aie,B.akw,B.aje,B.ak6,B.ahW,B.aiZ],t.zg)
+B.H_=s([B.aiX,B.afW,B.amr,B.amA,B.ahL,B.aic,B.akv,B.aje,B.ak5,B.ahV,B.aiZ],t.zg)
 B.aSj=new A.O(1,0.24705882352941178,0.24705882352941178,0.27450980392156865,B.y)
 B.aPb=new A.jS("obsidian","Obsidian","Monochrome Pro",B.nv,B.jV)
 B.a1R=new A.O(1,0.3568627450980392,0.7843137254901961,0.984313725490196,B.y)
@@ -227973,54 +227905,166 @@ B.a0Z=new A.O(1,0.6313725490196078,0.3843137254901961,0.027450980392156862,B.y)
 B.aS6=new A.O(1,0.5215686274509804,0.30196078431372547,0.054901960784313725,B.y)
 B.aP6=new A.jS("gold","Gold","Bistro / Luxe",B.a0l,B.a0Z)
 B.H0=s([B.aPb,B.aP7,B.aPd,B.aPa,B.aPf,B.aP8,B.aPe,B.aPc,B.aP5,B.aP9,B.aP4,B.aP6],A.aQ("a1<jS>"))
-B.ahH=s(["AM","PM"],t.s)
+B.ahG=s(["AM","PM"],t.s)
 B.H1=s(["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],t.s)
-B.ahK=s(["Arial"],t.s)
-B.ahL=s([B.us,B.ut],A.aQ("a1<Pd>"))
+B.ahJ=s(["Arial"],t.s)
+B.ahK=s([B.us,B.ut],A.aQ("a1<Pd>"))
 B.H2=s(["Auto","Monthly","Quarterly","Yearly"],t.s)
-B.ahO=s(["BC","AD"],t.s)
+B.avY=new A.hz("Tap Sign Up, choose Owner, and configure your company name, brand logo, and primary/secondary accent colors.","Create Your Owner Workspace")
+B.awh=new A.hz("Set your branch location (used for timezone & weather context), VAT rate, and Simple or Advance Recipe inventory mode.","Configure Your First Branch")
+B.awa=new A.hz("In Inventory, add categories, products, and recipe ingredients. In POS \u2192 Cashier, create cashier profiles with 4-digit PINs.","Add Menu Items & Cashiers")
+B.axi=new A.hz("Open Station Tools on each extra POS terminal, KDS TV, or Self-Order Kiosk to display its pairing QR code (or copy the pairing token), then scan and approve the slot from POS \u2192 Devices.","Pair Counter, Kitchen & Kiosk Devices")
+B.als=s([B.avY,B.awh,B.awa,B.axi],t.pT)
+B.axR=new A.wG(["5-Min Setup","Quick Start",B.als,"From brand onboarding to ringing up your first live order.","Launch Your First Branch"])
+B.awB=new A.hz("Check the 14-day Actual vs. Expected sales chart in Overview and tap any date pill to zoom into hourly store activity.","Monitor Combined Performance")
+B.awu=new A.hz("Switch Today, 7 Days, Month, or All Time (auto-rolling Monthly \u2192 Quarterly \u2192 Yearly) to compare branch trends side by side.","Compare Branches in Sales")
+B.awp=new A.hz("Send secure invitations under Team and approve pending staff or branch requests in Approvals.","Invite Managers & Review Approvals")
+B.awx=new A.hz("Review chronological changes under More \u2192 Audit Logs and adjust branch seats or POS/KDS/Kiosk slots in Billing.","Audit Logs & Modular Billing")
+B.amL=s([B.awB,B.awu,B.awp,B.awx],t.pT)
+B.axY=new A.wG(["Web \xb7 Desktop \xb7 Phone","Workspace Owner",B.amL,"Compare branches, invite managers, approve requests, and track billing.","Multi-Branch Oversight & Governance"])
+B.awk=new A.hz("Check Today for live vs. expected pace and today's prep breakdown, Yesterday for post-day recaps, and Tomorrow for next-day prep.","Start Shifts on Overview & AI Insight")
+B.awA=new A.hz("Link ingredients to recipe-based items in Inventory (unlinked items stay safely hidden from Cashier). Use Batch Restock & Waste Logs.","Manage Products & Recipe BOM")
+B.aw5=new A.hz("Mark weekly closed days (e.g., Sundays) and holiday exceptions in Settings \u2192 Operating Calendar so closed days never distort AI forecasts.","Set Your Operating Calendar")
+B.ax_=new A.hz("Manage cashier profiles, active shifts, connected devices, and transaction receipts from the POS tab.","Track Cashiers, Shifts & Transactions")
+B.agP=s([B.awk,B.awA,B.aw5,B.ax_],t.pT)
+B.axX=new A.wG(["Web \xb7 Desktop \xb7 Phone","Branch Manager",B.agP,"Keep recipes accurate, schedule closures, and check daily prep targets.","Daily Operations, Inventory & AI Prep"])
+B.awl=new A.hz("Enter your 4-digit Cashier PIN to start your shift. Switch cashiers at the counter without signing out the branch.","Clock In & Switch by PIN")
+B.ax7=new A.hz("Select Dine-In (with table) or Take-Out, add modifiers or kitchen notes, and toggle SC/PWD for automatic VAT-exempt + 20% discount math.","Build Orders & SC/PWD Discounts")
+B.awH=new A.hz("Orders stay visible until both Payment and Order preparation complete. Print the single original receipt upon payment without closing prep early.","Track Active Pending Orders")
+B.aw0=new A.hz("Pair a 58mm/80mm Bluetooth or system printer in Settings. Offline orders queue locally in SQLite and sync automatically once Wi-Fi returns.","Print & Keep Selling Offline")
+B.amU=s([B.awl,B.ax7,B.awH,B.aw0],t.pT)
+B.axT=new A.wG(["Desktop \xb7 Tablet","POS Terminal",B.amU,"Ring up orders, apply SC/PWD discounts, and print receipts reliably.","Fast Counter Checkout & Offline Sync"])
+B.awJ=new A.hz("Tap Station Tools \u2192 Kitchen Display (KDS) on the Welcome screen to show the pairing QR code (or copy the token) and have your Workspace Owner or Branch Manager scan and approve the slot.","Pair via QR or Pairing Token")
+B.awm=new A.hz("Counter and Kiosk orders appear immediately with order number, Dine-In/Take-Out badge, variants, and kitchen notes.","Follow Incoming Tickets Live")
+B.axj=new A.hz("Tap Complete when dishes are ready, or send an out-of-stock / replacement request straight back to the cashier.","Mark Complete or Flag Shortages")
+B.avZ=new A.hz("If kitchen Wi-Fi drops, a full-screen OFFLINE alert surfaces immediately so no ticket is missed silently.","Room-Readable Offline Guard")
+B.anx=s([B.awJ,B.awm,B.axj,B.avZ],t.pT)
+B.axU=new A.wG(["Tablet \xb7 Kitchen TV","Kitchen (KDS)",B.anx,"Zero-login station paired directly to your branch.","Live Kitchen Ticket Queue"])
+B.axd=new A.hz("Pair as Self-Order Kiosk and customize your display showcase with a brand wallpaper or automatic top-selling dishes.","Pair & Style the Attract Screen")
+B.aw4=new A.hz("Guests pick Dine-In or Take-Out, customize items, and type their name or notes using the built-in zero-latency touch keyboard.","Fast Touch Ordering & Keyboard")
+B.ax0=new A.hz("Digital payments print both the Order Ticket and original Receipt immediately; Cash orders print a queue slip for the cashier.","Digital Pay or Pay at Counter")
+B.awF=new A.hz("Exiting Kiosk mode requires Manager approval so customers stay safely inside the ordering flow.","Manager-Locked Exit")
+B.an9=s([B.axd,B.aw4,B.ax0,B.awF],t.pT)
+B.axZ=new A.wG(["Touchscreen \xb7 Stand","Self-Order Kiosk",B.an9,"Branded attract showcase, zero-lag touch keyboard, and ticket routing.","Guest Self-Ordering Station"])
+B.H3=s([B.axR,B.axY,B.axX,B.axT,B.axU,B.axZ],A.aQ("a1<+badge,label,steps,sub,title(i,i,L<+body,title(i,i)>,i,i)>"))
+B.ahN=s(["BC","AD"],t.s)
 B.axW=new A.zG(["Oversee every branch from one command center \u2014 compare revenue across stores, review AI forecasts, manage billing slots, and inspect audit logs.",B.xf,"Web \xb7 Desktop \xb7 Phone","Workspace Owner","Owner"])
-B.axR=new A.zG(["Configure menus and recipe ingredients, log batch restocks or waste, manage cashier PIN profiles, and drill into hourly branch sales vs. expected pace.",B.fU,"Web \xb7 Desktop \xb7 Phone","Branch Manager","Admin"])
+B.axQ=new A.zG(["Configure menus and recipe ingredients, log batch restocks or waste, manage cashier PIN profiles, and drill into hourly branch sales vs. expected pace.",B.fU,"Web \xb7 Desktop \xb7 Phone","Branch Manager","Admin"])
 B.axV=new A.zG(["Built for rush hour: instant PIN shift switching, offline-first order queue, ESC/POS thermal receipts, pending orders board, and end-of-shift cash count.",B.d_,"Desktop \xb7 Tablet","POS Terminal","Cashier"])
 B.abe=new A.a4(57749,"Lucide500","lucide_icons_flutter",!1)
-B.axT=new A.zG(["Dedicated real-time kitchen queue showing live prep tickets, item notes, and one-tap Preparing \u2192 Complete transitions.",B.abe,"Wall TV \xb7 Tablet","Kitchen Display (KDS)","Kitchen"])
+B.axS=new A.zG(["Dedicated real-time kitchen queue showing live prep tickets, item notes, and one-tap Preparing \u2192 Complete transitions.",B.abe,"Wall TV \xb7 Tablet","Kitchen Display (KDS)","Kitchen"])
 B.aau=new A.a4(58634,"Lucide500","lucide_icons_flutter",!1)
 B.ay_=new A.zG(["Guest-facing visual menu with instant ticket routing straight to KDS and counter/digital checkout so queues move faster.",B.aau,"Touch Stand \xb7 Tablet","Self-Order Kiosk","Guest"])
-B.xD=s([B.axW,B.axR,B.axV,B.axT,B.ay_],A.aQ("a1<+detail,icon,platforms,role,tag(i,a4,i,i,i)>"))
-B.ahR=s(["-apple-system","BlinkMacSystemFont"],t.s)
-B.H3=s(["BlinkMacSystemFont"],t.s)
-B.ahV=s([18,15,10,12,15,18,15,12,12],t.n)
+B.xE=s([B.axW,B.axQ,B.axV,B.axS,B.ay_],A.aQ("a1<+detail,icon,platforms,role,tag(i,a4,i,i,i)>"))
+B.ahQ=s(["-apple-system","BlinkMacSystemFont"],t.s)
+B.H4=s(["BlinkMacSystemFont"],t.s)
+B.ahU=s([18,15,10,12,15,18,15,12,12],t.n)
 B.W4=new A.fR("Order Details")
 B.VR=new A.fR("Payment Process")
-B.ahY=s([B.W4,B.VR],t.X2)
-B.ai1=s([0.1,0.5,0.9],t.n)
-B.ai3=s(["Daily"],t.s)
-B.ai4=s(["Daily","Weekly"],t.s)
-B.ai6=s([B.lr],t.UW)
-B.H4=s(["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],t.s)
-B.H5=s(["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],t.s)
-B.aid=s([B.lr,B.vL,B.vM],t.UW)
-B.aij=s([0,0.025,0.095,0.24,0.48,0.77,1],t.n)
-B.aik=s([0,0.16,0.34,0.54,0.72,0.88,1],t.n)
-B.H6=s(["MON","TUE","WED","THU","FRI","SAT","SUN"],t.s)
+B.ahX=s([B.W4,B.VR],t.X2)
+B.ai0=s([0.1,0.5,0.9],t.n)
+B.ai2=s(["Daily"],t.s)
+B.ai3=s(["Daily","Weekly"],t.s)
+B.ai5=s([B.lr],t.UW)
+B.H5=s(["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],t.s)
+B.H6=s(["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],t.s)
+B.aib=s([B.lr,B.vL,B.vM],t.UW)
+B.aih=s([0,0.025,0.095,0.24,0.48,0.77,1],t.n)
+B.aii=s([0,0.16,0.34,0.54,0.72,0.88,1],t.n)
+B.H7=s(["MON","TUE","WED","THU","FRI","SAT","SUN"],t.s)
 B.Ft=new A.I3("tnum")
 B.aJ=s([B.Ft],t.xS)
 B.a8r=new A.I3("zero")
-B.xE=s([B.Ft,B.a8r],t.xS)
+B.xF=s([B.Ft,B.a8r],t.xS)
 B.eW=new A.tK(0,"label")
 B.ed=new A.tK(1,"avatar")
 B.hW=new A.tK(2,"deleteIcon")
-B.aip=s([B.eW,B.ed,B.hW],A.aQ("a1<tK>"))
-B.air=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
-B.ais=s(["Bluetooth Card Swiper","USB Card Reader","Maya Terminal","External EDC Terminal"],t.s)
-B.ait=s([0,0.35,0.65,1],t.n)
-B.aiv=s(["Identity","Credentials","Branches","Billing"],t.s)
-B.aiD=s([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298],t.t)
+B.ain=s([B.eW,B.ed,B.hW],A.aQ("a1<tK>"))
+B.aip=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
+B.aiq=s(["Bluetooth Card Swiper","USB Card Reader","Maya Terminal","External EDC Terminal"],t.s)
+B.air=s([0,0.35,0.65,1],t.n)
+B.ait=s(["Identity","Credentials","Branches","Billing"],t.s)
+B.aiB=s([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298],t.t)
+B.dc={id:0,title:1,summary:2,category:3,scopes:4,keywords:5,steps:6,escalate_hint:7}
+B.mc=s(["owner"],t.s)
+B.anK=s(["payment breakdown","empty","zero","blank","missing","gcash","maya","cash","card","paymongo","sales report","chart"],t.s)
+B.ajy=s(["Confirm the selected branch and date range include completed paid transactions.","Pull down or tap Refresh on Overview or Sales Report to reload the latest rows.","Verify that recent branch transactions were synced if the store experienced an internet outage.","If Sales totals show revenue while Payment Breakdown remains blank across every date range, submit a Payment / Order report so the developer can check your payment read access."],t.s)
+B.aq8=new A.bF(B.dc,["owner_payment_breakdown","Payment breakdown is empty or missing totals","Why the payment method chart can appear blank and what to check first.","Analytics & Reports",B.mc,B.anK,B.ajy,"Include a screenshot of the selected date range and whether Sales totals show figures above zero."],t.yf)
+B.aln=s(["sales","total","mismatch","difference","branch","delay","not updating","wrong total","overview"],t.s)
+B.agV=s(["Confirm you selected the exact same branch filter instead of All Branches.","Compare matching date windows \u2014 an active shift can span midnight while Owner reports group by business day.","Verify that the branch finished syncing any queued offline orders.","Check that voided or refunded orders are excluded on both views before escalating."],t.s)
+B.aqi=new A.bF(B.dc,["owner_analytics_refresh","Owner totals do not match a branch report","Common causes for delays or differences between branch figures and Owner analytics.","Analytics & Reports",B.mc,B.aln,B.agV,"If totals still differ after syncing, attach a screenshot of both figures along with the exact date."],t.yf)
+B.akT=s(["edit product","add product","add item","inventory","recipe","owner","permission","access","manager","admin"],t.s)
+B.aiN=s(["Owner accounts focus on monitoring: cross-branch sales and analytics, branch status and metadata, team access, merged notifications, audit logs, and billing.","Menu items, recipes, ingredients, stock updates, and branch device management live inside the branch Admin account.","Sign in with a branch Admin account whenever you need to modify products or inventory for that branch."],t.s)
+B.aq9=new A.bF(B.dc,["owner_branch_scope","Why menu editing is handled inside the Admin account","STRUIX separates Owner monitoring from daily branch management.","Account & Access",B.mc,B.akT,B.aiN,"Need an Admin login for yourself or a branch lead? Open the Team tab and send an invite."],t.yf)
+B.akO=s(["invite","invitation","manager","admin","staff","team","email","access","role","remove"],t.s)
+B.akR=s(["Open the Team tab and select the branch you want to assign.","Check the email address for typos or trailing spaces before sending the invite.","Ask the recipient to check their spam or promotions folder if the invitation does not arrive within a few minutes.","If an invited user shows the wrong branch or role after accepting, revoke and resend the invitation or submit a report."],t.s)
+B.aqp=new A.bF(B.dc,["owner_team_invite","Invite a branch manager or manage team access","Add an Admin to a branch or revoke access when staff changes.","Account & Access",B.mc,B.akO,B.akR,"Include the branch name and the approximate time the invite was sent (never share passwords)."],t.yf)
+B.ao2=s(["billing","plan","slot","add-on","price","pricing","catalog tier","limit","upgrade","subscription"],t.s)
+B.anM=s(["Each active branch base includes 1 primary terminal slot and up to 50 menu products.","Open Billing & Plan to review active usage per branch, or Settings > Prices / Billing to view full add-on and catalog tier pricing.","After completing an upgrade, ask the branch Admin to refresh or reopen the app so updated limits load immediately."],t.s)
+B.aqh=new A.bF(B.dc,["owner_billing_slots","Manage branch plans and extra capacity","How base branch limits, add-on slots, and product catalog tiers apply.","Billing & Plan",B.mc,B.ao2,B.anM,"If a completed payment does not unlock your upgrade within a few minutes, submit a Payment / Order report with a screenshot of the receipt."],t.yf)
+B.ahO=s(["offline","no internet","wifi","sync","slow","stale","reconnect","connection","loading"],t.s)
+B.ami=s(["Confirm your device has working internet access by opening another website or app.","Wait 15 to 30 seconds after reconnecting, then trigger a manual refresh on the active dashboard tab.","Close and reopen STRUIX POS if charts stay frozen on an offline state even with active internet."],t.s)
+B.aq7=new A.bF(B.dc,["owner_offline_sync","Owner dashboard is offline or slow to update","Steps to refresh branch metrics after a dropped connection.","Sync & Connection",B.mc,B.ahO,B.ami,"Mention whether the issue affects all branches or only one specific branch."],t.yf)
+B.oe=s(["admin"],t.s)
+B.aie=s(["simple","advance","inventory","mode","recipe","ingredients","makeable","left","difference","switch"],t.s)
+B.akA=s(["Simple mode tracks stock directly on each product (for example, '40 left'). Best for pre-packed goods or items without per-serving measurements.","Advance mode links each product to an ingredient recipe and computes how many servings are 'makeable' from your live ingredient batches.","You can view or change your branch mode in System Preferences. Add your ingredients and recipes before switching a live branch to Advance."],t.s)
+B.aqe=new A.bF(B.dc,["admin_simple_vs_advance","Difference between Simple and Advance inventory mode","Choose direct product stock counts or automatic recipe-based ingredient tracking.","Inventory & Recipes",B.oe,B.aie,B.akA,"If a product displays an unexpected count after switching modes, include the product name in a report."],t.yf)
+B.asH={id:0,title:1,summary:2,category:3,scopes:4,inventory_modes:5,keywords:6,steps:7,escalate_hint:8}
+B.alb=s(["advance"],t.s)
+B.al4=s(["no recipe","warning","badge","makeable","zero","ingredients","orange","deduct","missing recipe"],t.s)
+B.ahE=s(["In Advance inventory mode, 'No recipe' means the product has no ingredient quantities attached yet, so stock cannot be calculated or deducted automatically.","Make sure every required ingredient exists under Ingredients with a consistent unit (g, ml, pcs).","Open the product card, tap Edit, enter the exact ingredient quantities per serving, and save.","Return to the product grid \u2014 the warning clears automatically and shows the live makeable count."],t.s)
+B.ari=new A.bF(B.asH,["admin_no_recipe_badge","Product shows a 'No recipe' warning","Why Advance mode flags an item and how to attach ingredients.","Inventory & Recipes",B.oe,B.alb,B.al4,B.ahE,"If the warning remains after saving a recipe and reloading, attach a screenshot of the product edit screen."],t.yf)
+B.alv=s(["variant","variants","bundle","bundles","combo","size","flavor","value meal","box","stock"],t.s)
+B.akw=s(["Use Variants when a single dish has selectable sizes or flavors with their own pricing or ingredient portions.","Use Bundles for meal combos or group boxes built from existing products so selling 1 bundle deducts every included item.","If a bundle shows fewer servings left than expected, check each component item \u2014 bundle availability is capped by its lowest-stock item."],t.s)
+B.aqn=new A.bF(B.dc,["admin_variants_bundles","Set up product variants or meal bundles","How sizes, flavors, and combo boxes calculate remaining stock.","Inventory & Recipes",B.oe,B.alv,B.akw,"List the bundle name and whichever included component looks miscalculated."],t.yf)
+B.aiA=s(["restock","batch","delivery","waste","spoilage","expired","expiry","adjustment","stock"],t.s)
+B.aok=s(["Open Ingredients, select the delivered item, and log a restock batch with the exact unit, quantity, and expiry date (when tracked).","Log spoiled, dropped, or expired stock as Waste instead of overwriting counts manually so loss metrics and forecasts remain accurate.","Confirm the measurement unit matches your recipe unit (for example, enter 1000 g when a recipe deducts in grams)."],t.s)
+B.aq6=new A.bF(B.dc,["admin_restock_waste","Record a batch restock or log wasted ingredients","Keep inventory accurate when deliveries arrive or stock spoils.","Inventory & Recipes",B.oe,B.aiA,B.aok,"If a restock batch fails to save or submits twice, report it as a Bug / Error immediately."],t.yf)
+B.afT=s(["offline","no internet","wifi","sync","not updating","refresh","reconnect","connection"],t.s)
+B.ajo=s(["Do not clear local app storage while branch updates are pending sync.","Confirm the device has an active internet connection by loading a regular webpage.","Leave STRUIX POS open for 30 to 60 seconds after reconnecting so background sync finishes cleanly.","If numbers still do not refresh, close and reopen the app normally without clearing data."],t.s)
+B.aqc=new A.bF(B.dc,["admin_offline_sync","Branch inventory or dashboard data is not updating","Safely restore syncing after an internet interruption.","Sync & Connection",B.oe,B.afT,B.ajo,"Include the approximate time updates stopped appearing and which tab is affected."],t.yf)
+B.oi=s(["pos"],t.s)
+B.ajD=s(["pending","checkout","stuck","paymongo","gcash","maya","card","order","double charge","freeze","payment"],t.s)
+B.ak_=s(["Pause before charging the same digital payment a second time.","For GCash, Maya, or QR payments, verify the customer's completed confirmation screen and reference number, then refresh Pending Orders.","Check the connection status inside the More drawer. Cash orders work offline, while digital QR payments need internet access to confirm.","If the customer was debited while the order remains stuck in Pending, notify your manager and submit an urgent Payment / Order report with a screenshot."],t.s)
+B.aqk=new A.bF(B.dc,["pos_checkout_pending","Order is stuck in Pending or will not finish checkout","Verify payment state safely without double-charging a customer.","Orders & Checkout",B.oi,B.ajD,B.ak_,"Include the order total, time, and whether the customer received a payment confirmation."],t.yf)
+B.akk=s(["printer","receipt","bluetooth","usb","not printing","disconnect","paper","auto print","thermal"],t.s)
+B.ahT=s(["Check that the printer is powered on, thermal paper is loaded facing the print head, and the cover latch is shut firmly.","Open the More drawer and verify the Receipt Printer card matches your setup (USB vs. Bluetooth).","For Bluetooth: confirm the printer is paired in system Bluetooth settings and not held by another device, then re-select it in More.","For USB: unplug and reconnect the cable directly to the terminal (bypass loose hubs), then refresh the printer status.","Verify Auto-Print Receipt or Auto-Print Order Ticket is enabled if manual reprints succeed while automatic prints do not."],t.s)
+B.aqd=new A.bF(B.dc,["pos_receipt_printer","Bluetooth or USB receipt printer is not printing","Quick checks for paper orientation, connection mode, and auto-print toggles.","Printers & Hardware",B.oi,B.akk,B.ahT,"Share the printer model, connection mode (USB or Bluetooth), and exact status text shown in More."],t.yf)
+B.aod=s(["x-reading","z-reading","x reading","z reading","shift","close","closing","report","cash count"],t.s)
+B.anq=s(["Run an X-Reading anytime during an open shift to view running totals without closing the shift.","Run a Z-Reading only at end-of-shift or closing time after settling open orders and counting the drawer.","Open the More drawer on the POS screen to launch the reading, and make sure your receipt printer is connected if you need a printout."],t.s)
+B.aqf=new A.bF(B.dc,["pos_shift_readings","Print an X-Reading mid-shift or Z-Reading when closing","When to run each reading and where to launch it on the POS.","Shifts & Readings",B.oi,B.aod,B.anq,"If printed totals disagree with on-screen transactions, attach a photo or screenshot of both."],t.yf)
+B.ai7=s(["pin","forgot","reset","switch cashier","end session","login","lock","profile"],t.s)
+B.alm=s(["Open the More drawer and tap End Session to switch to the next cashier without unpairing the terminal.","If you forgot your PIN, stop guessing repeatedly and ask your branch Admin to reset it from the Admin dashboard.","Check the branch name at the top of the More drawer to confirm the terminal is paired to the right branch."],t.s)
+B.aqj=new A.bF(B.dc,["pos_pin_switch","Switch cashier profile or reset a forgotten PIN","Hand off a POS terminal between shifts or recover PIN access.","Account & Access",B.oi,B.ai7,B.alm,"Submit a report only if your branch Admin also cannot update the cashier profile."],t.yf)
+B.ajT=s(["offline","no internet","wifi","sync","queue","queued orders","reconnect","connection"],t.s)
+B.amj=s(["Do not uninstall the app or clear app storage while orders are queued offline \u2014 doing so removes unsynced local records.","Test Wi-Fi or mobile data by opening a webpage on the terminal.","Keep the POS app open for 30 to 60 seconds after internet returns so queued orders upload in sequence.","If the status stays stuck on Offline despite active internet, restart the app without clearing data."],t.s)
+B.aql=new A.bF(B.dc,["pos_offline_sync","POS is offline or queued orders have not synced","Protect unsynced offline sales and flush the queue once Wi-Fi returns.","Sync & Connection",B.oi,B.ajT,B.amj,"Include how many orders appear queued and the time the outage started."],t.yf)
+B.xP=s(["kds"],t.s)
+B.aoi=s(["kds","orders","tickets","missing","not showing","realtime","refresh","kitchen","delay"],t.s)
+B.ak3=s(["Tap the Refresh Orders button in the top-right bar to force an immediate ticket reload.","Verify the branch name shown under the KDS header matches the branch taking orders on the POS or Kiosk.","Check that the display still has a stable Wi-Fi or Ethernet connection.","Confirm the order is actually paid and sent to kitchen rather than still sitting unpaid in Pending on the POS."],t.s)
+B.aqo=new A.bF(B.dc,["kds_orders_missing","New paid orders are not appearing on the KDS","Reconnect realtime ticket updates and verify branch matching.","Kitchen Display",B.xP,B.aoi,B.ak3,"Note the order number that appeared on the POS but failed to show on the KDS."],t.yf)
+B.ahh=s(["served","deny","replacement","flag","remote","d-pad","tv","touch","controls","complete"],t.s)
+B.ak8=s(["Tap directly on a ticket's action buttons on touch screens, or use your TV remote arrow keys to highlight a ticket first.","Use Served once every item on the ticket is plated and ready for pickup.","Use Flag Item for Replacement if a single dish must be remade rather than cancelling the entire ticket.","Only use Deny Order when the kitchen cannot fulfill the order and notify the cashier immediately."],t.s)
+B.aqg=new A.bF(B.dc,["kds_ticket_actions","Mark tickets served, deny orders, or flag replacements","Using touch or TV remote D-pad controls on the Kitchen Display.","Kitchen Display",B.xP,B.ahh,B.ak8,"Report if a button tap completes without clearing the ticket after refreshing."],t.yf)
+B.ahM=s(["unpair","clear access","pair","pairing","code","expired","reconnect","reset","offline"],t.s)
+B.aiG=s(["For temporary freezes or dropped Wi-Fi, close and reopen the app first \u2014 do not clear access unless you need to re-pair.","Check that the device date and time are set automatically so session checks stay valid.","If moving this display to a different branch or replacing a slot, tap Clear KDS access, reopen Station Tools \u2192 Kitchen Display (KDS), and have your Workspace Owner or Branch Manager scan the new QR code (or approve the pairing token)."],t.s)
+B.aqm=new A.bF(B.dc,["kds_connection_unpair","Reconnect or reset KDS terminal pairing","When to restart the screen vs. using Clear KDS access.","Kitchen Display",B.xP,B.ahM,B.aiG,"Include any pairing error message shown on screen."],t.yf)
+B.xQ=s(["kiosk"],t.s)
+B.ahx=s(["kiosk","menu","price","outdated","sold out","sync","catalog","update"],t.s)
+B.ahz=s(["Confirm the Kiosk has an active internet connection.","Wait for any active customer session to finish and return to the attract screen.","Restart the Kiosk app to pull a fresh catalog sync from the server if edited prices or photos have not refreshed."],t.s)
+B.aqb=new A.bF(B.dc,["kiosk_menu_outdated","Menu items or prices on the Kiosk look outdated","Pull the latest catalog snapshot after Admin menu updates.","Self-Order Kiosk",B.xQ,B.ahx,B.ahz,"List the product name still displaying the previous price or status."],t.yf)
+B.ajV=s(["kiosk","kds","kitchen display","disabled","paused","unavailable","pair"],t.s)
+B.ajR=s(["Self-Order Kiosk sends paid orders straight to the kitchen queue, so the branch KDS must be enabled and paired before turning on the Kiosk.","Ask your branch Admin to verify both KDS and Kiosk toggles and available station slots.","Confirm the KDS display is online so incoming paid orders are not missed."],t.s)
+B.aqq=new A.bF(B.dc,["kiosk_requires_kds","Kiosk ordering requires an active Kitchen Display","Why Kiosk must be paired alongside a branch KDS.","Self-Order Kiosk",B.xQ,B.ajV,B.ajR,"Note whether the KDS toggle is already active in the branch Admin preferences."],t.yf)
+B.alF=s(["kiosk","payment","qr","gcash","maya","timeout","failed","charged","checkout"],t.s)
+B.aiy=s(["Ask the customer to check their wallet app history before scanning a new QR code.","If no deduction occurred, they can safely place the order again on the Kiosk.","If money was deducted despite the timeout, check the KDS/POS orders list with the cashier and submit an urgent Payment / Order report if the order is missing."],t.s)
+B.aqa=new A.bF(B.dc,["kiosk_payment_timeout","Customer QR payment timed out during checkout","Verify payment status at the counter before letting a customer retry.","Self-Order Kiosk",B.xQ,B.alF,B.aiy,"Include the amount, timestamp, and payment reference number."],t.yf)
+B.aiD=s([B.aq8,B.aqi,B.aq9,B.aqp,B.aqh,B.aq7,B.aqe,B.ari,B.aqn,B.aq6,B.aqc,B.aqk,B.aqd,B.aqf,B.aqj,B.aql,B.aqo,B.aqg,B.aqm,B.aqb,B.aqq,B.aqa],t.Y)
 B.TE=new A.m1(B.o5,B.o5,"Overview","Overview","Company-wide sales pace, AI insights, and branch health")
 B.TH=new A.m1(B.lS,B.lS,"Analytics","Analytics","Cross-branch revenue reports, payment mix, and forecasts")
 B.TA=new A.m1(B.c5,B.c5,"Branches","Branches","Store locations, operating hours, VAT rates, and terminals")
 B.TC=new A.m1(B.r9,B.r9,"Team","Team & Access","Managers, cashiers, roles, and branch access approvals")
-B.aiG=s([B.TE,B.TH,B.TA,B.TC],t.Hd)
+B.aiF=s([B.TE,B.TH,B.TA,B.TC],t.Hd)
 B.aiJ=s(["ingredients","products","ai_analysis_reports","ai_daily_product_sales","ai_forecasts","transactions","orders","waste_logs","branches","branch_weekly_schedules","branch_schedule_exceptions"],t.s)
 B.aiK=s(["Hourly"],t.s)
 B.UA=new A.cW(0,0)
@@ -228049,14 +228093,14 @@ B.aMF=new A.cW(22,0)
 B.aMG=new A.cW(23,0)
 B.aiL=s([B.UA,B.UE,B.UF,B.UG,B.UH,B.UI,B.UJ,B.UK,B.Ag,B.Ah,B.UB,B.UC,B.UD,B.aMw,B.aMx,B.aMy,B.aMz,B.aMA,B.aMB,B.aMC,B.aMD,B.aME,B.aMF,B.aMG],t.JN)
 B.Wi=new A.nn("",6,"userDeleted")
-B.H7=s([B.l_,B.kZ,B.iE,B.l0,B.n5,B.uu,B.Wi,B.B7],A.aQ("a1<nn>"))
+B.H8=s([B.l_,B.kZ,B.iE,B.l0,B.n5,B.uu,B.Wi,B.B7],A.aQ("a1<nn>"))
 B.aiV=s([0,0.06,0.94,1],t.n)
 B.axC=new A.Fz("Set your brand name, restaurant type, logo, and theme color preset.","01","Workspace Identity")
 B.axm=new A.Fz("Create your administrator login, contact details, and secure password.","02","Owner Credentials")
 B.axt=new A.Fz("Add store locations, POS/KDS/Kiosk slots, and product catalog limits.","03","Branches & Station Tools")
 B.axF=new A.Fz("Review your itemized monthly plan and launch your workspace.","04","Billing Summary")
-B.xF=s([B.axC,B.axm,B.axt,B.axF],A.aQ("a1<+desc,num,title(i,i,i)>"))
-B.H8=s(["orders","payments","order_items","transactions","transaction_items"],t.s)
+B.xG=s([B.axC,B.axm,B.axt,B.axF],A.aQ("a1<+desc,num,title(i,i,i)>"))
+B.H9=s(["orders","payments","order_items","transactions","transaction_items"],t.s)
 B.dQ=new A.ki(0,"icon")
 B.ee=new A.ki(1,"input")
 B.cN=new A.ki(2,"label")
@@ -228068,10 +228112,10 @@ B.dZ=new A.ki(7,"suffixIcon")
 B.hf=new A.ki(8,"helperError")
 B.hg=new A.ki(9,"counter")
 B.jB=new A.ki(10,"container")
-B.aj1=s([B.dQ,B.ee,B.cN,B.eA,B.eB,B.eC,B.cB,B.dZ,B.hf,B.hg,B.jB],A.aQ("a1<ki>"))
+B.aj2=s([B.dQ,B.ee,B.cN,B.eA,B.eB,B.eC,B.cB,B.dZ,B.hf,B.hg,B.jB],A.aQ("a1<ki>"))
 B.xT=new A.vg("en",null,"US")
-B.xG=s([B.xT],t.ss)
-B.H9=s([0,41,61,101,131,181,251,301,360],t.n)
+B.xH=s([B.xT],t.ss)
+B.Ha=s([0,41,61,101,131,181,251,301,360],t.n)
 B.aj8=s(["58mm/80mm Bluetooth thermal printing","Native offline SQLite queue & auto sync","Biometric & Cashier PIN local lock"],t.s)
 B.aPG=new A.wq(0,0)
 B.aPL=new A.wq(1,0.05)
@@ -228079,7 +228123,7 @@ B.aPJ=new A.wq(3,0.08)
 B.aPK=new A.wq(6,0.11)
 B.aPI=new A.wq(8,0.12)
 B.aPH=new A.wq(12,0.14)
-B.Ha=s([B.aPG,B.aPL,B.aPJ,B.aPK,B.aPI,B.aPH],A.aQ("a1<wq>"))
+B.Hb=s([B.aPG,B.aPL,B.aPJ,B.aPK,B.aPI,B.aPH],A.aQ("a1<wq>"))
 B.a1H=new A.O(1,0.9254901960784314,0.2823529411764706,0.6,B.y)
 B.aja=s([B.vo,B.v2,B.CA,B.Cy,B.pW,B.a1t,B.a1H],t.W)
 B.fE=new A.jp(0,"allTime")
@@ -228090,115 +228134,78 @@ B.zT=new A.jp(4,"yesterday")
 B.mD=new A.jp(5,"today")
 B.kk=s([B.fE,B.zS,B.hb,B.it,B.zT,B.mD],A.aQ("a1<jp>"))
 B.ajb=s(["Monthly","Quarterly"],t.s)
-B.ah_=s([6,18],t.t)
-B.ah0=s([6,22],t.t)
-B.ah3=s([6,26],t.t)
-B.ah9=s([6,30],t.t)
-B.ahf=s([6,34],t.t)
-B.ah1=s([6,22,38],t.t)
-B.ah2=s([6,24,42],t.t)
-B.ah4=s([6,26,46],t.t)
-B.ah8=s([6,28,50],t.t)
-B.aha=s([6,30,54],t.t)
-B.ahe=s([6,32,58],t.t)
-B.ahg=s([6,34,62],t.t)
-B.ah5=s([6,26,46,66],t.t)
-B.ah6=s([6,26,48,70],t.t)
-B.ah7=s([6,26,50,74],t.t)
-B.ahb=s([6,30,54,78],t.t)
-B.ahc=s([6,30,56,82],t.t)
-B.ahd=s([6,30,58,86],t.t)
-B.ahh=s([6,34,62,90],t.t)
-B.agN=s([6,28,50,72,94],t.t)
-B.akA=s([6,26,50,74,98],t.t)
-B.amF=s([6,30,54,78,102],t.t)
+B.agZ=s([6,18],t.t)
+B.ah_=s([6,22],t.t)
+B.ah2=s([6,26],t.t)
+B.ah8=s([6,30],t.t)
+B.ahe=s([6,34],t.t)
+B.ah0=s([6,22,38],t.t)
+B.ah1=s([6,24,42],t.t)
+B.ah3=s([6,26,46],t.t)
+B.ah7=s([6,28,50],t.t)
+B.ah9=s([6,30,54],t.t)
+B.ahd=s([6,32,58],t.t)
+B.ahf=s([6,34,62],t.t)
+B.ah4=s([6,26,46,66],t.t)
+B.ah5=s([6,26,48,70],t.t)
+B.ah6=s([6,26,50,74],t.t)
+B.aha=s([6,30,54,78],t.t)
+B.ahb=s([6,30,56,82],t.t)
+B.ahc=s([6,30,58,86],t.t)
+B.ahg=s([6,34,62,90],t.t)
+B.agM=s([6,28,50,72,94],t.t)
+B.akz=s([6,26,50,74,98],t.t)
+B.amE=s([6,30,54,78,102],t.t)
 B.aj9=s([6,28,54,80,106],t.t)
-B.al3=s([6,32,58,84,110],t.t)
-B.aiF=s([6,30,58,86,114],t.t)
-B.aif=s([6,34,62,90,118],t.t)
+B.al2=s([6,32,58,84,110],t.t)
+B.aiE=s([6,30,58,86,114],t.t)
+B.aid=s([6,34,62,90,118],t.t)
 B.aor=s([6,26,50,74,98,122],t.t)
 B.alM=s([6,30,54,78,102,126],t.t)
-B.anx=s([6,26,52,78,104,130],t.t)
-B.akL=s([6,30,56,82,108,134],t.t)
+B.anw=s([6,26,52,78,104,130],t.t)
+B.akK=s([6,30,56,82,108,134],t.t)
 B.aoc=s([6,34,60,86,112,138],t.t)
-B.ahw=s([6,30,58,86,114,142],t.t)
-B.ano=s([6,34,62,90,118,146],t.t)
-B.akJ=s([6,30,54,78,102,126,150],t.t)
-B.alj=s([6,24,50,76,102,128,154],t.t)
+B.ahv=s([6,30,58,86,114,142],t.t)
+B.anm=s([6,34,62,90,118,146],t.t)
+B.akI=s([6,30,54,78,102,126,150],t.t)
+B.ali=s([6,24,50,76,102,128,154],t.t)
 B.ajG=s([6,28,54,80,106,132,158],t.t)
-B.akT=s([6,32,58,84,110,136,162],t.t)
+B.akS=s([6,32,58,84,110,136,162],t.t)
 B.af3=s([6,26,54,82,110,138,166],t.t)
 B.aiH=s([6,30,58,86,114,142,170],t.t)
-B.ajc=s([B.bh,B.ah_,B.ah0,B.ah3,B.ah9,B.ahf,B.ah1,B.ah2,B.ah4,B.ah8,B.aha,B.ahe,B.ahg,B.ah5,B.ah6,B.ah7,B.ahb,B.ahc,B.ahd,B.ahh,B.agN,B.akA,B.amF,B.aj9,B.al3,B.aiF,B.aif,B.aor,B.alM,B.anx,B.akL,B.aoc,B.ahw,B.ano,B.akJ,B.alj,B.ajG,B.akT,B.af3,B.aiH],t.Zb)
+B.ajc=s([B.bh,B.agZ,B.ah_,B.ah2,B.ah8,B.ahe,B.ah0,B.ah1,B.ah3,B.ah7,B.ah9,B.ahd,B.ahf,B.ah4,B.ah5,B.ah6,B.aha,B.ahb,B.ahc,B.ahg,B.agM,B.akz,B.amE,B.aj9,B.al2,B.aiE,B.aid,B.aor,B.alM,B.anw,B.akK,B.aoc,B.ahv,B.anm,B.akI,B.ali,B.ajG,B.akS,B.af3,B.aiH],t.Zb)
 B.ajn=s(["Customer changed mind","Wrong item ordered","Kitchen error","Spilled / damaged"],t.s)
 B.ajq=s(["1","2","3","4","5","6","7","8","9","0"],t.s)
-B.Hb=s([0,21,51,121,151,191,271,321,360],t.n)
+B.Hc=s([0,21,51,121,151,191,271,321,360],t.n)
 B.ajr=s(["Fast Food Restaurant","Noodle House / Ramen Shop","Steakhouse","Diner","Seafood Restaurant","Plant-Based Restaurant","Coffee Shop / Caf\xe9","Bakery & Pastry","Grill & BBQ","Casual Dining"],t.s)
 B.dx=new A.CH(0,"portrait")
 B.e7=new A.CH(1,"landscape")
-B.Hc=s([B.dx,B.e7],A.aQ("a1<CH>"))
+B.Hd=s([B.dx,B.e7],A.aQ("a1<CH>"))
 B.aCQ=new A.m1(B.fX,B.fX,"More","More","Company settings, billing, security, and audit logs")
 B.ajs=s([B.TE,B.TH,B.TA,B.TC,B.aCQ],t.Hd)
-B.avY=new A.hz("Tap Sign Up, choose Owner, and configure your company name, brand logo, and primary/secondary accent colors.","Create Your Owner Workspace")
-B.awh=new A.hz("Set your branch location (used for timezone & weather context), VAT rate, and Simple or Advance Recipe inventory mode.","Configure Your First Branch")
-B.awa=new A.hz("In Inventory, add categories, products, and recipe ingredients. In POS \u2192 Cashier, create cashier profiles with 4-digit PINs.","Add Menu Items & Cashiers")
-B.aw8=new A.hz("Open Settings \u2192 Connected Devices to generate a 6-digit branch pairing code for extra POS terminals, KDS TVs, or Self-Order Kiosks.","Pair Counter, Kitchen & Kiosk Devices")
-B.aj2=s([B.avY,B.awh,B.awa,B.aw8],t.pT)
-B.axS=new A.wG(["5-Min Setup","Quick Start",B.aj2,"From brand onboarding to ringing up your first live order.","Launch Your First Branch"])
-B.awC=new A.hz("Check the 14-day Actual vs. Expected sales chart in Overview and tap any date pill to zoom into hourly store activity.","Monitor Combined Performance")
-B.awv=new A.hz("Switch Today, 7 Days, Month, or All Time (auto-rolling Monthly \u2192 Quarterly \u2192 Yearly) to compare branch trends side by side.","Compare Branches in Sales")
-B.awp=new A.hz("Send secure invitations under Team and approve pending staff or branch requests in Approvals.","Invite Managers & Review Approvals")
-B.awy=new A.hz("Review chronological changes under More \u2192 Audit Logs and adjust branch seats or POS/KDS/Kiosk slots in Billing.","Audit Logs & Modular Billing")
-B.amM=s([B.awC,B.awv,B.awp,B.awy],t.pT)
-B.axY=new A.wG(["Web \xb7 Desktop \xb7 Phone","Workspace Owner",B.amM,"Compare branches, invite managers, approve requests, and track billing.","Multi-Branch Oversight & Governance"])
-B.awk=new A.hz("Check Today for live vs. expected pace and today's prep breakdown, Yesterday for post-day recaps, and Tomorrow for next-day prep.","Start Shifts on Overview & AI Insight")
-B.awB=new A.hz("Link ingredients to recipe-based items in Inventory (unlinked items stay safely hidden from Cashier). Use Batch Restock & Waste Logs.","Manage Products & Recipe BOM")
-B.aw5=new A.hz("Mark weekly closed days (e.g., Sundays) and holiday exceptions in Settings \u2192 Operating Calendar so closed days never distort AI forecasts.","Set Your Operating Calendar")
-B.ax0=new A.hz("Manage cashier profiles, active shifts, connected devices, and transaction receipts from the POS tab.","Track Cashiers, Shifts & Transactions")
-B.agQ=s([B.awk,B.awB,B.aw5,B.ax0],t.pT)
-B.axX=new A.wG(["Web \xb7 Desktop \xb7 Phone","Branch Manager",B.agQ,"Keep recipes accurate, schedule closures, and check daily prep targets.","Daily Operations, Inventory & AI Prep"])
-B.awl=new A.hz("Enter your 4-digit Cashier PIN to start your shift. Switch cashiers at the counter without signing out the branch.","Clock In & Switch by PIN")
-B.ax8=new A.hz("Select Dine-In (with table) or Take-Out, add modifiers or kitchen notes, and toggle SC/PWD for automatic VAT-exempt + 20% discount math.","Build Orders & SC/PWD Discounts")
-B.awJ=new A.hz("Orders stay visible until both Payment and Order preparation complete. Print the single original receipt upon payment without closing prep early.","Track Active Pending Orders")
-B.aw0=new A.hz("Pair a 58mm/80mm Bluetooth or system printer in Settings. Offline orders queue locally in SQLite and sync automatically once Wi-Fi returns.","Print & Keep Selling Offline")
-B.amV=s([B.awl,B.ax8,B.awJ,B.aw0],t.pT)
-B.axU=new A.wG(["Desktop \xb7 Tablet","POS Terminal",B.amV,"Ring up orders, apply SC/PWD discounts, and print receipts reliably.","Fast Counter Checkout & Offline Sync"])
-B.awG=new A.hz("Tap Pair a Station \u2192 Kitchen Display (KDS) on the Welcome screen and enter the code generated by your Branch Manager.","Pair via 6-Digit Branch Code")
-B.awm=new A.hz("Counter and Kiosk orders appear immediately with order number, Dine-In/Take-Out badge, variants, and kitchen notes.","Follow Incoming Tickets Live")
-B.axj=new A.hz("Tap Complete when dishes are ready, or send an out-of-stock / replacement request straight back to the cashier.","Mark Complete or Flag Shortages")
-B.avZ=new A.hz("If kitchen Wi-Fi drops, a full-screen OFFLINE alert surfaces immediately so no ticket is missed silently.","Room-Readable Offline Guard")
-B.ai9=s([B.awG,B.awm,B.axj,B.avZ],t.pT)
-B.axQ=new A.wG(["Tablet \xb7 Kitchen TV","Kitchen (KDS)",B.ai9,"Zero-login station paired directly to your branch.","Live Kitchen Ticket Queue"])
-B.axe=new A.hz("Pair as Self-Order Kiosk and customize your display showcase with a brand wallpaper or automatic top-selling dishes.","Pair & Style the Attract Screen")
-B.aw4=new A.hz("Guests pick Dine-In or Take-Out, customize items, and type their name or notes using the built-in zero-latency touch keyboard.","Fast Touch Ordering & Keyboard")
-B.ax1=new A.hz("Digital payments print both the Order Ticket and original Receipt immediately; Cash orders print a queue slip for the cashier.","Digital Pay or Pay at Counter")
-B.awH=new A.hz("Exiting Kiosk mode requires Manager approval so customers stay safely inside the ordering flow.","Manager-Locked Exit")
-B.anb=s([B.axe,B.aw4,B.ax1,B.awH],t.pT)
-B.axZ=new A.wG(["Touchscreen \xb7 Stand","Self-Order Kiosk",B.anb,"Branded attract showcase, zero-lag touch keyboard, and ticket routing.","Guest Self-Ordering Station"])
-B.Hd=s([B.axS,B.axY,B.axX,B.axU,B.axQ,B.axZ],A.aQ("a1<+badge,label,steps,sub,title(i,i,L<+body,title(i,i)>,i,i)>"))
 B.ajw=s(["Q1","Q2","Q3","Q4"],t.s)
 B.awb=new A.Fv("FORECAST ENGINE","Amazon Chronos Time-Series")
 B.aw6=new A.Fv("SIGNALS USED","Branch History \xb7 Weather \xb7 Closed Days")
-B.aw9=new A.Fv("DAILY VISIBILITY","7-Day Demand + Hourly Pace Curves")
-B.ax6=new A.Fv("SAFETY MODEL","Human-in-the-Loop Guidance")
-B.ajz=s([B.awb,B.aw6,B.aw9,B.ax6],A.aQ("a1<+label,value(i,i)>"))
-B.xB=s([3,3,4],t.t)
-B.yA=new A.k0("PH","Philippines","+63",10,10,B.xB,"917 123 4567",!0)
-B.auk=new A.k0("US","United States","+1",10,10,B.xB,"415 555 0199",!1)
-B.auc=new A.k0("CA","Canada","+1",10,10,B.xB,"416 555 0199",!1)
-B.auf=new A.k0("SG","Singapore","+65",8,8,B.xC,"9123 4567",!1)
+B.aw8=new A.Fv("DAILY VISIBILITY","7-Day Demand + Hourly Pace Curves")
+B.ax5=new A.Fv("SAFETY MODEL","Human-in-the-Loop Guidance")
+B.ajz=s([B.awb,B.aw6,B.aw8,B.ax5],A.aQ("a1<+label,value(i,i)>"))
+B.xC=s([3,3,4],t.t)
+B.yA=new A.k0("PH","Philippines","+63",10,10,B.xC,"917 123 4567",!0)
+B.auk=new A.k0("US","United States","+1",10,10,B.xC,"415 555 0199",!1)
+B.auc=new A.k0("CA","Canada","+1",10,10,B.xC,"416 555 0199",!1)
+B.auf=new A.k0("SG","Singapore","+65",8,8,B.xD,"9123 4567",!1)
 B.GW=s([2,4,4],t.t)
 B.aui=new A.k0("MY","Malaysia","+60",9,10,B.GW,"12 3456 7890",!0)
-B.afW=s([3,4,5],t.t)
-B.aue=new A.k0("ID","Indonesia","+62",9,12,B.afW,"812 3456 7890",!0)
+B.afV=s([3,4,5],t.t)
+B.aue=new A.k0("ID","Indonesia","+62",9,12,B.afV,"812 3456 7890",!0)
 B.GV=s([2,3,4],t.t)
 B.aud=new A.k0("TH","Thailand","+66",9,9,B.GV,"81 234 5678",!0)
-B.afH=s([2,3,5],t.t)
-B.auj=new A.k0("VN","Vietnam","+84",9,10,B.afH,"91 234 5678",!0)
-B.afV=s([3,3,3],t.t)
-B.aug=new A.k0("AU","Australia","+61",9,9,B.afV,"412 345 678",!0)
-B.agx=s([4,6],t.t)
-B.aul=new A.k0("GB","United Kingdom","+44",10,10,B.agx,"7700 900123",!0)
+B.afG=s([2,3,5],t.t)
+B.auj=new A.k0("VN","Vietnam","+84",9,10,B.afG,"91 234 5678",!0)
+B.afU=s([3,3,3],t.t)
+B.aug=new A.k0("AU","Australia","+61",9,9,B.afU,"412 345 678",!0)
+B.agw=s([4,6],t.t)
+B.aul=new A.k0("GB","United Kingdom","+44",10,10,B.agw,"7700 900123",!0)
 B.auh=new A.k0("JP","Japan","+81",10,10,B.GW,"90 1234 5678",!0)
 B.aum=new A.k0("AE","United Arab Emirates","+971",9,9,B.GV,"50 123 4567",!0)
 B.ajA=s([B.yA,B.auk,B.auc,B.auf,B.aui,B.aue,B.aud,B.auj,B.aug,B.aul,B.auh,B.aum],A.aQ("a1<k0>"))
@@ -228211,28 +228218,28 @@ B.uk=new A.NJ(0,"all")
 B.VD=new A.NJ(1,"approved")
 B.VE=new A.NJ(2,"pending")
 B.ajJ=s([B.uk,B.VD,B.VE],A.aQ("a1<NJ>"))
-B.agX=s(["Full name, email address, and mobile number","Business / brand name, store type, and branch address","User role within your organization (Owner, Branch Manager, Cashier)","Optional tax identification details (TIN) and VAT configuration"],t.s)
-B.aw2=new A.pt(B.agX,"Account Information")
-B.aiz=s(["Menu products, categories, recipes, and ingredient stock levels","Sales transactions, order tickets, receipts, refunds, and shift logs","Branch operating calendar, scheduled closures, and batch restock records","Staff cashier PIN profiles (hashed) and audit logs"],t.s)
-B.awF=new A.pt(B.aiz,"Business & Store Operations Data")
-B.als=s(["Per-branch subscription plan, station slot allocations (POS, KDS, Kiosk), and billing history","Payment method metadata and transaction references (STRUIX POS does not store full card numbers)"],t.s)
-B.aws=new A.pt(B.als,"Billing & Payment Information")
-B.amX=s(["Paired station identifiers (POS, KDS, Kiosk) and platform/OS type","Essential authentication session tokens and crash/sync diagnostic logs"],t.s)
-B.aw_=new A.pt(B.amX,"Technical & Device Information")
-B.aff=s(["Aggregated branch sales history, item demand quantities, and branch location coordinates for local weather context","Used solely to generate your private 7-day demand forecasts and daily prep briefs"],t.s)
-B.awt=new A.pt(B.aff,"STRUIX Insight AI Operational Data")
-B.amA=s([B.aw2,B.awF,B.aws,B.aw_,B.awt],t.Dh)
-B.aQB=new A.hk("01","Information We Collect","We follow strict data minimization \u2014 STRUIX POS collects only the operational records required to run your restaurant workspace securely.",B.amA,B.aj)
+B.agW=s(["Full name, email address, and mobile number","Business / brand name, store type, and branch address","User role within your organization (Owner, Branch Manager, Cashier)","Optional tax identification details (TIN) and VAT configuration"],t.s)
+B.aw2=new A.pt(B.agW,"Account Information")
+B.aix=s(["Menu products, categories, recipes, and ingredient stock levels","Sales transactions, order tickets, receipts, refunds, and shift logs","Branch operating calendar, scheduled closures, and batch restock records","Staff cashier PIN profiles (hashed) and audit logs"],t.s)
+B.awE=new A.pt(B.aix,"Business & Store Operations Data")
+B.alr=s(["Per-branch subscription plan, station slot allocations (POS, KDS, Kiosk), and billing history","Payment method metadata and transaction references (STRUIX POS does not store full card numbers)"],t.s)
+B.awr=new A.pt(B.alr,"Billing & Payment Information")
+B.amW=s(["Paired station identifiers (POS, KDS, Kiosk) and platform/OS type","Essential authentication session tokens and crash/sync diagnostic logs"],t.s)
+B.aw_=new A.pt(B.amW,"Technical & Device Information")
+B.afe=s(["Aggregated branch sales history, item demand quantities, and branch location coordinates for local weather context","Used solely to generate your private 7-day demand forecasts and daily prep briefs"],t.s)
+B.aws=new A.pt(B.afe,"STRUIX Insight AI Operational Data")
+B.amz=s([B.aw2,B.awE,B.awr,B.aw_,B.aws],t.Dh)
+B.aQB=new A.hk("01","Information We Collect","We follow strict data minimization \u2014 STRUIX POS collects only the operational records required to run your restaurant workspace securely.",B.amz,B.aj)
 B.ajY=s(["Operational data is used strictly to deliver real-time checkout, Kitchen Display routing, Self-Order Kiosk ordering, recipe inventory deduction, offline SQLite synchronization, and private STRUIX Insight AI forecasts for your authorized team.","We never sell, rent, or broker merchant sales or customer data to third-party advertisers or competitors."],t.s)
 B.aQm=new A.hk("02","How We Use Your Information",null,B.db,B.ajY)
-B.aiw=s(["STRUIX POS does not embed Meta Pixel, Google Analytics, behavioral advertising SDKs, or cross-site tracking pixels across Web, Desktop, or Mobile builds.","All UI typefaces (Inter) and icons are bundled directly inside the application so no external font tracking requests are sent."],t.s)
-B.aQg=new A.hk("03","Zero Advertising Trackers",null,B.db,B.aiw)
-B.agR=s(["Every workspace is strictly isolated per company tenant in Supabase PostgreSQL using Row-Level Security (RLS).","Offline-capable counter POS terminals store queued orders locally via SQLite during network drops and clear sensitive authentication tokens automatically on sign-out."],t.s)
-B.aQd=new A.hk("04","Tenant Isolation & Security",null,B.db,B.agR)
+B.aiu=s(["STRUIX POS does not embed Meta Pixel, Google Analytics, behavioral advertising SDKs, or cross-site tracking pixels across Web, Desktop, or Mobile builds.","All UI typefaces (Inter) and icons are bundled directly inside the application so no external font tracking requests are sent."],t.s)
+B.aQg=new A.hk("03","Zero Advertising Trackers",null,B.db,B.aiu)
+B.agQ=s(["Every workspace is strictly isolated per company tenant in Supabase PostgreSQL using Row-Level Security (RLS).","Offline-capable counter POS terminals store queued orders locally via SQLite during network drops and clear sensitive authentication tokens automatically on sign-out."],t.s)
+B.aQd=new A.hk("04","Tenant Isolation & Security",null,B.db,B.agQ)
 B.ajt=s(["In alignment with the Philippine Data Privacy Act of 2012 (Republic Act No. 10173) and international privacy standards, you may request access, correction, export, or deletion of your personal account data at any time.","Completed fiscal sales receipts and statutory accounting records may be retained or anonymized by the registered merchant to satisfy BIR and legal recordkeeping requirements."],t.s)
 B.aQl=new A.hk("05","Your Privacy Rights (RA 10173)",null,B.db,B.ajt)
-B.agl=s(["STRUIX Software Operations\nPhilippines \xb7 STRUIX POS Operations\nPrivacy inquiries: privacy@struix.app\nGeneral support: support@struix.app"],t.s)
-B.aQq=new A.hk("06","Contact & Data Protection",null,B.db,B.agl)
+B.agk=s(["STRUIX Software Operations\nPhilippines \xb7 STRUIX POS Operations\nPrivacy inquiries: privacy@struix.app\nGeneral support: support@struix.app"],t.s)
+B.aQq=new A.hk("06","Contact & Data Protection",null,B.db,B.agk)
 B.ajO=s([B.aQB,B.aQm,B.aQg,B.aQd,B.aQl,B.aQq],t.qD)
 B.aMt=new A.cW(0,5)
 B.aMl=new A.cW(0,10)
@@ -228260,38 +228267,31 @@ B.aDW=new A.L0("EMAIL",null,null,null)
 B.aDX=new A.L0("SMS",null,null,null)
 B.ak2=s([B.aDW,B.aDX],t.p)
 B.c9=new A.XB(0,"upstream")
-B.ak7=s([B.c9,B.a_],A.aQ("a1<XB>"))
+B.ak6=s([B.c9,B.a_],A.aQ("a1<XB>"))
 B.bO=new A.E8(0,"rtl")
 B.aU=new A.E8(1,"ltr")
-B.xI=s([B.bO,B.aU],A.aQ("a1<E8>"))
+B.xJ=s([B.bO,B.aU],A.aQ("a1<E8>"))
 B.a88=new A.rM(0,"verified")
 B.a89=new A.rM(1,"unverified")
-B.aka=s([B.a88,B.a89,B.Fn],A.aQ("a1<rM>"))
-B.ajx=s(["Counter POS writes orders & shifts directly to local SQLite first","Automatic cloud reconciliation with exponential backoff when back online","Single-original receipt tracking prevents duplicate prints across Kiosk & Cashier"],t.s)
-B.axL=new A.Nb(["OFFLINE-FIRST SYNC",B.fv,B.ajx,"Keep selling when internet drops."])
-B.ajv=s(["58mm & 80mm ESC/POS thermal receipt & order-ticket printers","Cash, Card, GCash & Maya tenders with split-friendly pending orders","Built-in 20% Senior Citizen / PWD VAT-exempt computation & audit trail"],t.s)
-B.axM=new A.Nb(["HARDWARE & PH TAX READY",B.eO,B.ajv,"Plug-and-play counter setup."])
-B.ams=s(["Per-company PostgreSQL Row-Level Security isolates every tenant","Instant QR / pairing-code authorization for POS, KDS, and Kiosk stations","4-digit Cashier PIN shift lock & immutable Owner activity audit logs"],t.s)
-B.axJ=new A.Nb(["ENTERPRISE ISOLATION",B.dH,B.ams,"Your numbers stay strictly yours."])
-B.xJ=s([B.axL,B.axM,B.axJ],A.aQ("a1<+eyebrow,icon,points,title(i,a4,L<i>,i)>"))
+B.ak9=s([B.a88,B.a89,B.Fn],A.aQ("a1<rM>"))
 B.od=s(["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],t.s)
 B.a_4=new A.GW(0,"auto")
 B.a_5=new A.GW(1,"full")
 B.a_6=new A.GW(2,"chromium")
-B.akp=s([B.a_4,B.a_5,B.a_6],A.aQ("a1<GW>"))
+B.ako=s([B.a_4,B.a_5,B.a_6],A.aQ("a1<GW>"))
 B.aBG=new A.R(null,120,null,null)
-B.aks=s([B.aBG,B.hp],t.p)
+B.akr=s([B.aBG,B.hp],t.p)
 B.jD=new A.qU(0,"leading")
 B.fI=new A.qU(1,"title")
 B.jE=new A.qU(2,"subtitle")
 B.mX=new A.qU(3,"trailing")
-B.aku=s([B.jD,B.fI,B.jE,B.mX],A.aQ("a1<qU>"))
-B.akv=s(["id, branch_id, order_id, method, amount, payment_timestamp, status","id, branch_id, order_id, method, amount, status","id, order_id, method, amount, status"],t.s)
-B.akC=s(["Weekly","Monthly"],t.s)
-B.akD=s([B.fk,B.f0,B.jX,B.hu],A.aQ("a1<rC>"))
-B.akH=s(["1","2","3","4","5","6","7","8","9","","0","back"],t.s)
-B.akI=s([0,0.16,0.42,0.66,0.84,1],t.n)
-B.akM=s(["crash","freeze","frozen","blank screen","black screen","white screen","blank","error","bug","exception","failed","payment","paymongo","gcash","maya","double charge","charged","duplicate","refund","checkout","data loss","missing sales","wrong total","can't sync","cant sync","stuck"],t.s)
+B.akt=s([B.jD,B.fI,B.jE,B.mX],A.aQ("a1<qU>"))
+B.aku=s(["id, branch_id, order_id, method, amount, payment_timestamp, status","id, branch_id, order_id, method, amount, status","id, order_id, method, amount, status"],t.s)
+B.akB=s(["Weekly","Monthly"],t.s)
+B.akC=s([B.fk,B.f0,B.jX,B.hu],A.aQ("a1<rC>"))
+B.akG=s(["1","2","3","4","5","6","7","8","9","","0","back"],t.s)
+B.akH=s([0,0.16,0.42,0.66,0.84,1],t.n)
+B.akL=s(["crash","freeze","frozen","blank screen","black screen","white screen","blank","error","bug","exception","failed","payment","paymongo","gcash","maya","double charge","charged","duplicate","refund","checkout","data loss","missing sales","wrong total","can't sync","cant sync","stuck"],t.s)
 B.bN=new A.kO(0,"android")
 B.cU=new A.kO(1,"fuchsia")
 B.b2=new A.kO(2,"iOS")
@@ -228299,7 +228299,7 @@ B.cJ=new A.kO(3,"linux")
 B.c8=new A.kO(4,"macOS")
 B.cK=new A.kO(5,"windows")
 B.Hg=s([B.bN,B.cU,B.b2,B.cJ,B.c8,B.cK],A.aQ("a1<kO>"))
-B.akO=s([0,0.72,1],t.n)
+B.akN=s([0,0.72,1],t.n)
 B.xK=s(["12A","6A","12P","6P"],t.s)
 B.V2=new A.LT(0,"topLeft")
 B.V5=new A.LT(3,"bottomRight")
@@ -228309,29 +228309,29 @@ B.V3=new A.LT(1,"topRight")
 B.V4=new A.LT(2,"bottomLeft")
 B.aPA=new A.wp(B.V3,B.V4)
 B.aPB=new A.wp(B.V4,B.V3)
-B.akR=s([B.aPz,B.aPC,B.aPA,B.aPB],A.aQ("a1<wp>"))
-B.akV=s(["12 AM\u20136 AM","6 AM\u201312 PM","12 PM\u20136 PM","6 PM\u201312 AM"],t.s)
-B.amY=s(["Instead of stitching together separate POS registers, kitchen ticket boards, manual stock spreadsheets, and end-of-day calculators, STRUIX POS runs every station off one real-time operational backbone."],t.s)
-B.aQs=new A.hk("01","What Is STRUIX POS?","STRUIX POS is a multi-tenant, offline-first Restaurant Operation System built to unify counter checkout, kitchen ticket routing, self-order kiosks, recipe inventory, and AI demand forecasting into one calm workspace.",B.db,B.amY)
-B.ahE=s(["Independent caf\xe9s, milk-tea shops, and quick-service counters","Full-service dining rooms running Pay Later table tabs alongside counter checkout","Growing multi-branch brands managing separate managers, menus, VAT rates, and shift schedules"],t.s)
-B.axc=new A.pt(B.ahE,"Food-Service Teams of Every Size")
-B.ahB=s(["Workspace Owners: cross-branch revenue, AI forecasts, billing slots, and audit logs","Branch Managers: menu & recipe setup, batch restocks, cashier PINs, and terminal pairing","Cashiers, Kitchen & Guests: fast Counter POS, wall-mounted KDS, and Self-Order Kiosks"],t.s)
-B.axh=new A.pt(B.ahB,"Dedicated Portals by Role")
-B.ajK=s([B.axc,B.axh],t.Dh)
+B.akQ=s([B.aPz,B.aPC,B.aPA,B.aPB],A.aQ("a1<wp>"))
+B.akU=s(["12 AM\u20136 AM","6 AM\u201312 PM","12 PM\u20136 PM","6 PM\u201312 AM"],t.s)
+B.amX=s(["Instead of stitching together separate POS registers, kitchen ticket boards, manual stock spreadsheets, and end-of-day calculators, STRUIX POS runs every station off one real-time operational backbone."],t.s)
+B.aQs=new A.hk("01","What Is STRUIX POS?","STRUIX POS is a multi-tenant, offline-first Restaurant Operation System built to unify counter checkout, kitchen ticket routing, self-order kiosks, recipe inventory, and AI demand forecasting into one calm workspace.",B.db,B.amX)
+B.ahD=s(["Independent caf\xe9s, milk-tea shops, and quick-service counters","Full-service dining rooms running Pay Later table tabs alongside counter checkout","Growing multi-branch brands managing separate managers, menus, VAT rates, and shift schedules"],t.s)
+B.axb=new A.pt(B.ahD,"Food-Service Teams of Every Size")
+B.ahA=s(["Workspace Owners: cross-branch revenue, AI forecasts, billing slots, and audit logs","Branch Managers: menu & recipe setup, batch restocks, cashier PINs, and terminal pairing","Cashiers, Kitchen & Guests: fast Counter POS, wall-mounted KDS, and Self-Order Kiosks"],t.s)
+B.axg=new A.pt(B.ahA,"Dedicated Portals by Role")
+B.ajK=s([B.axb,B.axg],t.Dh)
 B.aQf=new A.hk("02","Who We Build For",null,B.ajK,B.aj)
-B.akb=s(["Offline-first SQLite queue so checkout and receipt printing keep working when Wi-Fi drops","Dual-status order lifecycle separating Payment Status and Order Status cleanly","Recipe-level auto-deduction with resellable-vs-waste refund tracking and batch restocks","Private STRUIX Insight AI turning branch sales history into 7-day demand forecasts and daily briefs"],t.s)
-B.awd=new A.pt(B.akb,"Built for Rush Hour Reliability")
-B.aib=s([B.awd],t.Dh)
-B.aQp=new A.hk("03","Design & Engineering Principles",null,B.aib,B.aj)
-B.ahv=s(["Every company workspace is strictly isolated in PostgreSQL using Row-Level Security (RLS). Your sales history, menu recipes, and staff logs remain private to your authorized team and are never shared with competitors or advertisers.","Cashier PINs are securely hashed, terminal pairing uses revocable device secrets, and management actions are recorded in immutable audit logs."],t.s)
-B.aQz=new A.hk("04","Multi-Tenant Security & Data Ownership",null,B.db,B.ahv)
-B.agP=s(["Runs natively across Web, Windows, Android, and iOS","Supports 58mm & 80mm Bluetooth/USB ESC/POS thermal receipt printers","Supports GCash, Maya, cash drawer shift reconciliation, and BIR-friendly VAT/SC/PWD math"],t.s)
-B.aw3=new A.pt(B.agP,"Cross-Platform & Counter Hardware")
+B.aka=s(["Offline-first SQLite queue so checkout and receipt printing keep working when Wi-Fi drops","Dual-status order lifecycle separating Payment Status and Order Status cleanly","Recipe-level auto-deduction with resellable-vs-waste refund tracking and batch restocks","Private STRUIX Insight AI turning branch sales history into 7-day demand forecasts and daily briefs"],t.s)
+B.awd=new A.pt(B.aka,"Built for Rush Hour Reliability")
+B.ai9=s([B.awd],t.Dh)
+B.aQp=new A.hk("03","Design & Engineering Principles",null,B.ai9,B.aj)
+B.ahu=s(["Every company workspace is strictly isolated in PostgreSQL using Row-Level Security (RLS). Your sales history, menu recipes, and staff logs remain private to your authorized team and are never shared with competitors or advertisers.","Cashier PINs are securely hashed, terminal pairing uses revocable device secrets, and management actions are recorded in immutable audit logs."],t.s)
+B.aQz=new A.hk("04","Multi-Tenant Security & Data Ownership",null,B.db,B.ahu)
+B.agO=s(["Runs natively across Web, Windows, Android, and iOS","Supports 58mm & 80mm Bluetooth/USB ESC/POS thermal receipt printers","Supports GCash, Maya, cash drawer shift reconciliation, and BIR-friendly VAT/SC/PWD math"],t.s)
+B.aw3=new A.pt(B.agO,"Cross-Platform & Counter Hardware")
 B.anI=s([B.aw3],t.Dh)
 B.aQv=new A.hk("05","Platform & Hardware Coverage",null,B.anI,B.aj)
 B.aiI=s(["Typography: Inter (SIL Open Font License 1.1) and Outfit. Icons: Lucide Icons (ISC License). Powered by Flutter, SQLite, and Supabase PostgreSQL.","STRUIX Software Operations\nPhilippines \xb7 STRUIX POS Operations\nSupport: support@struix.app\nPrivacy: privacy@struix.app"],t.s)
 B.aQx=new A.hk("06","Open-Source Attributions & Contact",null,B.db,B.aiI)
-B.akW=s([B.aQs,B.aQf,B.aQp,B.aQz,B.aQv,B.aQx],t.qD)
+B.akV=s([B.aQs,B.aQf,B.aQp,B.aQz,B.aQv,B.aQx],t.qD)
 B.aLV=new A.aN("One time",null,null,null,null,null,null,null,null,null,null)
 B.a3m=new A.hp("once",B.aLV,B.dR,null,t.b7)
 B.aLL=new A.aN("Daily",null,null,null,null,null,null,null,null,null,null)
@@ -228340,18 +228340,18 @@ B.aLB=new A.aN("Weekly",null,null,null,null,null,null,null,null,null,null)
 B.a3n=new A.hp("weekly",B.aLB,B.dR,null,t.b7)
 B.aLl=new A.aN("Monthly",null,null,null,null,null,null,null,null,null,null)
 B.a3o=new A.hp("monthly",B.aLl,B.dR,null,t.b7)
-B.akX=s([B.a3m,B.a3l,B.a3n,B.a3o],A.aQ("a1<hp<i>>"))
+B.akW=s([B.a3m,B.a3l,B.a3n,B.a3o],A.aQ("a1<hp<i>>"))
 B.axs=new A.a2k(B.xo,"usb","USB")
 B.a9e=new A.a4(62916,"MaterialIcons",null,!1)
 B.axE=new A.a2k(B.a9e,"bluetooth","Bluetooth")
-B.al_=s([B.axs,B.axE],A.aQ("a1<+icon,id,label(a4,i,i)>"))
-B.ala=s(["a","b","c"],t.s)
-B.ale=s([35,30,20,25,30,35,30,25,25],t.n)
-B.ali=s(["Last 7 Days","Last 30 Days","This Month"],t.s)
+B.akZ=s([B.axs,B.axE],A.aQ("a1<+icon,id,label(a4,i,i)>"))
+B.al9=s(["a","b","c"],t.s)
+B.ald=s([35,30,20,25,30,35,30,25,25],t.n)
+B.alh=s(["Last 7 Days","Last 30 Days","This Month"],t.s)
 B.mV=new A.tN(0,"hour")
 B.u0=new A.tN(1,"minute")
 B.Hh=s([B.mV,B.u0],A.aQ("a1<tN>"))
-B.all=s(["branches","profiles"],t.s)
+B.alk=s(["branches","profiles"],t.s)
 B.aCJ=new A.yX(0,"multiTenant")
 B.aPQ=new A.wr("Multi-Tenant","MULTI-TENANT & SCALABLE","Start with one counter. Expand branch by branch.","Every company runs in a strictly isolated workspace with per-branch data protection\u2014scale branches, users, and station slots as you grow.","lib/assets/images/home_dining_bg.jpg","lib/assets/images/feature_ordering.jpg","TENANT ISOLATION","Private Workspace",B.aCJ)
 B.aCK=new A.yX(1,"multiPlatform")
@@ -228372,175 +228372,175 @@ B.te=new A.k5(B.df,B.td)
 B.alx=s([B.Yy,B.te],A.aQ("a1<d7>"))
 B.alA=s(["Always on the latest release","Full Owner, Manager, Cashier & KDS workflows","Sign in or create a workspace immediately"],t.s)
 B.alC=s(["Fast POS","Easy Inventory","AI Insights","Clean Design","Reliable Sync"],t.s)
-B.axf=new A.zC("6 AM \u2013 11 AM","Morning")
-B.awD=new A.zC("11 AM \u2013 2 PM","Lunch")
+B.axe=new A.zC("6 AM \u2013 11 AM","Morning")
+B.awC=new A.zC("11 AM \u2013 2 PM","Lunch")
 B.awo=new A.zC("2 PM \u2013 5 PM","Afternoon")
 B.awn=new A.zC("5 PM \u2013 9 PM","Dinner")
 B.awi=new A.zC("9 PM \u2013 6 AM","Late Night")
-B.alE=s([B.axf,B.awD,B.awo,B.awn,B.awi],A.aQ("a1<+hours,name(i,i)>"))
+B.alE=s([B.axe,B.awC,B.awo,B.awn,B.awi],A.aQ("a1<+hours,name(i,i)>"))
 B.alG=s([0,0.45,1],t.n)
 B.alH=s(["Walk-in","Counter","Window"],t.s)
-B.afn=s([1,26,19],t.t)
-B.afm=s([1,26,16],t.t)
-B.afl=s([1,26,13],t.t)
-B.afo=s([1,26,9],t.t)
-B.afs=s([1,44,34],t.t)
-B.afr=s([1,44,28],t.t)
-B.afq=s([1,44,22],t.t)
-B.afp=s([1,44,16],t.t)
-B.afu=s([1,70,55],t.t)
-B.aft=s([1,70,44],t.t)
-B.afG=s([2,35,17],t.t)
-B.afF=s([2,35,13],t.t)
-B.afj=s([1,100,80],t.t)
-B.afK=s([2,50,32],t.t)
-B.afJ=s([2,50,24],t.t)
-B.agr=s([4,25,9],t.t)
-B.afk=s([1,134,108],t.t)
-B.afL=s([2,67,43],t.t)
+B.afm=s([1,26,19],t.t)
+B.afl=s([1,26,16],t.t)
+B.afk=s([1,26,13],t.t)
+B.afn=s([1,26,9],t.t)
+B.afr=s([1,44,34],t.t)
+B.afq=s([1,44,28],t.t)
+B.afp=s([1,44,22],t.t)
+B.afo=s([1,44,16],t.t)
+B.aft=s([1,70,55],t.t)
+B.afs=s([1,70,44],t.t)
+B.afF=s([2,35,17],t.t)
+B.afE=s([2,35,13],t.t)
+B.afi=s([1,100,80],t.t)
+B.afJ=s([2,50,32],t.t)
+B.afI=s([2,50,24],t.t)
+B.agq=s([4,25,9],t.t)
+B.afj=s([1,134,108],t.t)
+B.afK=s([2,67,43],t.t)
 B.aiP=s([2,33,15,2,34,16],t.t)
-B.aiq=s([2,33,11,2,34,12],t.t)
-B.afM=s([2,86,68],t.t)
-B.agv=s([4,43,27],t.t)
-B.agu=s([4,43,19],t.t)
-B.agt=s([4,43,15],t.t)
-B.afN=s([2,98,78],t.t)
-B.agw=s([4,49,31],t.t)
-B.akE=s([2,32,14,4,33,15],t.t)
+B.aio=s([2,33,11,2,34,12],t.t)
+B.afL=s([2,86,68],t.t)
+B.agu=s([4,43,27],t.t)
+B.agt=s([4,43,19],t.t)
+B.ags=s([4,43,15],t.t)
+B.afM=s([2,98,78],t.t)
+B.agv=s([4,49,31],t.t)
+B.akD=s([2,32,14,4,33,15],t.t)
 B.ajM=s([4,39,13,1,40,14],t.t)
-B.afC=s([2,121,97],t.t)
-B.akY=s([2,60,38,2,61,39],t.t)
-B.amN=s([4,40,18,2,41,19],t.t)
-B.anm=s([4,40,14,2,41,15],t.t)
-B.afD=s([2,146,116],t.t)
-B.afB=s([3,58,36,2,59,37],t.t)
-B.ak8=s([4,36,16,4,37,17],t.t)
-B.an1=s([4,36,12,4,37,13],t.t)
-B.al8=s([2,86,68,2,87,69],t.t)
-B.ail=s([4,69,43,1,70,44],t.t)
+B.afB=s([2,121,97],t.t)
+B.akX=s([2,60,38,2,61,39],t.t)
+B.amM=s([4,40,18,2,41,19],t.t)
+B.ank=s([4,40,14,2,41,15],t.t)
+B.afC=s([2,146,116],t.t)
+B.afA=s([3,58,36,2,59,37],t.t)
+B.ak7=s([4,36,16,4,37,17],t.t)
+B.an_=s([4,36,12,4,37,13],t.t)
+B.al7=s([2,86,68,2,87,69],t.t)
+B.aij=s([4,69,43,1,70,44],t.t)
 B.aog=s([6,43,19,2,44,20],t.t)
-B.al7=s([6,43,15,2,44,16],t.t)
-B.agp=s([4,101,81],t.t)
-B.alh=s([1,80,50,4,81,51],t.t)
-B.aj0=s([4,50,22,4,51,23],t.t)
+B.al6=s([6,43,15,2,44,16],t.t)
+B.ago=s([4,101,81],t.t)
+B.alg=s([1,80,50,4,81,51],t.t)
+B.aj1=s([4,50,22,4,51,23],t.t)
 B.alB=s([3,36,12,8,37,13],t.t)
-B.amQ=s([2,116,92,2,117,93],t.t)
-B.ahZ=s([6,58,36,2,59,37],t.t)
+B.amP=s([2,116,92,2,117,93],t.t)
+B.ahY=s([6,58,36,2,59,37],t.t)
 B.ajg=s([4,46,20,6,47,21],t.t)
-B.ai2=s([7,42,14,4,43,15],t.t)
-B.agq=s([4,133,107],t.t)
+B.ai1=s([7,42,14,4,43,15],t.t)
+B.agp=s([4,133,107],t.t)
 B.anL=s([8,59,37,1,60,38],t.t)
 B.ao1=s([8,44,20,4,45,21],t.t)
 B.aon=s([12,33,11,4,34,12],t.t)
 B.ajW=s([3,145,115,1,146,116],t.t)
-B.ahl=s([4,64,40,5,65,41],t.t)
+B.ahk=s([4,64,40,5,65,41],t.t)
 B.amh=s([11,36,16,5,37,17],t.t)
 B.ajN=s([11,36,12,5,37,13],t.t)
-B.akr=s([5,109,87,1,110,88],t.t)
-B.akZ=s([5,65,41,5,66,42],t.t)
+B.akq=s([5,109,87,1,110,88],t.t)
+B.akY=s([5,65,41,5,66,42],t.t)
 B.aiY=s([5,54,24,7,55,25],t.t)
 B.af9=s([11,36,12],t.t)
-B.aiy=s([5,122,98,1,123,99],t.t)
+B.aiw=s([5,122,98,1,123,99],t.t)
 B.amo=s([7,73,45,3,74,46],t.t)
 B.ajP=s([15,43,19,2,44,20],t.t)
 B.aj4=s([3,45,15,13,46,16],t.t)
-B.akm=s([1,135,107,5,136,108],t.t)
+B.akl=s([1,135,107,5,136,108],t.t)
 B.af6=s([10,74,46,1,75,47],t.t)
-B.alr=s([1,50,22,15,51,23],t.t)
-B.aii=s([2,42,14,17,43,15],t.t)
-B.akQ=s([5,150,120,1,151,121],t.t)
+B.alq=s([1,50,22,15,51,23],t.t)
+B.aig=s([2,42,14,17,43,15],t.t)
+B.akP=s([5,150,120,1,151,121],t.t)
 B.ajf=s([9,69,43,4,70,44],t.t)
-B.akc=s([17,50,22,1,51,23],t.t)
-B.amw=s([2,42,14,19,43,15],t.t)
+B.akb=s([17,50,22,1,51,23],t.t)
+B.amv=s([2,42,14,19,43,15],t.t)
 B.aj3=s([3,141,113,4,142,114],t.t)
 B.aoe=s([3,70,44,11,71,45],t.t)
-B.ahS=s([17,47,21,4,48,22],t.t)
-B.afR=s([9,39,13,16,40,14],t.t)
-B.aih=s([3,135,107,5,136,108],t.t)
-B.aiB=s([3,67,41,13,68,42],t.t)
-B.anp=s([15,54,24,5,55,25],t.t)
+B.ahR=s([17,47,21,4,48,22],t.t)
+B.afQ=s([9,39,13,16,40,14],t.t)
+B.aif=s([3,135,107,5,136,108],t.t)
+B.aiz=s([3,67,41,13,68,42],t.t)
+B.ann=s([15,54,24,5,55,25],t.t)
 B.ao8=s([15,43,15,10,44,16],t.t)
-B.afy=s([4,144,116,4,145,117],t.t)
-B.afc=s([17,68,42],t.t)
-B.ahD=s([17,50,22,6,51,23],t.t)
+B.afx=s([4,144,116,4,145,117],t.t)
+B.afb=s([17,68,42],t.t)
+B.ahC=s([17,50,22,6,51,23],t.t)
 B.ak1=s([19,46,16,6,47,17],t.t)
 B.ajF=s([2,139,111,7,140,112],t.t)
-B.afd=s([17,74,46],t.t)
-B.ahG=s([7,54,24,16,55,25],t.t)
-B.afP=s([34,37,13],t.t)
-B.al9=s([4,151,121,5,152,122],t.t)
+B.afc=s([17,74,46],t.t)
+B.ahF=s([7,54,24,16,55,25],t.t)
+B.afO=s([34,37,13],t.t)
+B.al8=s([4,151,121,5,152,122],t.t)
 B.alw=s([4,75,47,14,76,48],t.t)
 B.ajd=s([11,54,24,14,55,25],t.t)
 B.af7=s([16,45,15,14,46,16],t.t)
 B.anV=s([6,147,117,4,148,118],t.t)
 B.aiW=s([6,73,45,14,74,46],t.t)
-B.afz=s([11,54,24,16,55,25],t.t)
-B.ako=s([30,46,16,2,47,17],t.t)
-B.aix=s([8,132,106,4,133,107],t.t)
-B.agm=s([8,75,47,13,76,48],t.t)
-B.an8=s([7,54,24,22,55,25],t.t)
-B.ahJ=s([22,45,15,13,46,16],t.t)
+B.afy=s([11,54,24,16,55,25],t.t)
+B.akn=s([30,46,16,2,47,17],t.t)
+B.aiv=s([8,132,106,4,133,107],t.t)
+B.agl=s([8,75,47,13,76,48],t.t)
+B.an6=s([7,54,24,22,55,25],t.t)
+B.ahI=s([22,45,15,13,46,16],t.t)
 B.anX=s([10,142,114,2,143,115],t.t)
-B.akf=s([19,74,46,4,75,47],t.t)
-B.aia=s([28,50,22,6,51,23],t.t)
-B.akN=s([33,46,16,4,47,17],t.t)
-B.ai5=s([8,152,122,4,153,123],t.t)
-B.al2=s([22,73,45,3,74,46],t.t)
-B.amZ=s([8,53,23,26,54,24],t.t)
+B.ake=s([19,74,46,4,75,47],t.t)
+B.ai8=s([28,50,22,6,51,23],t.t)
+B.akM=s([33,46,16,4,47,17],t.t)
+B.ai4=s([8,152,122,4,153,123],t.t)
+B.al1=s([22,73,45,3,74,46],t.t)
+B.amY=s([8,53,23,26,54,24],t.t)
 B.aiR=s([12,45,15,28,46,16],t.t)
-B.ai_=s([3,147,117,10,148,118],t.t)
-B.anj=s([3,73,45,23,74,46],t.t)
+B.ahZ=s([3,147,117,10,148,118],t.t)
+B.anh=s([3,73,45,23,74,46],t.t)
 B.ak4=s([4,54,24,31,55,25],t.t)
-B.amv=s([11,45,15,31,46,16],t.t)
-B.akK=s([7,146,116,7,147,117],t.t)
+B.amu=s([11,45,15,31,46,16],t.t)
+B.akJ=s([7,146,116,7,147,117],t.t)
 B.aoo=s([21,73,45,7,74,46],t.t)
-B.akg=s([1,53,23,37,54,24],t.t)
+B.akf=s([1,53,23,37,54,24],t.t)
 B.ajZ=s([19,45,15,26,46,16],t.t)
 B.aoj=s([5,145,115,10,146,116],t.t)
 B.aj6=s([19,75,47,10,76,48],t.t)
-B.ang=s([15,54,24,25,55,25],t.t)
-B.an0=s([23,45,15,25,46,16],t.t)
+B.ane=s([15,54,24,25,55,25],t.t)
+B.amZ=s([23,45,15,25,46,16],t.t)
 B.aom=s([13,145,115,3,146,116],t.t)
 B.aml=s([2,74,46,29,75,47],t.t)
-B.ahk=s([42,54,24,1,55,25],t.t)
-B.ain=s([23,45,15,28,46,16],t.t)
-B.afb=s([17,145,115],t.t)
-B.amy=s([10,74,46,23,75,47],t.t)
-B.agn=s([10,54,24,35,55,25],t.t)
+B.ahj=s([42,54,24,1,55,25],t.t)
+B.ail=s([23,45,15,28,46,16],t.t)
+B.afa=s([17,145,115],t.t)
+B.amx=s([10,74,46,23,75,47],t.t)
+B.agm=s([10,54,24,35,55,25],t.t)
 B.alt=s([19,45,15,35,46,16],t.t)
-B.aky=s([17,145,115,1,146,116],t.t)
+B.akx=s([17,145,115,1,146,116],t.t)
 B.aot=s([14,74,46,21,75,47],t.t)
-B.aiE=s([29,54,24,19,55,25],t.t)
+B.aiC=s([29,54,24,19,55,25],t.t)
 B.amm=s([11,45,15,46,46,16],t.t)
-B.aim=s([13,145,115,6,146,116],t.t)
+B.aik=s([13,145,115,6,146,116],t.t)
 B.amq=s([14,74,46,23,75,47],t.t)
 B.alI=s([44,54,24,7,55,25],t.t)
 B.amg=s([59,46,16,1,47,17],t.t)
 B.alD=s([12,151,121,7,152,122],t.t)
 B.aiO=s([12,75,47,26,76,48],t.t)
-B.ahr=s([39,54,24,14,55,25],t.t)
+B.ahq=s([39,54,24,14,55,25],t.t)
 B.alJ=s([22,45,15,41,46,16],t.t)
 B.aj5=s([6,151,121,14,152,122],t.t)
-B.afh=s([6,75,47,34,76,48],t.t)
+B.afg=s([6,75,47,34,76,48],t.t)
 B.amd=s([46,54,24,10,55,25],t.t)
 B.aiU=s([2,45,15,64,46,16],t.t)
 B.ao_=s([17,152,122,4,153,123],t.t)
-B.ahj=s([29,74,46,14,75,47],t.t)
-B.alq=s([49,54,24,10,55,25],t.t)
-B.anr=s([24,45,15,46,46,16],t.t)
-B.akF=s([4,152,122,18,153,123],t.t)
-B.al1=s([13,74,46,32,75,47],t.t)
+B.ahi=s([29,74,46,14,75,47],t.t)
+B.alp=s([49,54,24,10,55,25],t.t)
+B.anp=s([24,45,15,46,46,16],t.t)
+B.akE=s([4,152,122,18,153,123],t.t)
+B.al0=s([13,74,46,32,75,47],t.t)
 B.aiQ=s([48,54,24,14,55,25],t.t)
 B.aop=s([42,45,15,32,46,16],t.t)
 B.aoa=s([20,147,117,4,148,118],t.t)
 B.anH=s([40,75,47,7,76,48],t.t)
 B.anP=s([43,54,24,22,55,25],t.t)
-B.ald=s([10,45,15,67,46,16],t.t)
-B.ai7=s([19,148,118,6,149,119],t.t)
+B.alc=s([10,45,15,67,46,16],t.t)
+B.ai6=s([19,148,118,6,149,119],t.t)
 B.ajp=s([18,75,47,31,76,48],t.t)
-B.aio=s([34,54,24,34,55,25],t.t)
+B.aim=s([34,54,24,34,55,25],t.t)
 B.aj7=s([20,45,15,61,46,16],t.t)
-B.rn=s([B.afn,B.afm,B.afl,B.afo,B.afs,B.afr,B.afq,B.afp,B.afu,B.aft,B.afG,B.afF,B.afj,B.afK,B.afJ,B.agr,B.afk,B.afL,B.aiP,B.aiq,B.afM,B.agv,B.agu,B.agt,B.afN,B.agw,B.akE,B.ajM,B.afC,B.akY,B.amN,B.anm,B.afD,B.afB,B.ak8,B.an1,B.al8,B.ail,B.aog,B.al7,B.agp,B.alh,B.aj0,B.alB,B.amQ,B.ahZ,B.ajg,B.ai2,B.agq,B.anL,B.ao1,B.aon,B.ajW,B.ahl,B.amh,B.ajN,B.akr,B.akZ,B.aiY,B.af9,B.aiy,B.amo,B.ajP,B.aj4,B.akm,B.af6,B.alr,B.aii,B.akQ,B.ajf,B.akc,B.amw,B.aj3,B.aoe,B.ahS,B.afR,B.aih,B.aiB,B.anp,B.ao8,B.afy,B.afc,B.ahD,B.ak1,B.ajF,B.afd,B.ahG,B.afP,B.al9,B.alw,B.ajd,B.af7,B.anV,B.aiW,B.afz,B.ako,B.aix,B.agm,B.an8,B.ahJ,B.anX,B.akf,B.aia,B.akN,B.ai5,B.al2,B.amZ,B.aiR,B.ai_,B.anj,B.ak4,B.amv,B.akK,B.aoo,B.akg,B.ajZ,B.aoj,B.aj6,B.ang,B.an0,B.aom,B.aml,B.ahk,B.ain,B.afb,B.amy,B.agn,B.alt,B.aky,B.aot,B.aiE,B.amm,B.aim,B.amq,B.alI,B.amg,B.alD,B.aiO,B.ahr,B.alJ,B.aj5,B.afh,B.amd,B.aiU,B.ao_,B.ahj,B.alq,B.anr,B.akF,B.al1,B.aiQ,B.aop,B.aoa,B.anH,B.anP,B.ald,B.ai7,B.ajp,B.aio,B.aj7],t.Zb)
+B.rn=s([B.afm,B.afl,B.afk,B.afn,B.afr,B.afq,B.afp,B.afo,B.aft,B.afs,B.afF,B.afE,B.afi,B.afJ,B.afI,B.agq,B.afj,B.afK,B.aiP,B.aio,B.afL,B.agu,B.agt,B.ags,B.afM,B.agv,B.akD,B.ajM,B.afB,B.akX,B.amM,B.ank,B.afC,B.afA,B.ak7,B.an_,B.al7,B.aij,B.aog,B.al6,B.ago,B.alg,B.aj1,B.alB,B.amP,B.ahY,B.ajg,B.ai1,B.agp,B.anL,B.ao1,B.aon,B.ajW,B.ahk,B.amh,B.ajN,B.akq,B.akY,B.aiY,B.af9,B.aiw,B.amo,B.ajP,B.aj4,B.akl,B.af6,B.alq,B.aig,B.akP,B.ajf,B.akb,B.amv,B.aj3,B.aoe,B.ahR,B.afQ,B.aif,B.aiz,B.ann,B.ao8,B.afx,B.afb,B.ahC,B.ak1,B.ajF,B.afc,B.ahF,B.afO,B.al8,B.alw,B.ajd,B.af7,B.anV,B.aiW,B.afy,B.akn,B.aiv,B.agl,B.an6,B.ahI,B.anX,B.ake,B.ai8,B.akM,B.ai4,B.al1,B.amY,B.aiR,B.ahZ,B.anh,B.ak4,B.amu,B.akJ,B.aoo,B.akf,B.ajZ,B.aoj,B.aj6,B.ane,B.amZ,B.aom,B.aml,B.ahj,B.ail,B.afa,B.amx,B.agm,B.alt,B.akx,B.aot,B.aiC,B.amm,B.aik,B.amq,B.alI,B.amg,B.alD,B.aiO,B.ahq,B.alJ,B.aj5,B.afg,B.amd,B.aiU,B.ao_,B.ahi,B.alp,B.anp,B.akE,B.al0,B.aiQ,B.aop,B.aoa,B.anH,B.anP,B.alc,B.ai6,B.ajp,B.aim,B.aj7],t.Zb)
 B.TF=new A.m1(B.o5,B.o5,"Overview","Overview","Live sales pace, daily insights, and branch stock health")
 B.TD=new A.m1(B.eo,B.eo,"Inventory","Inventory","Manage products, recipes, ingredients, and restock schedules")
 B.TG=new A.m1(B.lS,B.lS,"Analytics","Analytics","Sales trends, demand forecasts, and product performance")
@@ -228611,30 +228611,30 @@ B.rq=s(["S","M","T","W","T","F","S"],t.s)
 B.aCP=new A.m1(B.fX,B.fX,"More","More","Account settings, preferences, and workspace tools")
 B.amn=s([B.TF,B.TD,B.TG,B.TB,B.aCP],t.Hd)
 B.Hr=s(["J","F","M","A","M","J","J","A","S","O","N","D"],t.s)
-B.amt=s(["z","x","c","v","b","n","m"],t.s)
-B.amu=s([0.28,0.4,0.5,0.46,0.66,0.74,0.82,0.94],t.n)
-B.amz=s(["branch_weekly_schedules","branch_schedule_exceptions"],t.s)
+B.ams=s(["z","x","c","v","b","n","m"],t.s)
+B.amt=s([0.28,0.4,0.5,0.46,0.66,0.74,0.82,0.94],t.n)
+B.amy=s(["branch_weekly_schedules","branch_schedule_exceptions"],t.s)
 B.Va=new A.ES(0,"days7")
 B.aPS=new A.ES(1,"days30")
 B.aPT=new A.ES(2,"thisMonth")
 B.Hs=s([B.Va,B.aPS,B.aPT],A.aQ("a1<ES>"))
-B.amC=s(["full_name","name","display_name","username"],t.s)
+B.amB=s(["full_name","name","display_name","username"],t.s)
 B.dK=new A.z(0,2)
 B.Y3=new A.by(0.75,B.ad,B.CW,B.dK,1.5)
-B.amD=s([B.Y3],t.V)
-B.amE=s([B.UD,B.UE,B.UF,B.UG,B.UH,B.UI,B.UJ,B.UK,B.Ag,B.Ah,B.UB,B.UC],t.JN)
-B.amH=s([B.o,B.o],t.W)
-B.amI=s([0,0.14,0.5,0.86,1],t.n)
-B.amJ=s([43,95,45,46,48,49,50,51,52,53,54,55,56,57,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122],t.t)
+B.amC=s([B.Y3],t.V)
+B.amD=s([B.UD,B.UE,B.UF,B.UG,B.UH,B.UI,B.UJ,B.UK,B.Ag,B.Ah,B.UB,B.UC],t.JN)
+B.amG=s([B.o,B.o],t.W)
+B.amH=s([0,0.14,0.5,0.86,1],t.n)
+B.amI=s([43,95,45,46,48,49,50,51,52,53,54,55,56,57,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122],t.t)
 B.axk=new A.N7("1 Branch \xb7 1 POS \xb7 50 items","Solo Caf\xe9 / Counter","\u20b11,299 / mo")
 B.axp=new A.N7("1 Branch \xb7 1 POS + 1 KDS","Counter + Kitchen TV","\u20b11,648 / mo")
 B.axz=new A.N7("1 Branch \xb7 1 POS + 1 KDS + 1 Kiosk","Full Quick-Service","\u20b12,547 / mo")
-B.amO=s([B.axk,B.axp,B.axz],A.aQ("a1<+config,label,total(i,i,i)>"))
+B.amN=s([B.axk,B.axp,B.axz],A.aQ("a1<+config,label,total(i,i,i)>"))
 B.Ht=s(["name","full_name","cashier_name","device_name","branch_name","slot_name","customer_name","status","method","order_type","amount","total_amount","price","unit_price","quantity","current_stock","opening_cash","closing_cash","vat_amount","reason","kds_note","summary","device","platform"],t.s)
-B.amS=s([47,47,47,47,72,97,122,147],t.t)
+B.amR=s([47,47,47,47,72,97,122,147],t.t)
 B.W_=new A.fR("Simple")
 B.VS=new A.fR("Advance")
-B.amW=s([B.W_,B.VS],t.X2)
+B.amV=s([B.W_,B.VS],t.X2)
 B.z0=new A.yB("closed","Full-Day Closure",!1,0,"closed")
 B.tb=new A.yB("early_close","Early Closure",!0,1,"earlyClose")
 B.RV=new A.yB("special_hours","Special Opening Hours",!0,2,"specialHours")
@@ -228642,7 +228642,7 @@ B.ayt=new A.yB("temporary_closure","Temporary Closure",!1,3,"temporaryClosure")
 B.ays=new A.yB("special_open","Special Operating Day",!0,4,"specialOpen")
 B.Hu=s([B.z0,B.tb,B.RV,B.ayt,B.ays],A.aQ("a1<yB>"))
 B.oh=s([B.iD,B.eE,B.n4,B.po,B.pp],t.QP)
-B.an2=s([".",",","?","!","'",'"',"#"],t.s)
+B.an0=s([".",",","?","!","'",'"',"#"],t.s)
 B.Hv=s(["Out of stock","Ingredient unavailable","Kitchen equipment issue","Preparation delay"],t.s)
 B.aDm=new A.qE("bug","Bug / Error",!0)
 B.aDn=new A.qE("payment_order","Payment / Order",!0)
@@ -228650,46 +228650,53 @@ B.aDp=new A.qE("sync_hardware","Sync / Printer",!1)
 B.aDq=new A.qE("unsolvable","Needs Developer",!0)
 B.aDo=new A.qE("howto","How-to / Other",!1)
 B.Hw=s([B.aDm,B.aDn,B.aDp,B.aDq,B.aDo],A.aQ("a1<qE>"))
-B.an3=s(["products","categories","restaurant_tables","ingredients"],t.s)
-B.an4=s(["name"],t.s)
-B.an5=s(["newPassword"],t.s)
-B.Hx=s([B.hX,B.l1,B.B9,B.pr,B.Ba],A.aQ("a1<no>"))
-B.akd=s([u.A,"Up to 50 menu products included","Offline sync, recipe inventory & 7-day forecast"],t.s)
-B.aRd=new A.tP("starter","Branch Base \xb7 \u20b11,299/mo","Per branch \xb7 Includes 1 POS terminal & 50 products","\u20b11,299 / branch / mo",B.akd)
+B.an1=s(["products","categories","restaurant_tables","ingredients"],t.s)
+B.an2=s(["name"],t.s)
+B.an3=s(["newPassword"],t.s)
+B.awg=new A.wB("Yes. Counter POS records orders, shifts, and receipts locally in SQLite so checkout never stalls during rush hour, then syncs everything automatically once connectivity returns without duplicate charges.","Does STRUIX POS keep working if our store Wi-Fi drops?")
+B.aw9=new A.wB("Yes. STRUIX runs natively across Windows, Web, Android, and iOS. Open Station Tools on any counter tablet, Kitchen Display TV, or kiosk stand to show its pairing QR code (or copyable pairing token) for your Workspace Owner or Branch Manager to scan and approve.","Can we run STRUIX on our existing tablets, phones, or Windows PCs?")
+B.awj=new A.wB("Choose Simple stock counts or Advance recipe mode. In Advance mode, attach exact ingredient quantities to every dish (e.g. buns, patties, espresso shots) so each completed order deducts stock automatically alongside batch restocks and waste logs.","How does recipe-level inventory auto-deduction work?")
+B.ax2=new A.wB("No. STRUIX Insight AI is strictly human-in-the-loop decision support. It turns your branch sales history into 7-day demand forecasts and daily prep briefs, leaving every pricing, restock, and operational action in your team\u2019s hands.","Can STRUIX Insight AI ever modify stock or place orders automatically?")
+B.awD=new A.wB("Workspace Owners oversee all branches, billing slots, and audit logs. Branch Managers manage their assigned store\u2019s menu, recipes, and cashier PINs. Cashiers, Kitchen Displays (KDS), and Self-Order Kiosks operate strictly inside their paired station scope.","How are different roles separated across branches?")
+B.awX=new A.wB("Absolutely. Start on one branch with 1 included POS terminal and 50 menu items, then add branches, extra POS counters, Kitchen Display screens, Self-Order Kiosks, or larger catalog tiers anytime.","Can we start with one branch and expand terminals later?")
+B.Hx=s([B.awg,B.aw9,B.awj,B.ax2,B.awD,B.awX],A.aQ("a1<+a,q(i,i)>"))
+B.Hy=s([B.hX,B.l1,B.B9,B.pr,B.Ba],A.aQ("a1<no>"))
+B.akc=s([u.A,"Up to 50 menu products included","Offline sync, recipe inventory & 7-day forecast"],t.s)
+B.aRd=new A.tP("starter","Branch Base \xb7 \u20b11,299/mo","Per branch \xb7 Includes 1 POS terminal & 50 products","\u20b11,299 / branch / mo",B.akc)
 B.ajS=s(["Extra POS Terminal: +\u20b1799 / mo each",u.C,"Self-Order Kiosk: +\u20b1899 / mo per stand"],t.s)
 B.aRc=new A.tP("business","Station Add-Ons","Modular per-branch hardware & display slots","\u20b1349 \u2013 \u20b1899 / mo",B.ajS)
-B.an6=s(["50 items: Included (\u20b10)","150 items: +\u20b1249/mo \xb7 300 items: +\u20b1499/mo","Unlimited menu items: +\u20b1899 / mo"],t.s)
-B.aRe=new A.tP("enterprise","Product Catalog Tiers","Expandable menu capacity per branch","\u20b10 \u2013 \u20b1899 / mo",B.an6)
+B.an4=s(["50 items: Included (\u20b10)","150 items: +\u20b1249/mo \xb7 300 items: +\u20b1499/mo","Unlimited menu items: +\u20b1899 / mo"],t.s)
+B.aRe=new A.tP("enterprise","Product Catalog Tiers","Expandable menu capacity per branch","\u20b10 \u2013 \u20b1899 / mo",B.an4)
 B.xR=s([B.aRd,B.aRc,B.aRe],A.aQ("a1<tP>"))
 B.VT=new A.fR("All")
 B.VU=new A.fR("Approved")
 B.VX=new A.fR("Pending")
-B.anc=s([B.VT,B.VU,B.VX],t.X2)
+B.ana=s([B.VT,B.VU,B.VX],t.X2)
 B.W1=new A.fR("Auto Top Sellers")
 B.W3=new A.fR("Custom Wallpaper")
-B.and=s([B.W1,B.W3],t.X2)
-B.ane=s([0,0.48,1],t.n)
-B.Hy=s(["pcs"],t.s)
-B.anh=s(["pos","kds","kiosk","default"],t.s)
-B.Hz=s(["pos","kiosk","kds"],t.s)
-B.ani=s(["price","base_price","selling_price"],t.s)
-B.ahm=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
+B.anb=s([B.W1,B.W3],t.X2)
+B.anc=s([0,0.48,1],t.n)
+B.Hz=s(["pcs"],t.s)
+B.anf=s(["pos","kds","kiosk","default"],t.s)
+B.HA=s(["pos","kiosk","kds"],t.s)
+B.ang=s(["price","base_price","selling_price"],t.s)
+B.ahl=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
 B.alz=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
-B.ahT=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
-B.anq=s([B.ahm,B.alz,B.ahT],t.zg)
-B.ant=s([45,95,45,20,45,90,45,45,45],t.n)
+B.ahS=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
+B.ano=s([B.ahl,B.alz,B.ahS],t.zg)
+B.anr=s([45,95,45,20,45,90,45,45,45],t.n)
 B.VW=new A.fR("Guides")
 B.VY=new A.fR("Report")
 B.W5=new A.fR("My Reports")
-B.anu=s([B.VW,B.VY,B.W5],t.X2)
-B.anv=s([120,120,20,45,20,15,20,120,120],t.n)
-B.HA=s(["Home","How It Works","Features","AI & Reliability","Prices / Billing","Tutorials","Downloads","Ratings","FAQ"],t.s)
+B.ans=s([B.VW,B.VY,B.W5],t.X2)
+B.anu=s([120,120,20,45,20,15,20,120,120],t.n)
+B.HB=s(["Home","How It Works","Features","AI & Reliability","Prices / Billing","Tutorials","Downloads","Ratings","FAQ"],t.s)
 B.RI=new A.b0(0,0)
 B.avS=new A.b0(0,1)
 B.avV=new A.b0(1,0)
 B.avW=new A.b0(1,1)
 B.anz=s([B.RI,B.avS,B.avV,B.avW],A.aQ("a1<+(B,B)>"))
-B.HB=s(["sachet"],t.s)
+B.HC=s(["sachet"],t.s)
 B.Ty=new A.yW(0,"about")
 B.p3=new A.yW(1,"privacy")
 B.tw=new A.yW(2,"terms")
@@ -228705,7 +228712,7 @@ B.yn=new A.nO(5,"numLockModifier")
 B.yo=new A.nO(6,"scrollLockModifier")
 B.yp=new A.nO(7,"functionModifier")
 B.N6=new A.nO(8,"symbolModifier")
-B.HC=s([B.mg,B.mh,B.mi,B.mj,B.ym,B.yn,B.yo,B.yp,B.N6],A.aQ("a1<nO>"))
+B.HD=s([B.mg,B.mh,B.mi,B.mj,B.ym,B.yn,B.yo,B.yp,B.N6],A.aQ("a1<nO>"))
 B.anJ=s(["1st quarter","2nd quarter","3rd quarter","4th quarter"],t.s)
 B.fA={name:0,dark:1,light:2}
 B.aqN=new A.bF(B.fA,["Obsidian","#E4E4E7","#18181B"],t.R)
@@ -228720,40 +228727,40 @@ B.aqK=new A.bF(B.fA,["Cyan","#22D3EE","#0891B2"],t.R)
 B.aqR=new A.bF(B.fA,["Coral","#FB923C","#EA580C"],t.R)
 B.aqJ=new A.bF(B.fA,["Lime","#A3E635","#4D7C0F"],t.R)
 B.aqO=new A.bF(B.fA,["Warm Gold","#E5A93C","#B87A14"],t.R)
-B.HD=s([B.aqN,B.aqS,B.aqI,B.aqT,B.aqQ,B.aqP,B.aqL,B.aqM,B.aqK,B.aqR,B.aqJ,B.aqO],t.m0)
+B.HE=s([B.aqN,B.aqS,B.aqI,B.aqT,B.aqQ,B.aqP,B.aqL,B.aqM,B.aqK,B.aqR,B.aqJ,B.aqO],t.m0)
 B.anO=s(["telephoneNumberNational"],t.s)
-B.aiu=s(["All sales records, menu catalogs, recipe formulas, and inventory logs created inside STRUIX POS belong exclusively to the registered Workspace Owner and remain strictly isolated per company tenant via Row-Level Security."],t.s)
-B.aQj=new A.hk("01","Workspace Data Ownership",null,B.db,B.aiu)
-B.alg=s(["Access to branches, POS terminals, Kitchen Display TVs (KDS), Self-Order Kiosks, and product catalog tiers is governed by your active per-branch billing configuration and paired device slots.","Owners may add or adjust branch modules and catalog allowances at any time from Workspace Billing."],t.s)
-B.aQt=new A.hk("02","Modular Billing & Device Slots",null,B.db,B.alg)
-B.ank=s(["Counter POS terminals may record transactions and shift activity locally via SQLite during internet interruptions.","Workspace Owners and Branch Managers are responsible for keeping terminals powered and reconnected so offline sales queues reconcile accurately to the cloud."],t.s)
-B.aQu=new A.hk("03","Offline Sync & Data Integrity",null,B.db,B.ank)
-B.al4=s(["STRUIX Insight AI combines daily operational insights with 7-day demand forecasting powered by time-series models derived strictly from your branch's historical POS records, weather context, and operating calendar.","Forecasts and prep suggestions are human-in-the-loop decision support only \u2014 STRUIX Insight AI never alters stock counts, pricing, or supplier orders automatically."],t.s)
-B.aQw=new A.hk("04","STRUIX Insight AI (Human-in-the-Loop)",null,B.db,B.al4)
-B.al0=s(["Workspace Owners represent that all product photos, brand logos, and menu copy uploaded to STRUIX POS are owned by them or properly licensed for commercial use."],t.s)
-B.aQA=new A.hk("05","Merchant Content & Image Rights",null,B.db,B.al0)
-B.afT=s(["You are responsible for safeguarding administrator credentials, rotating Cashier PINs, signing out on shared devices, and revoking lost or retired paired station terminals promptly."],t.s)
-B.aQn=new A.hk("06","Account & Terminal Security",null,B.db,B.afT)
-B.akt=s(["STRUIX Software Operations\nPhilippines \xb7 STRUIX POS Operations\nSupport: support@struix.app"],t.s)
-B.aQe=new A.hk("07","Operator Details",null,B.db,B.akt)
+B.ais=s(["All sales records, menu catalogs, recipe formulas, and inventory logs created inside STRUIX POS belong exclusively to the registered Workspace Owner and remain strictly isolated per company tenant via Row-Level Security."],t.s)
+B.aQj=new A.hk("01","Workspace Data Ownership",null,B.db,B.ais)
+B.alf=s(["Access to branches, POS terminals, Kitchen Display TVs (KDS), Self-Order Kiosks, and product catalog tiers is governed by your active per-branch billing configuration and paired device slots.","Owners may add or adjust branch modules and catalog allowances at any time from Workspace Billing."],t.s)
+B.aQt=new A.hk("02","Modular Billing & Device Slots",null,B.db,B.alf)
+B.ani=s(["Counter POS terminals may record transactions and shift activity locally via SQLite during internet interruptions.","Workspace Owners and Branch Managers are responsible for keeping terminals powered and reconnected so offline sales queues reconcile accurately to the cloud."],t.s)
+B.aQu=new A.hk("03","Offline Sync & Data Integrity",null,B.db,B.ani)
+B.al3=s(["STRUIX Insight AI combines daily operational insights with 7-day demand forecasting powered by time-series models derived strictly from your branch's historical POS records, weather context, and operating calendar.","Forecasts and prep suggestions are human-in-the-loop decision support only \u2014 STRUIX Insight AI never alters stock counts, pricing, or supplier orders automatically."],t.s)
+B.aQw=new A.hk("04","STRUIX Insight AI (Human-in-the-Loop)",null,B.db,B.al3)
+B.al_=s(["Workspace Owners represent that all product photos, brand logos, and menu copy uploaded to STRUIX POS are owned by them or properly licensed for commercial use."],t.s)
+B.aQA=new A.hk("05","Merchant Content & Image Rights",null,B.db,B.al_)
+B.afS=s(["You are responsible for safeguarding administrator credentials, rotating Cashier PINs, signing out on shared devices, and revoking lost or retired paired station terminals promptly."],t.s)
+B.aQn=new A.hk("06","Account & Terminal Security",null,B.db,B.afS)
+B.aks=s(["STRUIX Software Operations\nPhilippines \xb7 STRUIX POS Operations\nSupport: support@struix.app"],t.s)
+B.aQe=new A.hk("07","Operator Details",null,B.db,B.aks)
 B.anQ=s([B.aQj,B.aQt,B.aQu,B.aQw,B.aQA,B.aQn,B.aQe],t.qD)
 B.anR=s(["transactions","branches"],t.s)
 B.anS=s(["transactions","employee_requests"],t.s)
 B.anT=s(["transactions","orders","order_items"],t.s)
 B.xS=s([!0,!1],t.HZ)
 B.anU=s(["q","w","e","r","t","y","u","i","o","p"],t.s)
-B.HE=s(["Jan\u2013Mar","Apr\u2013Jun","Jul\u2013Sep","Oct\u2013Dec"],t.s)
-B.ay2=new A.Nd(["OFFLINE READY","Fast cashier checkout with PIN switching, bundles, thermal receipts, and automatic offline sync.","Phone \xb7 Tablet \xb7 Counter","lib/assets/images/device_phone_pos.jpg","POS Register + Menu","pos"])
-B.ay1=new A.Nd(["REQUIRES KDS","Customer self-service ordering menu connected straight to your live Kitchen Display.","Touch Stand \xb7 Card Tap","lib/assets/images/tool_kiosk_stand.jpg","Self-Order Kiosk","kiosk"])
+B.HF=s(["Jan\u2013Mar","Apr\u2013Jun","Jul\u2013Sep","Oct\u2013Dec"],t.s)
+B.ay3=new A.Nd(["OFFLINE READY","Fast cashier checkout with PIN switching, bundles, thermal receipts, and automatic offline sync.","Phone \xb7 Tablet \xb7 Counter","lib/assets/images/device_phone_pos.jpg","POS Register + Menu","pos"])
+B.ay2=new A.Nd(["REQUIRES KDS","Customer self-service ordering menu connected straight to your live Kitchen Display.","Touch Stand \xb7 Card Tap","lib/assets/images/tool_kiosk_stand.jpg","Self-Order Kiosk","kiosk"])
 B.ay5=new A.Nd(["REALTIME SYNC","Live kitchen screen tracking incoming tickets from Preparing to Complete in real time.","Wall TV \xb7 Live Queue","lib/assets/images/tool_kds_tv.jpg","Kitchen Display (KDS)","kds"])
-B.rr=s([B.ay2,B.ay1,B.ay5],A.aQ("a1<+badge,desc,device,image,title,toolType(i,i,i,i,i,i)>"))
+B.rr=s([B.ay3,B.ay2,B.ay5],A.aQ("a1<+badge,desc,device,image,title,toolType(i,i,i,i,i,i)>"))
 B.anY=s([1,1.2,1.25,1.5,2,2.5,3,4,5,6,7.5,8,10],t.n)
 B.rQ={value:0,label:1}
 B.ar0=new A.bF(B.rQ,["pcs","Pieces"],t.R)
 B.aqZ=new A.bF(B.rQ,["weight","Weight"],t.R)
 B.ar_=new A.bF(B.rQ,["volume","Volume"],t.R)
 B.ar1=new A.bF(B.rQ,["sachet","Sachet"],t.R)
-B.HF=s([B.ar0,B.aqZ,B.ar_,B.ar1],t.m0)
+B.HG=s([B.ar0,B.aqZ,B.ar_,B.ar1],t.m0)
 B.ao3=s(["Full responsive experience in Safari & Chrome","Install as Home Screen shortcut on iPad/iPhone","Seamless sync across all your stations"],t.s)
 B.R8=new A.h5(0,"abstime")
 B.R9=new A.h5(1,"bool")
@@ -228786,47 +228793,40 @@ B.a8c=new A.pX(2,"webauthn")
 B.ao5=s([B.a8a,B.a8b,B.a8c,B.Fo],A.aQ("a1<pX>"))
 B.anA=s(["STRUIX POS uses strictly necessary local storage and session tokens to keep you signed in, remember your Light/Dark theme and thermal printer preferences, and preserve offline POS queues until synced."],t.s)
 B.aQk=new A.hk("01","Essential Storage Only",null,B.db,B.anA)
-B.alp=s(["We do not place third-party advertising cookies, behavioral profiling cookies, or social tracking pixels on Web, Desktop, or Mobile builds."],t.s)
-B.aQh=new A.hk("02","Zero Advertising or Analytics Cookies",null,B.db,B.alp)
-B.anw=s(["Signing out clears your active authentication session. On Web browsers, you may also clear site storage in browser settings or reset your Web storage preference below at any time."],t.s)
-B.aQy=new A.hk("03","Clearing Local Data",null,B.db,B.anw)
+B.alo=s(["We do not place third-party advertising cookies, behavioral profiling cookies, or social tracking pixels on Web, Desktop, or Mobile builds."],t.s)
+B.aQh=new A.hk("02","Zero Advertising or Analytics Cookies",null,B.db,B.alo)
+B.anv=s(["Signing out clears your active authentication session. On Web browsers, you may also clear site storage in browser settings or reset your Web storage preference below at any time."],t.s)
+B.aQy=new A.hk("03","Clearing Local Data",null,B.db,B.anv)
 B.ao7=s([B.aQk,B.aQh,B.aQy],t.qD)
 B.ao9=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
-B.HG=s(["Item out of stock","Kitchen equipment issue","Order cancelled by kitchen"],t.s)
+B.HH=s(["Item out of stock","Kitchen equipment issue","Order cancelled by kitchen"],t.s)
 B.aof=s(["Before Christ","Anno Domini"],t.s)
-B.awg=new A.wB("Yes. Counter POS records orders, shifts, and receipts locally in SQLite so checkout never stalls during rush hour, then syncs everything automatically once connectivity returns without duplicate charges.","Does STRUIX POS keep working if our store Wi-Fi drops?")
-B.awq=new A.wB("Yes. STRUIX runs natively across Windows, Web, Android, and iOS. Pair any existing counter tablet, kitchen display TV, or manager laptop via QR code or 6-digit branch pairing code.","Can we run STRUIX on our existing tablets, phones, or Windows PCs?")
-B.awj=new A.wB("Choose Simple stock counts or Advance recipe mode. In Advance mode, attach exact ingredient quantities to every dish (e.g. buns, patties, espresso shots) so each completed order deducts stock automatically alongside batch restocks and waste logs.","How does recipe-level inventory auto-deduction work?")
-B.ax3=new A.wB("No. STRUIX Insight AI is strictly human-in-the-loop decision support. It turns your branch sales history into 7-day demand forecasts and daily prep briefs, leaving every pricing, restock, and operational action in your team\u2019s hands.","Can STRUIX Insight AI ever modify stock or place orders automatically?")
-B.awE=new A.wB("Workspace Owners oversee all branches, billing slots, and audit logs. Branch Managers manage their assigned store\u2019s menu, recipes, and cashier PINs. Cashiers, Kitchen Displays (KDS), and Self-Order Kiosks operate strictly inside their paired station scope.","How are different roles separated across branches?")
-B.awY=new A.wB("Absolutely. Start on one branch with 1 included POS terminal and 50 menu items, then add branches, extra POS counters, Kitchen Display screens, Self-Order Kiosks, or larger catalog tiers anytime.","Can we start with one branch and expand terminals later?")
-B.HH=s([B.awg,B.awq,B.awj,B.ax3,B.awE,B.awY],A.aQ("a1<+a,q(i,i)>"))
 B.xb=new A.mC(100)
 B.a8t=new A.mC(200)
 B.aoh=s([B.xb,B.a8t,B.Fu,B.B,B.L,B.r,B.n,B.A,B.bF],A.aQ("a1<mC>"))
-B.HI=s([31,-1,31,30,31,30,31,31,30,31,30,31],t.t)
+B.ale=s([u.A,"Up to 50 menu products included (expandable anytime)","Offline-ready checkout & Cashier PIN shifts","Simple & Advance recipe inventory + Batch restock","Analytics, 7-day Demand Forecast & Business Insights"],t.s)
+B.ay4=new A.Nc(["Per Branch \xb7 1 POS + 50 Products Included","BRANCH BASE",!1,B.ale,"\u20b11,299 / mo","Everything a single counter needs to run offline-ready POS, inventory, and analytics."])
+B.aj_=s(["Extra POS Terminal: +\u20b1799 / mo per terminal",u.C,"Self-Order Kiosk: +\u20b1899 / mo per stand (requires 1+ KDS)","1 paired device per slot with QR scan or pairing-token approval","Add or remove branch slots as your store grows"],t.s)
+B.ay1=new A.Nc(["Pay only for extra screens & counters","MODULAR SLOTS",!1,B.aj_,"Station Add-Ons","Scale kitchen displays, extra cashier counters, and self-order kiosks per branch."])
+B.ahP=s(["50 menu items \u2014 Included with Branch Base (\u20b10)","150 menu items \u2014 +\u20b1249 / mo per branch","300 menu items \u2014 +\u20b1499 / mo per branch","Unlimited menu items \u2014 +\u20b1899 / mo per branch","Unlimited ingredients, modifiers & bundles on all tiers"],t.s)
+B.ay0=new A.Nc(["Per-branch menu item allowance","PRODUCT CAPACITY",!1,B.ahP,"Catalog Tiers","Start with 50 included items and expand your menu capacity whenever you need."])
+B.HI=s([B.ay4,B.ay1,B.ay0],A.aQ("a1<+allowance,badge,featured,items,name,tagline(i,i,S,L<i>,i,i)>"))
+B.HJ=s([31,-1,31,30,31,30,31,31,30,31,30,31],t.t)
 B.aol=s([0.015176349177441876,0.045529047532325624,0.07588174588720938,0.10623444424209313,0.13658714259697685,0.16693984095186062,0.19729253930674434,0.2276452376616281,0.2579979360165119,0.28835063437139563,0.3188300904430532,0.350925934958123,0.3848314933096426,0.42057480301049466,0.458183274052838,0.4976837250274023,0.5391024159806381,0.5824650784040898,0.6277969426914107,0.6751227633498623,0.7244668422128921,0.775853049866786,0.829304845476233,0.8848452951698498,0.942497089126609,1.0022825574869039,1.0642236851973577,1.1283421258858297,1.1946592148522128,1.2631959812511864,1.3339731595349034,1.407011200216447,1.4823302800086415,1.5599503113873272,1.6398909516233677,1.7221716113234105,1.8068114625156377,1.8938294463134073,1.9832442801866852,2.075074464868551,2.1693382909216234,2.2660538449872063,2.36523901573795,2.4669114995532007,2.5710888059345764,2.6777882626779785,2.7870270208169257,2.898822059350997,3.0131901897720907,3.1301480604002863,3.2497121605402226,3.3718988244681087,3.4967242352587946,3.624204428461639,3.754355295633311,3.887192587735158,4.022731918402185,4.160988767090289,4.301978482107941,4.445716283538092,4.592217266055746,4.741496401646282,4.893568542229298,5.048448422192488,5.20615066083972,5.3666897647573375,5.5300801301023865,5.696336044816294,5.865471690767354,6.037501145825082,6.212438385869475,6.390297286737924,6.571091626112461,6.7548350853498045,6.941541251256611,7.131223617812143,7.323895587840543,7.5195704746346665,7.7182615035334345,7.919981813454504,8.124744458384042,8.332562408825165,8.543448553206703,8.757415699253682,8.974476575321063,9.194643831691977,9.417930041841839,9.644347703669503,9.873909240696694,10.106627003236781,10.342513269534024,10.58158024687427,10.8238400726681,11.069304815507364,11.317986476196008,11.569896988756009,11.825048221409341,12.083451977536606,12.345119996613247,12.610063955123938,12.878295467455942,13.149826086772048,13.42466730586372,13.702830557985108,13.984327217668513,14.269168601521828,14.55736596900856,14.848930523210871,15.143873411576273,15.44220572664832,15.743938506781891,16.04908273684337,16.35764934889634,16.66964922287304,16.985093187232053,17.30399201960269,17.62635644741625,17.95219714852476,18.281524751807332,18.614349837764564,18.95068293910138,19.290534541298456,19.633915083172692,19.98083495742689,20.331304511189067,20.685334046541502,21.042933821039977,21.404114048223256,21.76888489811322,22.137256497705877,22.50923893145328,22.884842241736916,23.264076429332462,23.6469514538663,24.033477234264016,24.42366364919083,24.817520537484558,25.21505769858089,25.61628489293138,26.021211842414342,26.429848230738664,26.842203703840827,27.258287870275353,27.678110301598522,28.10168053274597,28.529008062403893,28.96010235337422,29.39497283293396,29.83362889318845,30.276079891419332,30.722335150426627,31.172403958865512,31.62629557157785,32.08401920991837,32.54558406207592,33.010999283389665,33.4802739966603,33.953417292456834,34.430438229418264,34.911345834551085,35.39614910352207,35.88485700094671,36.37747846067349,36.87402238606382,37.37449765026789,37.87891309649659,38.38727753828926,38.89959975977785,39.41588851594697,39.93615253289054,40.460400508064545,40.98864111053629,41.520882981230194,42.05713473317016,42.597404951718396,43.141702194811224,43.6900349931913,44.24241185063697,44.798841244188324,45.35933162437017,45.92389141541209,46.49252901546552,47.065252796817916,47.64207110610409,48.22299226451468,48.808024568002054,49.3971762874833,49.9904556690408,50.587870934119984,51.189430279724725,51.79514187861014,52.40501387947288,53.0190544071392,53.637271562750364,54.259673423945976,54.88626804504493,55.517063457223934,56.15206766869424,56.79128866487574,57.43473440856916,58.08241284012621,58.734331877617365,59.39049941699807,60.05092333227251,60.715611475655585,61.38457167773311,62.057811747619894,62.7353394731159,63.417162620860914,64.10328893648692,64.79372614476921,65.48848194977529,66.18756403501224,66.89098006357258,67.59873767827808,68.31084450182222,69.02730813691093,69.74813616640164,70.47333615344107,71.20291564160104,71.93688215501312,72.67524319850172,73.41800625771542,74.16517879925733,74.9167682708136,75.67278210128072,76.43322770089146,77.1981124613393,77.96744375590167,78.74122893956174,79.51947534912904,80.30219030335869,81.08938110306934,81.88105503125999,82.67721935322541,83.4778813166706,84.28304815182372,85.09272707154808,85.90692527145302,86.72564993000343,87.54890820862819,88.3767072518277,89.2090541872801,90.04595612594655,90.88742016217518,91.73345337380438,92.58406282226491,93.43925555268066,94.29903859396902,95.16341895893969,96.03240364439274,96.9059996312159,97.78421388448044,98.6670533535366,99.55452497210776],t.n)
-B.awR=new A.b0(0.7078,8.3194)
+B.awQ=new A.b0(0.7078,8.3194)
 B.awf=new A.b0(0.7895,2.4523)
-B.axd=new A.b0(0.8379,1.8528)
+B.axc=new A.b0(0.8379,1.8528)
 B.aw1=new A.b0(0.8701,1.6891)
-B.awI=new A.b0(0.8932,1.5806)
+B.awG=new A.b0(0.8932,1.5806)
 B.aw7=new A.b0(0.9107,1.5043)
 B.awe=new A.b0(0.9244,1.447)
 B.awc=new A.b0(0.9355,1.4037)
-B.awK=new A.b0(0.9448,1.3701)
+B.awI=new A.b0(0.9448,1.3701)
 B.avU=new A.b0(0.9526,1.3431)
-B.awx=new A.b0(0.9594,1.3212)
-B.awL=new A.b0(0.9653,1.3032)
-B.ax_=new A.b0(0.9705,1.288)
-B.HJ=s([B.awR,B.awf,B.axd,B.aw1,B.awI,B.aw7,B.awe,B.awc,B.awK,B.avU,B.awx,B.awL,B.ax_],A.aQ("a1<+(J,J)>"))
-B.alf=s([u.A,"Up to 50 menu products included (expandable anytime)","Offline-ready checkout & Cashier PIN shifts","Simple & Advance recipe inventory + Batch restock","Analytics, 7-day Demand Forecast & Business Insights"],t.s)
-B.ay4=new A.Nc(["Per Branch \xb7 1 POS + 50 Products Included","BRANCH BASE",!1,B.alf,"\u20b11,299 / mo","Everything a single counter needs to run offline-ready POS, inventory, and analytics."])
-B.ak5=s(["Extra POS Terminal: +\u20b1799 / mo per terminal",u.C,"Self-Order Kiosk: +\u20b1899 / mo per stand (requires 1+ KDS)","1 paired device per slot with instant QR/code pairing","Add or remove branch slots as your store grows"],t.s)
-B.ay3=new A.Nc(["Pay only for extra screens & counters","MODULAR SLOTS",!1,B.ak5,"Station Add-Ons","Scale kitchen displays, extra cashier counters, and self-order kiosks per branch."])
-B.ahQ=s(["50 menu items \u2014 Included with Branch Base (\u20b10)","150 menu items \u2014 +\u20b1249 / mo per branch","300 menu items \u2014 +\u20b1499 / mo per branch","Unlimited menu items \u2014 +\u20b1899 / mo per branch","Unlimited ingredients, modifiers & bundles on all tiers"],t.s)
-B.ay0=new A.Nc(["Per-branch menu item allowance","PRODUCT CAPACITY",!1,B.ahQ,"Catalog Tiers","Start with 50 included items and expand your menu capacity whenever you need."])
-B.HK=s([B.ay4,B.ay3,B.ay0],A.aQ("a1<+allowance,badge,featured,items,name,tagline(i,i,S,L<i>,i,i)>"))
+B.aww=new A.b0(0.9594,1.3212)
+B.awK=new A.b0(0.9653,1.3032)
+B.awZ=new A.b0(0.9705,1.288)
+B.HK=s([B.awQ,B.awf,B.axc,B.aw1,B.awG,B.aw7,B.awe,B.awc,B.awI,B.avU,B.aww,B.awK,B.awZ],A.aQ("a1<+(J,J)>"))
 B.ax=new A.SQ(0,"ignored")
 B.xW=new A.W(32)
 B.dJ=new A.W(4294967304)
@@ -228894,37 +228894,37 @@ B.hr=new A.O(0.1411764705882353,0,0,0,B.y)
 B.fa=new A.z(0,1)
 B.XU=new A.by(0,B.ad,B.hr,B.fa,1)
 B.Y1=new A.by(0,B.ad,B.eZ,B.fa,3)
-B.ana=s([B.Y2,B.XU,B.Y1],t.V)
+B.an8=s([B.Y2,B.XU,B.Y1],t.V)
 B.jj=new A.z(0,3)
 B.Y0=new A.by(-2,B.ad,B.hq,B.jj,1)
 B.Yc=new A.by(0,B.ad,B.hr,B.dK,2)
 B.XW=new A.by(0,B.ad,B.eZ,B.fa,5)
-B.ahC=s([B.Y0,B.Yc,B.XW],t.V)
+B.ahB=s([B.Y0,B.Yc,B.XW],t.V)
 B.XV=new A.by(-2,B.ad,B.hq,B.jj,3)
 B.XY=new A.by(0,B.ad,B.hr,B.jj,4)
 B.Yl=new A.by(0,B.ad,B.eZ,B.fa,8)
-B.amG=s([B.XV,B.XY,B.Yl],t.V)
+B.amF=s([B.XV,B.XY,B.Yl],t.V)
 B.Y_=new A.by(-1,B.ad,B.hq,B.dK,4)
 B.ev=new A.z(0,4)
 B.Y8=new A.by(0,B.ad,B.hr,B.ev,5)
 B.Y4=new A.by(0,B.ad,B.eZ,B.fa,10)
-B.afQ=s([B.Y_,B.Y8,B.Y4],t.V)
+B.afP=s([B.Y_,B.Y8,B.Y4],t.V)
 B.XS=new A.by(-1,B.ad,B.hq,B.jj,5)
 B.hK=new A.z(0,6)
 B.Yd=new A.by(0,B.ad,B.hr,B.hK,10)
 B.Yk=new A.by(0,B.ad,B.eZ,B.fa,18)
-B.aic=s([B.XS,B.Yd,B.Yk],t.V)
+B.aia=s([B.XS,B.Yd,B.Yk],t.V)
 B.ys=new A.z(0,5)
 B.XX=new A.by(-3,B.ad,B.hq,B.ys,5)
 B.kx=new A.z(0,8)
 B.Y7=new A.by(1,B.ad,B.hr,B.kx,10)
 B.Yj=new A.by(2,B.ad,B.eZ,B.jj,14)
-B.ago=s([B.XX,B.Y7,B.Yj],t.V)
+B.agn=s([B.XX,B.Y7,B.Yj],t.V)
 B.XT=new A.by(-3,B.ad,B.hq,B.ys,6)
 B.Nk=new A.z(0,9)
 B.Yf=new A.by(1,B.ad,B.hr,B.Nk,12)
 B.Ye=new A.by(2,B.ad,B.eZ,B.jj,16)
-B.agT=s([B.XT,B.Yf,B.Ye],t.V)
+B.agS=s([B.XT,B.Yf,B.Ye],t.V)
 B.Nj=new A.z(0,7)
 B.Y9=new A.by(-4,B.ad,B.hq,B.Nj,8)
 B.rR=new A.z(0,12)
@@ -228942,7 +228942,7 @@ B.asL=new A.z(0,24)
 B.Yg=new A.by(3,B.ad,B.hr,B.asL,38)
 B.Ya=new A.by(8,B.ad,B.eZ,B.Nk,46)
 B.ajH=s([B.XZ,B.Yg,B.Ya],t.V)
-B.aq3=new A.dV([0,B.jc,1,B.ana,2,B.ahC,3,B.amG,4,B.afQ,6,B.aic,8,B.ago,9,B.agT,12,B.aiT,16,B.aiS,24,B.ajH],A.aQ("dV<B,L<by>>"))
+B.aq3=new A.dV([0,B.jc,1,B.an8,2,B.ahB,3,B.amF,4,B.afP,6,B.aia,8,B.agn,9,B.agS,12,B.aiT,16,B.aiS,24,B.ajH],A.aQ("dV<B,L<by>>"))
 B.zn=new A.bG(B.h3,!1,!1,!0,!1,B.ax)
 B.zk=new A.bG(B.fy,!1,!1,!0,!1,B.ax)
 B.zl=new A.bG(B.fz,!1,!1,!0,!1,B.ax)
@@ -229522,72 +229522,72 @@ B.MO=new A.bF(B.cz,[],A.aQ("bF<Xh,@>"))
 B.ar7=new A.bF(B.cz,[],A.aQ("bF<m9,h3>"))
 B.MP=new A.bF(B.cz,[],A.aQ("bF<m9,BL<h3>>"))
 B.ar6=new A.bF(B.cz,[],A.aQ("bF<B,i4>"))
-B.agc=s([42,null,null,8589935146],t._)
-B.age=s([43,null,null,8589935147],t._)
-B.agg=s([45,null,null,8589935149],t._)
-B.agh=s([46,null,null,8589935150],t._)
-B.agi=s([47,null,null,8589935151],t._)
-B.agj=s([48,null,null,8589935152],t._)
-B.agk=s([49,null,null,8589935153],t._)
-B.agz=s([50,null,null,8589935154],t._)
-B.agB=s([51,null,null,8589935155],t._)
-B.agC=s([52,null,null,8589935156],t._)
-B.agD=s([53,null,null,8589935157],t._)
-B.agE=s([54,null,null,8589935158],t._)
-B.agF=s([55,null,null,8589935159],t._)
-B.agG=s([56,null,null,8589935160],t._)
-B.agI=s([57,null,null,8589935161],t._)
-B.akh=s([8589934852,8589934852,8589934853,null],t._)
-B.ag1=s([4294967555,null,4294967555,null],t._)
-B.ag2=s([4294968065,null,null,8589935154],t._)
-B.ag3=s([4294968066,null,null,8589935156],t._)
-B.ag4=s([4294968067,null,null,8589935158],t._)
-B.ag5=s([4294968068,null,null,8589935160],t._)
-B.aga=s([4294968321,null,null,8589935157],t._)
-B.aki=s([8589934848,8589934848,8589934849,null],t._)
-B.ag0=s([4294967423,null,null,8589935150],t._)
-B.ag6=s([4294968069,null,null,8589935153],t._)
-B.ag_=s([4294967309,null,null,8589935117],t._)
-B.ag7=s([4294968070,null,null,8589935159],t._)
-B.agb=s([4294968327,null,null,8589935152],t._)
-B.akj=s([8589934854,8589934854,8589934855,null],t._)
-B.ag8=s([4294968071,null,null,8589935155],t._)
-B.ag9=s([4294968072,null,null,8589935161],t._)
-B.akk=s([8589934850,8589934850,8589934851,null],t._)
-B.MR=new A.dV(["*",B.agc,"+",B.age,"-",B.agg,".",B.agh,"/",B.agi,"0",B.agj,"1",B.agk,"2",B.agz,"3",B.agB,"4",B.agC,"5",B.agD,"6",B.agE,"7",B.agF,"8",B.agG,"9",B.agI,"Alt",B.akh,"AltGraph",B.ag1,"ArrowDown",B.ag2,"ArrowLeft",B.ag3,"ArrowRight",B.ag4,"ArrowUp",B.ag5,"Clear",B.aga,"Control",B.aki,"Delete",B.ag0,"End",B.ag6,"Enter",B.ag_,"Home",B.ag7,"Insert",B.agb,"Meta",B.akj,"PageDown",B.ag8,"PageUp",B.ag9,"Shift",B.akk],A.aQ("dV<i,L<B?>>"))
-B.agH=s([B.HQ,null,null,B.Mv],t.L)
+B.agb=s([42,null,null,8589935146],t._)
+B.agd=s([43,null,null,8589935147],t._)
+B.agf=s([45,null,null,8589935149],t._)
+B.agg=s([46,null,null,8589935150],t._)
+B.agh=s([47,null,null,8589935151],t._)
+B.agi=s([48,null,null,8589935152],t._)
+B.agj=s([49,null,null,8589935153],t._)
+B.agy=s([50,null,null,8589935154],t._)
+B.agA=s([51,null,null,8589935155],t._)
+B.agB=s([52,null,null,8589935156],t._)
+B.agC=s([53,null,null,8589935157],t._)
+B.agD=s([54,null,null,8589935158],t._)
+B.agE=s([55,null,null,8589935159],t._)
+B.agF=s([56,null,null,8589935160],t._)
+B.agH=s([57,null,null,8589935161],t._)
+B.akg=s([8589934852,8589934852,8589934853,null],t._)
+B.ag0=s([4294967555,null,4294967555,null],t._)
+B.ag1=s([4294968065,null,null,8589935154],t._)
+B.ag2=s([4294968066,null,null,8589935156],t._)
+B.ag3=s([4294968067,null,null,8589935158],t._)
+B.ag4=s([4294968068,null,null,8589935160],t._)
+B.ag9=s([4294968321,null,null,8589935157],t._)
+B.akh=s([8589934848,8589934848,8589934849,null],t._)
+B.ag_=s([4294967423,null,null,8589935150],t._)
+B.ag5=s([4294968069,null,null,8589935153],t._)
+B.afZ=s([4294967309,null,null,8589935117],t._)
+B.ag6=s([4294968070,null,null,8589935159],t._)
+B.aga=s([4294968327,null,null,8589935152],t._)
+B.aki=s([8589934854,8589934854,8589934855,null],t._)
+B.ag7=s([4294968071,null,null,8589935155],t._)
+B.ag8=s([4294968072,null,null,8589935161],t._)
+B.akj=s([8589934850,8589934850,8589934851,null],t._)
+B.MR=new A.dV(["*",B.agb,"+",B.agd,"-",B.agf,".",B.agg,"/",B.agh,"0",B.agi,"1",B.agj,"2",B.agy,"3",B.agA,"4",B.agB,"5",B.agC,"6",B.agD,"7",B.agE,"8",B.agF,"9",B.agH,"Alt",B.akg,"AltGraph",B.ag0,"ArrowDown",B.ag1,"ArrowLeft",B.ag2,"ArrowRight",B.ag3,"ArrowUp",B.ag4,"Clear",B.ag9,"Control",B.akh,"Delete",B.ag_,"End",B.ag5,"Enter",B.afZ,"Home",B.ag6,"Insert",B.aga,"Meta",B.aki,"PageDown",B.ag7,"PageUp",B.ag8,"Shift",B.akj],A.aQ("dV<i,L<B?>>"))
+B.agG=s([B.HQ,null,null,B.Mv],t.L)
 B.amk=s([B.Mh,null,null,B.Mw],t.L)
 B.aiM=s([B.Mi,null,null,B.Mx],t.L)
-B.akq=s([B.Mj,null,null,B.kq],t.L)
+B.akp=s([B.Mj,null,null,B.kq],t.L)
 B.af_=s([B.Mk,null,null,B.My],t.L)
-B.anl=s([B.Ml,null,null,B.y2],t.L)
-B.amT=s([B.Mm,null,null,B.or],t.L)
-B.agY=s([B.Mn,null,null,B.kr],t.L)
+B.anj=s([B.Ml,null,null,B.y2],t.L)
+B.amS=s([B.Mm,null,null,B.or],t.L)
+B.agX=s([B.Mn,null,null,B.kr],t.L)
 B.anW=s([B.Mo,null,null,B.os],t.L)
-B.amR=s([B.Mp,null,null,B.ks],t.L)
-B.agS=s([B.Mq,null,null,B.y3],t.L)
-B.afA=s([B.Mr,null,null,B.kt],t.L)
-B.ahI=s([B.Ms,null,null,B.ot],t.L)
+B.amQ=s([B.Mp,null,null,B.ks],t.L)
+B.agR=s([B.Mq,null,null,B.y3],t.L)
+B.afz=s([B.Mr,null,null,B.kt],t.L)
+B.ahH=s([B.Ms,null,null,B.ot],t.L)
 B.amp=s([B.Mt,null,null,B.ku],t.L)
-B.amx=s([B.Mu,null,null,B.ou],t.L)
-B.ahn=s([B.op,B.op,B.rw,null],t.L)
-B.ann=s([B.rt,null,B.rt,null],t.L)
+B.amw=s([B.Mu,null,null,B.ou],t.L)
+B.ahm=s([B.op,B.op,B.rw,null],t.L)
+B.anl=s([B.rt,null,B.rt,null],t.L)
 B.ajh=s([B.h3,null,null,B.kr],t.L)
 B.aji=s([B.fy,null,null,B.ks],t.L)
 B.ajj=s([B.fz,null,null,B.kt],t.L)
 B.any=s([B.h4,null,null,B.ku],t.L)
-B.amK=s([B.xY,null,null,B.y3],t.L)
-B.aho=s([B.me,B.me,B.oo,null],t.L)
-B.alk=s([B.dW,null,null,B.kq],t.L)
+B.amJ=s([B.xY,null,null,B.y3],t.L)
+B.ahn=s([B.me,B.me,B.oo,null],t.L)
+B.alj=s([B.dW,null,null,B.kq],t.L)
 B.ajk=s([B.kn,null,null,B.or],t.L)
-B.agO=s([B.md,null,null,B.rz],t.L)
+B.agN=s([B.md,null,null,B.rz],t.L)
 B.ajl=s([B.ko,null,null,B.ot],t.L)
-B.amL=s([B.on,null,null,B.y2],t.L)
-B.ahp=s([B.oq,B.oq,B.rx,null],t.L)
+B.amK=s([B.on,null,null,B.y2],t.L)
+B.aho=s([B.oq,B.oq,B.rx,null],t.L)
 B.ajm=s([B.ol,null,null,B.os],t.L)
 B.alN=s([B.om,null,null,B.ou],t.L)
-B.ahq=s([B.je,B.je,B.kp,null],t.L)
-B.ar9=new A.dV(["*",B.agH,"+",B.amk,"-",B.aiM,".",B.akq,"/",B.af_,"0",B.anl,"1",B.amT,"2",B.agY,"3",B.anW,"4",B.amR,"5",B.agS,"6",B.afA,"7",B.ahI,"8",B.amp,"9",B.amx,"Alt",B.ahn,"AltGraph",B.ann,"ArrowDown",B.ajh,"ArrowLeft",B.aji,"ArrowRight",B.ajj,"ArrowUp",B.any,"Clear",B.amK,"Control",B.aho,"Delete",B.alk,"End",B.ajk,"Enter",B.agO,"Home",B.ajl,"Insert",B.amL,"Meta",B.ahp,"PageDown",B.ajm,"PageUp",B.alN,"Shift",B.ahq],A.aQ("dV<i,L<W?>>"))
+B.ahp=s([B.je,B.je,B.kp,null],t.L)
+B.ar9=new A.dV(["*",B.agG,"+",B.amk,"-",B.aiM,".",B.akp,"/",B.af_,"0",B.anj,"1",B.amS,"2",B.agX,"3",B.anW,"4",B.amQ,"5",B.agR,"6",B.afz,"7",B.ahH,"8",B.amp,"9",B.amw,"Alt",B.ahm,"AltGraph",B.anl,"ArrowDown",B.ajh,"ArrowLeft",B.aji,"ArrowRight",B.ajj,"ArrowUp",B.any,"Clear",B.amJ,"Control",B.ahn,"Delete",B.alj,"End",B.ajk,"Enter",B.agN,"Home",B.ajl,"Insert",B.amK,"Meta",B.aho,"PageDown",B.ajm,"PageUp",B.alN,"Shift",B.ahp],A.aQ("dV<i,L<W?>>"))
 B.asc={pos:0,kds:1,kiosk:2}
 B.ara=new A.bF(B.asc,[1,0,0],t.eL)
 B.asp={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
@@ -229596,13 +229596,13 @@ B.Nd={"User-Agent":0,Accept:1}
 B.MS=new A.bF(B.Nd,["STRUIX-POS/2.0 (location-autocomplete)","application/json"],t.R)
 B.ow=new A.bF(B.Nd,["STRUIX-POS/2.0 (branch-location-picker)","application/json"],t.R)
 B.asn={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
-B.xH=s(["Noto Sans TC"],t.s)
-B.akz=s(["Noto Sans HK","Noto Sans TC"],t.s)
-B.agK=s(["Noto Sans JP"],t.s)
-B.afO=s(["Noto Sans KR"],t.s)
+B.xI=s(["Noto Sans TC"],t.s)
+B.aky=s(["Noto Sans HK","Noto Sans TC"],t.s)
+B.agJ=s(["Noto Sans JP"],t.s)
+B.afN=s(["Noto Sans KR"],t.s)
 B.He=s(["Noto Sans SC"],t.s)
 B.aob=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.rJ=new A.bF(B.asn,[B.xH,B.xH,B.xH,B.akz,B.agK,B.afO,B.He,B.He,B.aob],t.VJ)
+B.rJ=new A.bF(B.asn,[B.xI,B.xI,B.xI,B.aky,B.agJ,B.afN,B.He,B.He,B.aob],t.VJ)
 B.MT=new A.dV([B.p9,-7,B.jw,1,B.tH,7,B.ix,-1],A.aQ("dV<wd,B>"))
 B.ash={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.Qc=new A.al(458907)
@@ -230158,8 +230158,8 @@ B.ac4=new A.bq(B.f8,14,B.D,null,null)
 B.a3=new A.R(6,null,null,null)
 B.A6=new A.M(!0,B.D,null,null,null,null,12,B.n,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aM6=new A.aN("Log out cashier",null,B.A6,null,null,null,null,null,null,null,null)
-B.afv=s([B.ac4,B.a3,B.aM6],t.p)
-B.aym=new A.cC(B.a9,B.d,B.q,B.i,null,B.j,null,0,B.afv,null)
+B.afu=s([B.ac4,B.a3,B.aM6],t.p)
+B.aym=new A.cC(B.a9,B.d,B.q,B.i,null,B.j,null,0,B.afu,null)
 B.atO=new A.C(B.lA,B.aym,null)
 B.a3i=new A.iV(1,null,null,null,B.Dn,null)
 B.atP=new A.C(B.dv,B.a3i,null)
@@ -230335,31 +230335,31 @@ B.avR=new A.ym(3,"timedOut")
 B.avT=new A.b0(0,!0)
 B.hT=new A.XM(2,"collapsed")
 B.avX=new A.b0(B.hT,B.hT)
-B.awr=new A.b0("flexible","Flexible (Mix & Match)")
-B.awu=new A.b0("separate","Separate stock")
-B.awz=new A.b0("shared","Shared stock")
-B.awA=new A.b0(B.ar,0)
-B.awN=new A.b0("admin","Admin")
+B.awq=new A.b0("flexible","Flexible (Mix & Match)")
+B.awt=new A.b0("separate","Separate stock")
+B.awy=new A.b0("shared","Shared stock")
+B.awz=new A.b0(B.ar,0)
+B.awM=new A.b0("admin","Admin")
 B.tA=new A.XM(0,"left")
 B.tB=new A.XM(1,"right")
-B.awO=new A.b0(B.tA,B.tB)
-B.awP=new A.b0("cashier","Cashier")
-B.awQ=new A.b0(B.oQ,B.oR)
-B.awS=new A.b0(B.oR,B.oQ)
-B.awT=new A.b0(!1,!1)
-B.awU=new A.b0(!1,null)
-B.awV=new A.b0(!1,!0)
-B.awW=new A.b0("flavor","Flavor")
-B.awX=new A.b0(B.oN,B.oO)
-B.awZ=new A.b0("ingredient","Ingredient")
-B.ax2=new A.b0(B.oO,B.oN)
-B.ax4=new A.b0("owner","Owner")
-B.ax5=new A.b0("product","Product")
-B.ax7=new A.b0("size","Size")
-B.ax9=new A.b0(!0,!1)
-B.axa=new A.b0(!0,!0)
-B.axb=new A.b0(B.tB,B.tA)
-B.axi=new A.b0("fixed","Fixed Bundle")
+B.awN=new A.b0(B.tA,B.tB)
+B.awO=new A.b0("cashier","Cashier")
+B.awP=new A.b0(B.oQ,B.oR)
+B.awR=new A.b0(B.oR,B.oQ)
+B.awS=new A.b0(!1,!1)
+B.awT=new A.b0(!1,null)
+B.awU=new A.b0(!1,!0)
+B.awV=new A.b0("flavor","Flavor")
+B.awW=new A.b0(B.oN,B.oO)
+B.awY=new A.b0("ingredient","Ingredient")
+B.ax1=new A.b0(B.oO,B.oN)
+B.ax3=new A.b0("owner","Owner")
+B.ax4=new A.b0("product","Product")
+B.ax6=new A.b0("size","Size")
+B.ax8=new A.b0(!0,!1)
+B.ax9=new A.b0(!0,!0)
+B.axa=new A.b0(B.tB,B.tA)
+B.axh=new A.b0("fixed","Fixed Bundle")
 B.RJ=new A.zD([0,0,0,0])
 B.ay6=new A.Da(null)
 B.ay7=new A.ac(-1/0,-1/0,1/0,1/0)
@@ -230411,18 +230411,18 @@ B.zW=new A.kd(B.K,5.5,!0,null)
 B.bn=new A.R(5,null,null,null)
 B.aF4=new A.M(!0,B.K,null,null,null,null,9.5,B.A,null,0.75,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aMd=new A.aN("LIVE",null,B.aF4,null,null,null,null,null,null,null,null)
-B.amU=s([B.zW,B.bn,B.aMd],t.p)
-B.RT=new A.cC(B.a9,B.d,B.q,B.i,null,B.j,null,0,B.amU,null)
+B.amT=s([B.zW,B.bn,B.aMd],t.p)
+B.RT=new A.cC(B.a9,B.d,B.q,B.i,null,B.j,null,0,B.amT,null)
 B.ace=new A.bq(B.b_,16,B.o,null,null)
 B.aET=new A.M(!0,B.o,null,"Inter",null,null,13.5,B.n,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aL9=new A.aN("Cancel Order",null,B.aET,null,null,null,null,null,null,null,null)
-B.ai0=s([B.ace,B.a3,B.aL9],t.p)
-B.RU=new A.cC(B.a9,B.d,B.q,B.i,null,B.j,null,0,B.ai0,null)
+B.ai_=s([B.ace,B.a3,B.aL9],t.p)
+B.RU=new A.cC(B.a9,B.d,B.q,B.i,null,B.j,null,0,B.ai_,null)
 B.acO=new A.bq(B.eN,13,B.o,null,null)
 B.Uf=new A.M(!0,B.o,null,null,null,null,12,B.r,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aKw=new A.aN("Change Photo",null,B.Uf,null,null,null,null,null,null,null,null)
-B.al6=s([B.acO,B.bn,B.aKw],t.p)
-B.ayl=new A.cC(B.a9,B.d,B.q,B.i,null,B.j,null,0,B.al6,null)
+B.al5=s([B.acO,B.bn,B.aKw],t.p)
+B.ayl=new A.cC(B.a9,B.d,B.q,B.i,null,B.j,null,0,B.al5,null)
 B.Tu=new A.ahX(null)
 B.ayn=new A.nU(!0,!0,!0,!1,B.V,B.Tu,null)
 B.ayo=new A.VC(1333)
@@ -230588,9 +230588,9 @@ B.SF=new A.i8([B.am],t.El)
 B.bA=new A.nX(B.w,B.F,0)
 B.a1u=new A.O(0.23529411764705882,0,0,0,B.y)
 B.Ym=new A.by(0.5,B.ad,B.a1u,B.ev,10)
-B.alm=s([B.Ym],t.V)
+B.all=s([B.Ym],t.V)
 B.ayi=new A.tn(B.pv,B.v)
-B.aA1=new A.k6(null,null,null,B.alm,B.ayi)
+B.aA1=new A.k6(null,null,null,B.all,B.ayi)
 B.zj=new A.yL(0,"onlyForDiscrete")
 B.SG=new A.yL(1,"onlyForContinuous")
 B.SH=new A.yL(2,"always")
@@ -230687,8 +230687,8 @@ B.aKx=new A.aN("Advance",null,B.ca,null,null,null,null,null,null,null,null)
 B.aM7=new A.aN("Adds an Ingredients tab: per-ingredient stock, stock movement history, and recipe-based products (BOM) that automatically deduct ingredient stock when a product sells.",null,null,null,null,null,null,null,null,null,null)
 B.aM5=new A.aN("If you switch modes",null,B.ca,null,null,null,null,null,null,null,null)
 B.aKv=new A.aN("Switching only changes what is shown in the app \u2014 no existing data is deleted. Going Advance \u2192 Simple hides the Ingredients tab and pauses recipe-based deduction. Going Simple \u2192 Advance requires linking ingredients manually to products created in Simple mode.",null,null,null,null,null,null,null,null,null,null)
-B.ake=s([B.aKB,B.Z,B.aLD,B.X,B.aKx,B.Z,B.aM7,B.X,B.aM5,B.Z,B.aKv],t.p)
-B.a2o=new A.jy(B.J,B.d,B.e,B.p,null,B.j,null,0,B.ake,null)
+B.akd=s([B.aKB,B.Z,B.aLD,B.X,B.aKx,B.Z,B.aM7,B.X,B.aM5,B.Z,B.aKv],t.p)
+B.a2o=new A.jy(B.J,B.d,B.e,B.p,null,B.j,null,0,B.akd,null)
 B.aB_=new A.vT(B.J,!1,null,null,null,B.a2o,B.C,B.u,null,null)
 B.T7=new A.ab(1/0,64)
 B.zz=new A.ab(0,36)
@@ -231087,8 +231087,8 @@ B.U9=new A.M(!0,null,null,"Inter",null,null,12,B.n,null,null,null,null,null,null
 B.Ua=new A.M(!0,null,null,"Inter",null,null,12.5,B.r,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.a0X=new A.O(0.45098039215686275,0,0,0,B.y)
 B.aA0=new A.nX(B.a0X,B.dK,8)
-B.agf=s([B.aA0],t.kO)
-B.aFX=new A.M(!0,B.o,null,null,null,null,20,B.A,null,-0.3,null,null,null,null,null,null,null,null,null,null,null,null,B.agf,null,null,null)
+B.age=s([B.aA0],t.kO)
+B.aFX=new A.M(!0,B.o,null,null,null,null,20,B.A,null,-0.3,null,null,null,null,null,null,null,null,null,null,null,null,B.age,null,null,null)
 B.aFY=new A.M(!1,null,null,null,null,null,15,B.B,null,-0.15,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aGe=new A.M(!0,null,null,null,null,null,13.5,B.r,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aGp=new A.M(!0,B.o,null,null,null,null,null,B.r,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -232745,7 +232745,7 @@ s($,"d93","czS",()=>new A.aa())
 r($,"cUm","cMx",()=>{var q=new A.aS3()
 q.mN($.czS())
 return q})
-s($,"deV","cPJ",()=>new A.aFy("en_US",B.ahO,B.aof,B.Hr,B.Hr,B.rm,B.rm,B.da,B.da,B.H1,B.H1,B.H4,B.H4,B.rq,B.rq,B.ajw,B.anJ,B.ahH))
+s($,"deV","cPJ",()=>new A.aFy("en_US",B.ahN,B.aof,B.Hr,B.Hr,B.rm,B.rm,B.da,B.da,B.H1,B.H1,B.H5,B.H5,B.rq,B.rq,B.ajw,B.anJ,B.ahG))
 r($,"dfd","cAK",()=>{var q=",",p="\xa0",o="%",n="0",m="+",l="-",k="E",j="\u2030",i="\u221e",h="NaN",g="#,##0.###",f="#E0",e="#,##0%",d="\xa4#,##0.00",c=".",b="\u200e+",a="\u200e-",a0="\u0644\u064a\u0633\xa0\u0631\u0642\u0645\u064b\u0627",a1="\u200f#,##0.00\xa0\xa4;\u200f-#,##0.00\xa0\xa4",a2="#,##,##0.###",a3="#,##,##0%",a4="\xa4\xa0#,##,##0.00",a5="INR",a6="#,##0.00\xa0\xa4",a7="#,##0\xa0%",a8="EUR",a9="USD",b0="\xa4\xa0#,##0.00",b1="\xa4\xa0#,##0.00;\xa4-#,##0.00",b2="CHF",b3="\xa4#,##,##0.00",b4="\u2212",b5="\xd710^",b6="[#E0]",b7="\u200f#,##0.00\xa0\u200f\xa4;\u200f-#,##0.00\xa0\u200f\xa4",b8="#,##0.00\xa0\xa4;-#,##0.00\xa0\xa4"
 return A.V(["af",A.bx(d,g,q,"ZAR",k,p,i,l,"af",h,o,e,j,m,f,n),"am",A.bx(d,g,c,"ETB",k,q,i,l,"am","\u1260\u1241\u1325\u122d\xa0\u120a\u1308\u1208\u133d\xa0\u12e8\u121b\u12ed\u127d\u120d",o,e,j,m,f,n),"ar",A.bx(a1,g,c,"EGP",k,q,i,a,"ar",a0,"\u200e%\u200e",e,j,b,f,n),"ar_DZ",A.bx(a1,g,q,"DZD",k,c,i,a,"ar_DZ",a0,"\u200e%\u200e",e,j,b,f,n),"ar_EG",A.bx("\u200f#,##0.00\xa0\xa4",g,"\u066b","EGP","\u0623\u0633","\u066c",i,"\u061c-","ar_EG",a0,"\u066a\u061c",e,"\u0609","\u061c+",f,"\u0660"),"as",A.bx(a4,a2,c,a5,k,q,i,l,"as",h,o,a3,j,m,f,"\u09e6"),"az",A.bx(a6,g,q,"AZN",k,c,i,l,"az",h,o,e,j,m,f,n),"be",A.bx(a6,g,q,"BYN",k,p,i,l,"be",h,o,a7,j,m,f,n),"bg",A.bx(a6,g,q,a8,k,p,i,l,"bg",h,o,e,j,m,f,n),"bm",A.bx(d,g,c,"XOF",k,q,i,l,"bm",h,o,e,j,m,f,n),"bn",A.bx("#,##,##0.00\xa4",a2,c,"BDT",k,q,i,l,"bn",h,o,e,j,m,f,"\u09e6"),"br",A.bx(a6,g,q,a8,k,p,i,l,"br",h,o,a7,j,m,f,n),"bs",A.bx(a6,g,q,"BAM",k,c,i,l,"bs",h,o,e,j,m,f,n),"ca",A.bx(a6,g,q,a8,k,c,i,l,"ca",h,o,a7,j,m,f,n),"chr",A.bx(d,g,c,a9,k,q,i,l,"chr",h,o,e,j,m,f,n),"cs",A.bx(a6,g,q,"CZK",k,p,i,l,"cs",h,o,a7,j,m,f,n),"cy",A.bx(d,g,c,"GBP",k,q,i,l,"cy",h,o,e,j,m,f,n),"da",A.bx(a6,g,q,"DKK",k,c,i,l,"da",h,o,a7,j,m,f,n),"de",A.bx(a6,g,q,a8,k,c,i,l,"de",h,o,a7,j,m,f,n),"de_AT",A.bx(b0,g,q,a8,k,p,i,l,"de_AT",h,o,a7,j,m,f,n),"de_CH",A.bx(b1,g,c,b2,k,"'",i,l,"de_CH",h,o,e,j,m,f,n),"el",A.bx(a6,g,q,a8,"e",c,i,l,"el",h,o,e,j,m,f,n),"en",A.bx(d,g,c,a9,k,q,i,l,"en",h,o,e,j,m,f,n),"en_AU",A.bx(d,g,c,"AUD","e",q,i,l,"en_AU",h,o,e,j,m,f,n),"en_CA",A.bx(d,g,c,"CAD",k,q,i,l,"en_CA",h,o,e,j,m,f,n),"en_GB",A.bx(d,g,c,"GBP",k,q,i,l,"en_GB",h,o,e,j,m,f,n),"en_IE",A.bx(d,g,c,a8,k,q,i,l,"en_IE",h,o,e,j,m,f,n),"en_IN",A.bx(b3,a2,c,a5,k,q,i,l,"en_IN",h,o,a3,j,m,f,n),"en_MY",A.bx(d,g,c,"MYR",k,q,i,l,"en_MY",h,o,e,j,m,f,n),"en_NZ",A.bx(d,g,c,"NZD",k,q,i,l,"en_NZ",h,o,e,j,m,f,n),"en_SG",A.bx(d,g,c,"SGD",k,q,i,l,"en_SG",h,o,e,j,m,f,n),"en_US",A.bx(d,g,c,a9,k,q,i,l,"en_US",h,o,e,j,m,f,n),"en_ZA",A.bx(d,g,q,"ZAR",k,p,i,l,"en_ZA",h,o,e,j,m,f,n),"es",A.bx(a6,g,q,a8,k,c,i,l,"es",h,o,a7,j,m,f,n),"es_419",A.bx(d,g,c,"MXN",k,q,i,l,"es_419",h,o,e,j,m,f,n),"es_ES",A.bx(a6,g,q,a8,k,c,i,l,"es_ES",h,o,a7,j,m,f,n),"es_MX",A.bx(d,g,c,"MXN",k,q,i,l,"es_MX",h,o,e,j,m,f,n),"es_US",A.bx(d,g,c,a9,k,q,i,l,"es_US",h,o,e,j,m,f,n),"et",A.bx(a6,g,q,a8,b5,p,i,b4,"et",h,o,e,j,m,f,n),"eu",A.bx(a6,g,q,a8,k,c,i,b4,"eu",h,o,"%\xa0#,##0",j,m,f,n),"fa",A.bx("\u200e\xa4#,##0.00",g,"\u066b","IRR","\xd7\u06f1\u06f0^","\u066c",i,"\u200e\u2212","fa","\u0646\u0627\u0639\u062f\u062f","\u066a",e,"\u0609",b,f,"\u06f0"),"fi",A.bx(a6,g,q,a8,k,p,i,b4,"fi","ep\xe4luku",o,a7,j,m,f,n),"fil",A.bx(d,g,c,"PHP",k,q,i,l,"fil",h,o,e,j,m,f,n),"fr",A.bx(a6,g,q,a8,k,"\u202f",i,l,"fr",h,o,a7,j,m,f,n),"fr_CA",A.bx(a6,g,q,"CAD",k,p,i,l,"fr_CA",h,o,a7,j,m,f,n),"fr_CH",A.bx(a6,g,q,b2,k,"\u202f",i,l,"fr_CH",h,o,e,j,m,f,n),"fur",A.bx(b0,g,q,a8,k,c,i,l,"fur",h,o,e,j,m,f,n),"ga",A.bx(d,g,c,a8,k,q,i,l,"ga","Nuimh",o,e,j,m,f,n),"gl",A.bx(a6,g,q,a8,k,c,i,l,"gl",h,o,a7,j,m,f,n),"gsw",A.bx(a6,g,c,b2,k,"'",i,b4,"gsw",h,o,a7,j,m,f,n),"gu",A.bx(b3,a2,c,a5,k,q,i,l,"gu",h,o,a3,j,m,b6,n),"haw",A.bx(d,g,c,a9,k,q,i,l,"haw",h,o,e,j,m,f,n),"he",A.bx(b7,g,c,"ILS",k,q,i,a,"he",h,o,e,j,b,f,n),"hi",A.bx(b3,a2,c,a5,k,q,i,l,"hi",h,o,a3,j,m,b6,n),"hr",A.bx(a6,g,q,a8,k,c,i,b4,"hr",h,o,a7,j,m,f,n),"hu",A.bx(a6,g,q,"HUF",k,p,i,l,"hu",h,o,e,j,m,f,n),"hy",A.bx(a6,g,q,"AMD",k,p,i,l,"hy","\u0548\u0579\u0539",o,e,j,m,f,n),"id",A.bx(d,g,q,"IDR",k,c,i,l,"id",h,o,e,j,m,f,n),"in",A.bx(d,g,q,"IDR",k,c,i,l,"in",h,o,e,j,m,f,n),"is",A.bx(a6,g,q,"ISK",k,c,i,l,"is",h,o,e,j,m,f,n),"it",A.bx(a6,g,q,a8,k,c,i,l,"it",h,o,e,j,m,f,n),"it_CH",A.bx(b1,g,c,b2,k,"'",i,l,"it_CH",h,o,e,j,m,f,n),"iw",A.bx(b7,g,c,"ILS",k,q,i,a,"iw",h,o,e,j,b,f,n),"ja",A.bx(d,g,c,"JPY",k,q,i,l,"ja",h,o,e,j,m,f,n),"ka",A.bx(a6,g,q,"GEL",k,p,i,l,"ka","\u10d0\u10e0\xa0\u10d0\u10e0\u10d8\u10e1\xa0\u10e0\u10d8\u10ea\u10ee\u10d5\u10d8",o,e,j,m,f,n),"kk",A.bx(a6,g,q,"KZT",k,p,i,l,"kk","\u0441\u0430\u043d\xa0\u0435\u043c\u0435\u0441",o,e,j,m,f,n),"km",A.bx("#,##0.00\xa4",g,c,"KHR",k,q,i,l,"km",h,o,e,j,m,f,n),"kn",A.bx(d,g,c,a5,k,q,i,l,"kn",h,o,e,j,m,f,n),"ko",A.bx(d,g,c,"KRW",k,q,i,l,"ko",h,o,e,j,m,f,n),"ky",A.bx(a6,g,q,"KGS",k,p,i,l,"ky","\u0441\u0430\u043d\xa0\u044d\u043c\u0435\u0441",o,e,j,m,f,n),"ln",A.bx(a6,g,q,"CDF",k,c,i,l,"ln",h,o,e,j,m,f,n),"lo",A.bx("\xa4#,##0.00;\xa4-#,##0.00",g,q,"LAK",k,c,i,l,"lo","\u0e9a\u0ecd\u0ec8\u200b\u0ec1\u0ea1\u0ec8\u0e99\u200b\u0ec2\u0e95\u200b\u0ec0\u0ea5\u0e81",o,e,j,m,"#",n),"lt",A.bx(a6,g,q,a8,b5,p,i,b4,"lt",h,o,a7,j,m,f,n),"lv",A.bx(a6,g,q,a8,k,p,i,l,"lv","NS",o,e,j,m,f,n),"mg",A.bx(d,g,c,"MGA",k,q,i,l,"mg",h,o,e,j,m,f,n),"mk",A.bx(a6,g,q,"MKD",k,c,i,l,"mk",h,o,a7,j,m,f,n),"ml",A.bx(d,a2,c,a5,k,q,i,l,"ml",h,o,e,j,m,f,n),"mn",A.bx(b0,g,c,"MNT",k,q,i,l,"mn",h,o,e,j,m,f,n),"mr",A.bx(d,a2,c,a5,k,q,i,l,"mr",h,o,e,j,m,b6,"\u0966"),"ms",A.bx(d,g,c,"MYR",k,q,i,l,"ms",h,o,e,j,m,f,n),"mt",A.bx(d,g,c,a8,k,q,i,l,"mt",h,o,e,j,m,f,n),"my",A.bx(a6,g,c,"MMK",k,q,i,l,"my","\u1002\u100f\u1014\u103a\u1038\u1019\u101f\u102f\u1010\u103a\u101e\u1031\u102c",o,e,j,m,f,"\u1040"),"nb",A.bx(b8,g,q,"NOK",k,p,i,b4,"nb",h,o,a7,j,m,f,n),"ne",A.bx(a4,a2,c,"NPR",k,q,i,l,"ne",h,o,a3,j,m,f,"\u0966"),"nl",A.bx("\xa4\xa0#,##0.00;\xa4\xa0-#,##0.00",g,q,a8,k,c,i,l,"nl",h,o,e,j,m,f,n),"no",A.bx(b8,g,q,"NOK",k,p,i,b4,"no",h,o,a7,j,m,f,n),"no_NO",A.bx(b8,g,q,"NOK",k,p,i,b4,"no_NO",h,o,a7,j,m,f,n),"nyn",A.bx(d,g,c,"UGX",k,q,i,l,"nyn",h,o,e,j,m,f,n),"or",A.bx(d,a2,c,a5,k,q,i,l,"or",h,o,e,j,m,f,n),"pa",A.bx(b3,a2,c,a5,k,q,i,l,"pa",h,o,a3,j,m,b6,n),"pl",A.bx(a6,g,q,"PLN",k,p,i,l,"pl",h,o,e,j,m,f,n),"ps",A.bx("\xa4#,##0.00;(\xa4#,##0.00)",g,"\u066b","AFN","\xd7\u06f1\u06f0^","\u066c",i,"\u200e-\u200e","ps",h,"\u066a",e,"\u0609","\u200e+\u200e",f,"\u06f0"),"pt",A.bx(b0,g,q,"BRL",k,c,i,l,"pt",h,o,e,j,m,f,n),"pt_BR",A.bx(b0,g,q,"BRL",k,c,i,l,"pt_BR",h,o,e,j,m,f,n),"pt_PT",A.bx(a6,g,q,a8,k,p,i,l,"pt_PT",h,o,e,j,m,f,n),"ro",A.bx(a6,g,q,"RON",k,c,i,l,"ro",h,o,a7,j,m,f,n),"ru",A.bx(a6,g,q,"RUB",k,p,i,l,"ru","\u043d\u0435\xa0\u0447\u0438\u0441\u043b\u043e",o,a7,j,m,f,n),"si",A.bx(d,g,c,"LKR",k,q,i,l,"si",h,o,e,j,m,"#",n),"sk",A.bx(a6,g,q,a8,"e",p,i,l,"sk",h,o,a7,j,m,f,n),"sl",A.bx(a6,g,q,a8,"e",c,i,b4,"sl",h,o,a7,j,m,f,n),"sq",A.bx(a6,g,q,"ALL",k,p,i,l,"sq",h,o,e,j,m,f,n),"sr",A.bx(a6,g,q,"RSD",k,c,i,l,"sr",h,o,e,j,m,f,n),"sr_Latn",A.bx(a6,g,q,"RSD",k,c,i,l,"sr_Latn",h,o,e,j,m,f,n),"sv",A.bx(a6,g,q,"SEK",b5,p,i,b4,"sv",h,o,a7,j,m,f,n),"sw",A.bx(b0,g,c,"TZS",k,q,i,l,"sw",h,o,e,j,m,f,n),"ta",A.bx(b3,a2,c,a5,k,q,i,l,"ta",h,o,a3,j,m,f,n),"te",A.bx(b3,a2,c,a5,k,q,i,l,"te",h,o,e,j,m,f,n),"th",A.bx(d,g,c,"THB",k,q,i,l,"th",h,o,e,j,m,f,n),"tl",A.bx(d,g,c,"PHP",k,q,i,l,"tl",h,o,e,j,m,f,n),"tr",A.bx(d,g,q,"TRY",k,c,i,l,"tr",h,o,"%#,##0",j,m,f,n),"uk",A.bx(a6,g,q,"UAH","\u0415",p,i,l,"uk",h,o,e,j,m,f,n),"ur",A.bx(d,g,c,"PKR",k,q,i,a,"ur",h,o,e,j,b,f,n),"uz",A.bx(a6,g,q,"UZS",k,p,i,l,"uz","son\xa0emas",o,e,j,m,f,n),"vi",A.bx(a6,g,q,"VND",k,c,i,l,"vi",h,o,e,j,m,f,n),"zh",A.bx(d,g,c,"CNY",k,q,i,l,"zh",h,o,e,j,m,f,n),"zh_CN",A.bx(d,g,c,"CNY",k,q,i,l,"zh_CN",h,o,e,j,m,f,n),"zh_HK",A.bx(d,g,c,"HKD",k,q,i,l,"zh_HK","\u975e\u6578\u503c",o,e,j,m,f,n),"zh_TW",A.bx(d,g,c,"TWD",k,q,i,l,"zh_TW","\u975e\u6578\u503c",o,e,j,m,f,n),"zu",A.bx(d,g,c,"ZAR",k,q,i,l,"zu",h,o,e,j,m,f,n)],t.N,A.aQ("J2"))})
 r($,"dd4","cuf",()=>A.cxx("initializeDateFormatting(<locale>)",$.cPJ()))
