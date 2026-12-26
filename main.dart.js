@@ -51743,8 +51743,8 @@ baw:function baw(){},
 bax:function bax(){},
 cuf(a){var s
 if(a<1600)return 0
-s=(a-1380)/2
-return s<84?84:s},
+s=(a-1380)/2-20
+return s<64?64:s},
 azt(a){if(a>=1440)return 84
 if(a>=1040)return 76
 if(a>=640)return 40
@@ -53828,12 +53828,13 @@ _.f=a
 _.r=b
 _.b=c
 _.a=d},
-w5:function w5(a,b,c,d,e){var _=this
+w5:function w5(a,b,c,d,e,f){var _=this
 _.c=a
 _.d=b
 _.e=c
 _.f=d
-_.a=e},
+_.r=e
+_.a=f},
 avp:function avp(a){var _=this
 _.d=a
 _.f=_.e=!1
@@ -153332,78 +153333,79 @@ q=n.a.w
 p=A.a([],t.p)
 for(o=0;o<n.a.z.length;++o)p.push(l.t(0,o)?n.a.z[o]:B.ae)
 return new A.ht(new A.C(new A.D(c,0,s,0),new A.bL(r,m,m,new A.aI(B.eA,A.cGZ(p,q,e),m),m),m),n.e)},
-B(b7){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1=this,b2=null,b3="More & Settings",b4=t.w,b5=A.ae(b7,B.ad,b4).w.a.a,b6=A.Q(b7)
-b4=A.ae(b7,B.aN,b4).w
-s=b1.a
+B(b8){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2=this,b3=null,b4="More & Settings",b5=t.w,b6=A.ae(b8,B.ad,b5).w.a.a,b7=A.Q(b8)
+b5=A.ae(b8,B.aN,b5).w
+s=b2.a
 s.toString
-r=$.oo=b6.ax.a===B.H
+r=$.oo=b7.ax.a===B.H
 q=r?B.ay:B.az
-b6=s.Q
+b7=s.Q
 s=q.c
-p=new A.c58(q.a,b6,s,q.w,q.x)
-o=A.Q(b7).KL(A.Q(b7).ax.KM(b1.a.Q))
-n=b5>=1600
-m=b5>=900&&!n
-l=b5<900
-k=A.cuf(b5)
-j=b4.ax?B.Y:B.ia
-i=!B.c.bS(b1.a.f,new A.bfg())
-b4=b1.a
-B.m.Y(b4.w,0,b4.f.length-1)
-b4=A.a([],t.Y0)
-for(h=b1.a.f,g=h.length,f=0;f<g;++f){e=h[f]
-b4.push(new A.DV(e.b,e.a,e.c,b2,0,0))}if(n){h=b1.a
+p=new A.c58(q.a,b7,s,q.w,q.x)
+o=A.Q(b8).KL(A.Q(b8).ax.KM(b2.a.Q))
+n=b6>=1600
+m=b6>=900&&!n
+l=b6<900
+k=A.cuf(b6)
+j=b5.ax?B.Y:B.ia
+i=!B.c.bS(b2.a.f,new A.bfg())
+b5=b2.a
+B.m.Y(b5.w,0,b5.f.length-1)
+b5=A.a([],t.Y0)
+for(h=b2.a.f,g=h.length,f=0;f<g;++f){e=h[f]
+b5.push(new A.DV(e.b,e.a,e.c,b3,0,0))}if(n){h=b2.a
 g=h.c
 d=h.d
 c=h.e
 b=h.w
 a=h.y
-h=i?h.ax:b2
+h=i?h.ax:b3
 a0=t.p
 a1=A.a([],a0)
-a2=b1.a.at
-if(a2!=null)B.c.u(a1,A.a([a2.$2(b7,!0),B.kI],a0))
-a2=b1.a.as
+a2=b2.a.at
+if(a2!=null)B.c.u(a1,A.a([a2.$2(b8,!0),B.kI],a0))
+a2=b2.a.as
 if(a2 instanceof A.cr){a2=A.a([],a0)
-for(a3=t.mt,a4=0;a4<J.dU(a3.a(b1.a.as).c,new A.bfh()).gC(0);++a4){a5=A.a([],a0)
+for(a3=t.mt,a4=0;a4<J.dU(a3.a(b2.a.as).c,new A.bfh()).gC(0);++a4){a5=A.a([],a0)
 if(a4>0)a5.push(B.cL)
-a5.push(J.dU(a3.a(b1.a.as).c,new A.bfi()).ct(0,a4))
-B.c.u(a2,a5)}a1.push(A.w(a2,B.i,b2,B.d,B.q,0,b2,b2))}else a1.push(a2)
-a6=new A.ht(A.u(A.a([A.cH7(b6,g,!1,b4,B.aOS,c,"More",b3,h,a,b,d,A.w(a1,B.i,b2,B.d,B.q,0,b2,b2)),new A.C(new A.D(k,0,k,0),b1.atU(p,!1,!0,!1),b2)],a0),B.G,b2,B.d,B.q,0,B.j),B.aOD)}else a6=m?new A.ht(new A.C(B.qq,b1.atU(p,!b1.f,!0,!1),b2),B.aOF):new A.ht(b1.bjI(p,r,b5),B.aOE)
+a5.push(J.dU(a3.a(b2.a.as).c,new A.bfi()).ct(0,a4))
+B.c.u(a2,a5)}a1.push(A.w(a2,B.i,b3,B.d,B.q,0,b3,b3))}else a1.push(a2)
+a6=new A.ht(A.u(A.a([A.cH7(b7,g,!1,b5,B.aOS,c,"More",b4,h,a,b,d,A.w(a1,B.i,b3,B.d,B.q,0,b3,b3)),new A.C(new A.D(k,0,k,0),b2.atU(p,!1,!0,!1),b3)],a0),B.G,b3,B.d,B.q,0,B.j),B.aOD)}else a6=m?new A.ht(new A.C(B.qq,b2.atU(p,!b2.f,!0,!1),b3),B.aOF):new A.ht(b2.bjI(p,r,b6),B.aOE)
 h=t.p
 a7=A.a([],h)
-g=b1.a.at
-if(g!=null)a7.push(g.$2(b7,!0))
-g=b1.a.as
+g=b2.a.at
+if(g!=null)a7.push(g.$2(b8,!0))
+g=b2.a.as
 if(g instanceof A.cr)for(g=J.as(g.c);g.A();){d=g.gO(g)
 if(!(d instanceof A.O))a7.push(d)}else a7.push(g)
 if(n)a8=k
 else a8=m?28:0
 g=!n
-a9=b1.aNq(0,!g||m,a8,0,m)
-d=b1.a.Q
+a9=b2.aNq(0,!g||m,a8,0,m)
+d=b2.a.Q
 c=A.zY(o,q)
-b=b1.a
+b=b2.a
 a=b.w
 g=!g||m
-a0=n?58:14
-if(m){a1=b.c
-a2=b.d
-a3=b.e
-a5=b1.f
-b0=b.y
-b=i?b.ax:b2
-a2=A.cH6(b6,a7,a1,a5,b4,B.aOR,a3,"More",b3,b,b0,new A.bfj(b1),"WORKSPACE",a,a2)
-b4=a2}else b4=B.ae
-b4=A.a([A.pE(B.aQ,b4,B.t,B.O,j,b2)],h)
-if(m)b4.push(B.cL)
+a0=n?72:0
+a1=n?58:14
+if(m){a2=b.c
+a3=b.d
+a5=b.e
+b0=b2.f
+b1=b.y
+b=i?b.ax:b3
+a3=A.cH6(b7,a7,a2,b0,b5,B.aOR,a5,"More",b4,b,b1,new A.bfj(b2),"WORKSPACE",a,a3)
+b5=a3}else b5=B.ae
+b5=A.a([A.pE(B.aQ,b5,B.t,B.O,j,b3)],h)
+if(m)b5.push(B.cL)
 b=A.ev(a6,j,A.fc(),B.O,B.cw,new A.bfk())
-a1=A.hJ(0,a9)
-a2=!l
-a3=l?B.F:B.atj
-a5=l?1:0
-b4.push(A.I(A.u(A.a([b,A.I(A.bY(B.as,A.a([a1,A.cX(0,new A.dW(a2,new A.j0(a2,A.a8_(A.ho(b1.bjH(p,r),B.a0,j,b2,a5),B.O,j,a3),b2),b2),b2,b2,0,0,b2,b2)],h),B.t,B.aG,b2),1,b2)],h),B.G,b2,B.d,B.e,0,B.j),1,b2))
-return A.i1(new A.ke(c,A.dn(b2,s,new A.OG(b6,new A.w5(A.bV(!1,A.w(b4,B.G,b2,B.d,B.e,0,b2,b2),!0,B.V,!0,!0),a,g,a0,b2),s,b2),b2,b2,b2,b2,!1),b2),d)},
+a2=A.hJ(0,a9)
+a3=!l
+a5=l?B.F:B.atj
+b0=l?1:0
+b5.push(A.I(A.u(A.a([b,A.I(A.bY(B.as,A.a([a2,A.cX(0,new A.dW(a3,new A.j0(a3,A.a8_(A.ho(b2.bjH(p,r),B.a0,j,b3,b0),B.O,j,a5),b3),b3),b3,b3,0,0,b3,b3)],h),B.t,B.aG,b3),1,b3)],h),B.G,b3,B.d,B.e,0,B.j),1,b3))
+return A.i1(new A.ke(c,A.dn(b3,s,new A.OG(b7,new A.w5(A.bV(!1,A.w(b5,B.G,b3,B.d,B.e,0,b3,b3),!0,B.V,!0,!0),a,g,a0,a1,b3),s,b3),b3,b3,b3,b3,!1),b3),d)},
 atU(a,b,c,d){var s,r,q,p=this,o=null,n=p.a,m=n.f,l=m[B.m.Y(n.w,0,m.length-1)]
 m=p.c
 m.toString
@@ -153853,7 +153855,7 @@ return A.ft(B.E,new A.ck(b,!1,a,null),null,new A.ao(b,new A.ax(0.72,1,s),s.i("ao
 $S:174}
 A.aio.prototype={
 B(a2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=this,a=null,a0=A.d5(a2),a1=b.e
-a1=a1.length!==0?A.d6(A.r(12),A.fX(a1,B.E,a,new A.b6A(b),B.aS,B.hr,a,!1,46,a,a,46),B.T):A.ar(A.P(B.c5,b.r,a,a,25),a,a)
+a1=a1.length!==0?A.d6(A.r(11),A.fX(a1,B.E,a,new A.b6A(b),B.aS,B.hr,a,!1,40,a,a,40),B.T):A.ar(A.P(B.c5,b.r,a,a,22),a,a)
 s=t.p
 r=A.a([],s)
 for(q=b.x,p=b.w,o=b.r,n=0;n<q.length;++n){m=A.a([],s)
@@ -153880,7 +153882,7 @@ r=b.c
 r=A.a([A.c(r,a,1,B.z,a,a,A.f(a,a,a0.w,a,a,a,a,a,"Inter",a,a,A.a73(r,c-60,17.5,13,!1),a,a,B.A,a,1.15,!0,a,-0.25,a,a,a,a,a,a),a,a,a)],s)
 q=b.d
 if(q.length!==0)r.push(A.c(q,a,1,B.z,a,a,A.f(a,a,a0.x,a,a,a,a,a,"Inter",a,a,12,a,a,B.I,a,a,!0,a,a,a,a,a,a,a,a),a,a,a))
-a1=A.w(A.a([new A.O(46,46,a1,a),B.iy,new A.bZ(1,B.ak,A.u(r,B.p,a,B.d,B.q,0,B.j),a)],s),B.i,a,B.d,B.q,0,a,a)
+a1=A.w(A.a([new A.O(40,40,a1,a),B.iy,new A.bZ(1,B.ak,A.u(r,B.p,a,B.d,B.q,0,B.j),a)],s),B.i,a,B.d,B.q,0,a,a)
 r=c+18
 q=A.hs(B.E,f,B.c3)
 p=A.a([],s)
@@ -153889,10 +153891,10 @@ m=b.z
 if(m!=null){l=A.a([],s)
 l.push(B.kI)
 l.push(A.Ag(o,a,B.h1,a,m,!1,44,b.as))
-B.c.u(p,l)}return A.v(a,A.bY(B.E,A.a([new A.bL(B.aQ,a,a,new A.aI(new A.ag(0,c,0,1/0),a1,a),a),new A.C(new A.D(r,0,r,0),q,a),new A.bL(B.bi,a,a,A.w(p,B.i,a,B.d,B.q,0,a,a),a)],s),B.t,B.aG,a),B.h,a,a,new A.x(a,a,new A.by(B.v,B.v,new A.a4(a0.f,1,B.x,-1),B.v),a,a,a,a,B.l),a,64,a,new A.D(d,16,d,6),B.fp,a,a,a)}}
+B.c.u(p,l)}return A.v(a,A.bY(B.E,A.a([new A.bL(B.aQ,a,a,new A.aI(new A.ag(0,c,0,1/0),a1,a),a),new A.C(new A.D(r,0,r,0),q,a),new A.bL(B.bi,a,a,A.w(p,B.i,a,B.d,B.q,0,a,a),a)],s),B.t,B.aG,a),B.h,a,a,new A.x(a,a,new A.by(B.v,B.v,new A.a4(a0.f,1,B.x,-1),B.v),a,a,a,a,B.l),a,56,a,new A.D(d,16,d,6),B.fp,a,a,a)}}
 A.b6A.prototype={
 $3(a,b,c){var s=null
-return A.ar(A.P(B.c5,this.a.r,s,s,25),s,s)},
+return A.ar(A.P(B.c5,this.a.r,s,s,22),s,s)},
 $S:151}
 A.b6B.prototype={
 $0(){return this.a.y.$1(this.b)},
@@ -171269,18 +171271,19 @@ else s=r<820?B.bV:B.e2
 return A.aic(this.a,s,22)},
 $S:1047}
 A.ND.prototype={
-B(a){var s,r,q,p,o,n=null
+B(a){var s,r,q,p,o,n,m=null
 A.Q(a)
 s=A.ae(a,B.ad,t.w).w.a.a
 r=s>=1600
 q=s>=900&&!r
 p=r||q
-o=r?58:14
-return A.iV(this.d.a,n,n,new A.w5(A.bV(!1,new A.aW(new A.c76(this),n),!0,B.V,!0,!0),this.f,p,o,n),!1)}}
+o=r?72:0
+n=r?58:14
+return A.iV(this.d.a,m,m,new A.w5(A.bV(!1,new A.aW(new A.c76(this),m),!0,B.V,!0,!0),this.f,p,o,n,m),!1)}}
 A.c76.prototype={
 $2(a,b){var s,r,q,p,o,n=null,m=b.b,l=A.cuf(A.ae(a,B.ad,t.w).w.a.a)
 if(m<520)s=14
-else s=m>=880?24:18
+else s=m>=880?20:18
 r=this.a
 q=r.d
 p=t.p
@@ -179798,32 +179801,33 @@ $3(a,b,c){var s=this
 return new A.dP($.h0().b,new A.bpP(s.a,b,s.b,s.c,s.d,s.e,s.f,s.r,s.w,s.x,s.y),null,null,t.Id)},
 $S:228}
 A.bpP.prototype={
-$3(a,a0,a1){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=this,c=null,b="More (User, Shift, Theme, End Session)"
-if(a0>0){s=a0===1?"":"s"
-r="Orders \xb7 "+a0+" KDS request"+s}else{s=d.b
-r=s>0?"Orders \xb7 "+s+" pending":"Orders"}q=A.a([B.aDa,new A.DV(B.io,B.dk,"Orders",r,d.b,a0),B.aD9],t.Y0)
-s=d.a
+$3(a0,a1,a2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c=this,b=null,a="More (User, Shift, Theme, End Session)"
+if(a1>0){s=a1===1?"":"s"
+r="Orders \xb7 "+a1+" KDS request"+s}else{s=c.b
+r=s>0?"Orders \xb7 "+s+" pending":"Orders"}q=A.a([B.aDa,new A.DV(B.io,B.dk,"Orders",r,c.b,a1),B.aD9],t.Y0)
+s=c.a
 p=new A.bpU(s)
-o=d.c
+o=c.c
 n=A.cuf(o)
-m=d.d
-l=d.e
+m=c.d
+l=c.e
 k=!l
-j=A.cGZ(d.f,m,k)
+j=A.cGZ(c.f,m,k)
 o=!k||o>=900
-i=l?58:14
-h=t.p
-g=A.a([],h)
-if(l){l=d.x
-g.push(A.cH7(l,s.a.c.b,!1,q,B.aOA,d.w,"More",b,new A.bpL(s,l),p,m,B.c.aO(d.r," \xb7 "),s.agl(l,d.y)))}l=A.a([],h)
-if(k){h=s.a.c
-f=B.c.aO(d.r," \xb7 ")
-e=d.x
-l.push(A.cH6(e,B.kk,h.b,s.k2,q,B.aOz,d.w,"More",b,new A.bpM(s,e),p,new A.bpN(s),"POS TERMINAL",m,f))}if(k)l.push(B.a4)
-l.push(A.I(new A.C(new A.D(n,0,n,0),j,c),1,c))
-g.push(A.I(A.w(l,B.G,c,B.d,B.e,0,c,c),1,c))
-g.push(A.bV(!0,A.v(c,s.ag8(d.x),B.h,c,c,new A.x(c,c,new A.by(new A.a4(d.z,1,B.x,-1),B.v,B.v,B.v),c,c,c,c,B.l),c,c,c,c,c,c,c,c),!0,B.V,!0,!1))
-return new A.w5(A.u(g,B.G,c,B.d,B.e,0,B.j),m,o,i,c)},
+i=l?72:0
+h=l?58:14
+g=t.p
+f=A.a([],g)
+if(l){l=c.x
+f.push(A.cH7(l,s.a.c.b,!1,q,B.aOA,c.w,"More",a,new A.bpL(s,l),p,m,B.c.aO(c.r," \xb7 "),s.agl(l,c.y)))}l=A.a([],g)
+if(k){g=s.a.c
+e=B.c.aO(c.r," \xb7 ")
+d=c.x
+l.push(A.cH6(d,B.kk,g.b,s.k2,q,B.aOz,c.w,"More",a,new A.bpM(s,d),p,new A.bpN(s),"POS TERMINAL",m,e))}if(k)l.push(B.a4)
+l.push(A.I(new A.C(new A.D(n,0,n,0),j,b),1,b))
+f.push(A.I(A.w(l,B.G,b,B.d,B.e,0,b,b),1,b))
+f.push(A.bV(!0,A.v(b,s.ag8(c.x),B.h,b,b,new A.x(b,b,new A.by(new A.a4(c.z,1,B.x,-1),B.v,B.v,B.v),b,b,b,b,B.l),b,b,b,b,b,b,b,b),!0,B.V,!0,!1))
+return new A.w5(A.u(f,B.G,b,B.d,B.e,0,B.j),m,o,i,h,b)},
 $S:1121}
 A.bpU.prototype={
 $1(a){var s=this.a
@@ -215264,26 +215268,29 @@ if(q.b&&p>=180)r.push(A.h1(s.d,new A.cfE(s,p,q.c,q.d,q.e),null))
 return A.bY(B.as,r,B.t,B.mC,null)},
 $S:233}
 A.cfE.prototype={
-$2(a0,a1){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=null,d=f.a,c=d.d,b=c.gbvP(),a=b.b
-if(!(a>4))return B.ae
-s=f.b
-r=B.f.Y(s*0.44,160,328)
+$2(a2,a3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=this,c=null,b=d.a,a=b.d,a0=a.gbvP(),a1=a0.b
+if(!(a1>4))return B.ae
+s=Math.max(0,d.b-b.a.f)
+if(s<140)return B.ae
+r=Math.min(338,Math.max(120,s*0.74))
 q=(s-r)/2
 p=q+r
 o=Math.max(1,r-34)
-n=q+o*(a>0?B.f.Y(b.a/a,0,1):0)
+n=q+o*(a1>0?B.f.Y(a0.a/a1,0,1):0)
 m=n+34
-a=d.e
-l=a||d.f||c.c
-k=l?1:0.88
-c=d.a.f
-j=Math.max(28,c*0.5+18)
-i=Math.max(0,c-j/2)
-s=d.f
-h=s?B.A2:B.ts
-if(f.c)g=B.Y
-else g=A.cW(0,0,l?140:240,0)
-return A.cX(0,A.cM(A.bG(B.cH,A.ho(A.fJ(e,e,e,A.cJi(s,e,a,f.d,f.e,c-i,m,n,p,q),B.aq),B.O,g,e,k),B.C,!1,e,e,e,e,e,e,e,e,e,e,e,e,new A.cfy(d),new A.cfz(d,q,p,n,m,o),new A.cfA(d),e,new A.cfB(d,b,o),e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,!1,B.a6),h,e,e,new A.cfC(d),new A.cfD(d),e,!0),e,e,e,i,0,j)},
+a1=b.e
+l=a1||b.f||a.c
+k=l?1:0.94
+a=b.a
+j=a.r
+i=Math.max(28,j*0.5+18)
+h=Math.max(0,j-i/2)
+a=a.f
+g=b.f
+f=g?B.A2:B.ts
+if(d.c)e=B.Y
+else e=A.cW(0,0,l?140:240,0)
+return A.cX(0,A.cM(A.bG(B.cH,A.ho(A.fJ(c,c,c,A.cJi(g,c,a1,d.d,d.e,j-h,m,n,p,q),B.aq),B.O,e,c,k),B.C,!1,c,c,c,c,c,c,c,c,c,c,c,c,new A.cfy(b),new A.cfz(b,q,p,n,m,o),new A.cfA(b),c,new A.cfB(b,a0,o),c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,!1,B.a6),f,c,c,new A.cfC(b),new A.cfD(b),c,!0),c,c,c,h,a,i)},
 $S:82}
 A.cfC.prototype={
 $1(a){var s=this.a
@@ -215607,7 +215614,7 @@ if(j)f=58-g
 else f=r?8.5:9.5
 p=b0-36
 e=Math.min(Math.max(24,p),120)
-d=B.f.Y(b0*0.44,e,Math.min(Math.max(e,p),328))
+d=B.f.Y(b0*0.44,e,Math.min(Math.max(e,p),338))
 c=(b0-d)/2
 b=c+d
 a=B.m.Y(34,20,Math.max(20,d*0.32))
@@ -215692,28 +215699,26 @@ A.ceX.prototype={
 $0(){return this.a.Q=!1},
 $S:0}
 A.avg.prototype={
-aP(a,b){var s,r,q,p,o,n,m,l=this,k=l.y,j=k||l.z,i=b.a,h=i-l.f,g=l.w
-if(g!=null){s=new A.ac(0,0,0+i,0+b.b)
+aP(a,b){var s,r,q,p,o,n,m,l,k=this,j=k.y,i=j||k.z,h=b.a,g=h-k.f,f=k.w
+if(f!=null){s=new A.ac(0,0,0+h,0+b.b)
 $.aE()
 r=A.bc()
-r.sdF(new A.f6(B.aQ,B.bi,B.bY,A.a([g.n(0),g.n(0.72),g.n(0.92)],t.W),B.amd,null).i0(0,s))
-a.ds(s,r)}i=l.c
-q=l.b
-if(i>q+4){if(j)p=l.x?0.26:0.22
-else p=l.x?0.18:0.16
+r.sdF(new A.f6(B.aQ,B.bi,B.bY,A.a([f.n(0),f.n(0.72),f.n(0.92)],t.W),B.amd,null).i0(0,s))
+a.ds(s,r)}h=k.c
+q=k.b
+if(h>q+4){p=i?0.4:0.26
+o=i?0.75:0.625
 $.aE()
-o=A.bc()
-o.r=l.r.n(p).gv(0)
-o.b=B.c7
-a.ds(new A.ac(h-0.75,q,h+0.75,i),o)}if(l.z)n=1
-else if(k)n=l.x?0.94:0.92
-else n=l.x?0.84:0.82
-m=l.r.n(n)
+n=A.bc()
+n.r=k.r.n(p).gv(0)
+n.b=B.c7
+a.ds(new A.ac(g-o,q,g+o,h),n)}m=k.z||j?1:0.94
+l=k.r.n(m)
 $.aE()
-k=A.bc()
-k.r=m.gv(0)
-k.b=B.c7
-a.ds(new A.ac(h-1.75,l.d,h+1.75,l.e),k)},
+j=A.bc()
+j.r=l.gv(0)
+j.b=B.c7
+a.ds(new A.ac(g-1.75,k.d,g+1.75,k.e),j)},
 e5(a){var s=this
 return a.b!==s.b||a.c!==s.c||a.d!==s.d||a.e!==s.e||a.f!==s.f||!a.r.p(0,s.r)||!J.j(a.w,s.w)||a.x!==s.x||a.y!==s.y||a.z!==s.z}}
 A.DU.prototype={
