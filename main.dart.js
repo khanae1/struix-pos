@@ -156319,9 +156319,10 @@ s=A.w(A.a([p,B.a3,A.v(B.E,A.P(n,q,k,k,h?16:17.5),B.h,B.w,k,k,k,o,k,k,k,k,k,s)],m
 o=A.a([A.hg(B.aN,a2.$1(r),B.bY)],m)
 if(a!=null){p=j.n(f?0.16:0.12)
 n=A.r(999)
-o.push(A.v(k,A.c(a,k,k,k,k,k,A.i6(j,10.5).kH(B.n),k,k,k),B.h,k,k,new A.x(p,k,k,n,k,k,k,B.m),k,k,k,k,B.qt,k,k,k))}p=A.aX(B.a0,o,B.aF,4,6)
-o=h?11:11.5
-return new A.zs(A.u(A.a([s,B.Q,p,B.a1,A.c(a1,k,1,B.z,k,k,A.f(k,k,l.a.d.e,k,k,k,k,k,k,k,k,o,k,k,k,k,k,!0,k,k,k,k,k,k,k,k),k,k,k)],m),B.p,k,B.d,B.e,0,B.j),new A.E(i,i,i,i),k)},
+o.push(A.v(k,A.c(a,k,k,k,k,k,A.i6(j,10.5).kH(B.n),k,k,k),B.h,k,k,new A.x(p,k,k,n,k,k,k,B.m),k,k,k,k,B.qt,k,k,k))}s=A.a([s,B.Q,A.aX(B.a0,o,B.aF,4,6)],m)
+p=l.a
+if(p.e>=480&&B.b.j(a1).length!==0)B.c.u(s,A.a([B.a1,A.c(a1,k,1,B.z,k,k,A.f(k,k,p.d.e,k,k,k,k,k,k,k,k,11.5,k,k,k,k,k,!0,k,k,k,k,k,k,k,k),k,k,k)],m))
+return new A.zs(A.u(s,B.p,k,B.d,B.e,0,B.j),new A.E(i,i,i,i),k)},
 a_Q(a,b,c,d,e,f,g){return this.afk(null,null,!1,a,b,c,d,e,f,g)}}
 A.biD.prototype={
 $0(){var s=this.a
@@ -156358,7 +156359,7 @@ l=m?"\u2197":"\u2198"
 k=B.f.W(Math.abs(f.e),1)
 m=m?B.K:B.D
 j=t.p
-i=A.a([p.afk(l+" "+k+"%",m,!0,B.qS,n.a,r,"TOTAL REVENUE",o,"Gross completed sales",new A.biM(p,o)),p.a_Q(B.du,q,r,"TRANSACTIONS",o,"Completed receipts",new A.biN(p,o)),p.a_Q(B.jf,q,r,"AVG. TRANSACTION",o,"Revenue per receipt",new A.biO(p)),p.a_Q(B.f5,q,r,"ITEMS SOLD",o,"Total units across all orders",new A.biP(p,o))],j)
+i=A.a([p.afk(l+" "+k+"%",m,!0,B.qS,n.a,r,"TOTAL REVENUE",o,"Gross completed sales",new A.biM(p,o)),p.a_Q(B.du,q,r,"TRANSACTIONS",o,"Completed receipts",new A.biN(p,o)),p.a_Q(B.jf,q,r,"AVG. TRANSACTION",o,"Revenue per receipt",new A.biO(p)),p.a_Q(B.f5,q,r,"ITEMS SOLD",o,"Units across all orders",new A.biP(p,o))],j)
 h=A.i5(p.aRi(r,o),200,e)
 g=A.i5(p.bju(r,o),250,e)
 o=A.a([new A.aW(new A.biQ(i),e),B.aC,A.i5(p.bel(r,o),140,e),B.aC],j)
@@ -168144,7 +168145,7 @@ else n=a>=0?B.K:B.L
 else n=a4.e
 m=g.fx&&g.fr>g.dy
 l=""+g.as
-m=m?"Across "+l+" menu items \xb7 "+B.f.P(g.dy)+"\u2013"+B.f.P(g.fr)+" range":"Across "+l+" active menu items"
+m=m?l+" items \xb7 "+B.f.P(g.dy)+"\u2013"+B.f.P(g.fr)+" range":l+" active items"
 p=g.a3z(a4,o,n,B.jf,c,"EXPECTED NEXT 7 DAYS",g.gb9R(),m,p)
 o=a2>0
 n=o?B.cH:B.lW
@@ -168157,8 +168158,8 @@ else if(B.c.bS(a1,new A.cat()))m="Short tmrw"
 else m=a2===0?"Healthy":"Low"
 if(g.dx>0)l=B.D
 else l=o?B.L:B.K
-if(a2===0)j="All tracked products above threshold."
-else j=B.c.bS(a1,new A.cau())?""+new A.aa(a1,new A.cav(),A.a_(a1).i("aa<1>")).gC(0)+" item(s) short for tomorrow's demand.":""+g.dx+" out of stock \xb7 "+g.db+" running low."
+if(a2===0)j="All stock healthy"
+else j=B.c.bS(a1,new A.cau())?""+new A.aa(a1,new A.cav(),A.a_(a1).i("aa<1>")).gC(0)+" short for tomorrow":""+g.dx+" out \xb7 "+g.db+" low"
 j=g.an4(a4,m,l,n,k,"STOCK ALERTS",new A.caw(g),o,j,A.q(a2))
 o=a1.length
 n=o===0
@@ -168173,7 +168174,7 @@ if(m[0])m="Quiet days"
 else{m=m[7]
 m=m>0?""+B.f.P(m)+" today":"Today & Post-Day"}}if(!n||q.a[0])c=B.L
 n=t.p
-i=A.a([e,p,j,g.a3z(a4,m,c,B.qW,l,"DAILY INSIGHT",new A.cax(g,a4),"Today live pace, post-day recaps, tomorrow prep & stock alerts.",o)],n)
+i=A.a([e,p,j,g.a3z(a4,m,c,B.qW,l,"DAILY INSIGHT",new A.cax(g,a4),"Live pace, recaps & prep",o)],n)
 h=g.aQj(a4)
 o=A.a([g.b5b(a4),B.Y,new A.aW(new A.cay(i),f),B.Y],n)
 if(a5)o.push(A.w(A.a([A.I(s,64,f),B.ct,A.I(r,36,f)],n),B.p,f,B.d,B.e,0,f,f))
@@ -171689,9 +171690,9 @@ s=e.n(l.w?0.16:0.1)
 r=A.r(999)
 q=i.a.f
 q.toString
-f.push(A.v(k,A.c(q,k,1,B.z,k,k,A.f(k,k,e,k,k,k,k,k,k,k,B.aI,j?9.5:10.2,k,k,B.n,k,k,!0,k,k,k,k,k,k,k,k),k,k,k),B.h,k,k,new A.x(s,k,k,r,k,k,k,B.m),k,k,k,k,B.qt,k,k,k))}f=A.aX(B.a0,f,B.aF,4,6)
-e=i.a.w
-m=A.u(A.a([h,new A.N(k,g,k,k),f,B.a1,A.c(e,k,1,B.z,k,k,A.f(k,k,d,k,k,k,k,k,k,k,k,j?11:11.8,k,k,k,k,1.3,!0,k,k,k,k,k,k,k,k),k,k,k)],c),B.p,k,B.d,B.e,0,B.j)
+f.push(A.v(k,A.c(q,k,1,B.z,k,k,A.f(k,k,e,k,k,k,k,k,k,k,B.aI,j?9.5:10.2,k,k,B.n,k,k,!0,k,k,k,k,k,k,k,k),k,k,k),B.h,k,k,new A.x(s,k,k,r,k,k,k,B.m),k,k,k,k,B.qt,k,k,k))}h=A.a([h,new A.N(k,g,k,k),A.aX(B.a0,f,B.aF,4,6)],c)
+if(!j&&B.b.j(i.a.w).length!==0)B.c.u(h,A.a([B.a1,A.c(i.a.w,k,1,B.z,k,k,A.f(k,k,d,k,k,k,k,k,k,k,k,11.5,k,k,k,k,1.3,!0,k,k,k,k,k,k,k,k),k,k,k)],c))
+m=A.u(h,B.p,k,B.d,B.e,0,B.j)
 h=j?14:18
 g=j?14:16
 i=i.a
@@ -193589,7 +193590,9 @@ p=s?18:21
 p=A.a([A.c(a0,l,2,B.z,l,l,A.f(l,l,a.w,l,l,l,l,l,k,l,B.aI,p,l,l,B.A,l,1.16,!0,l,l,l,l,l,l,l,l),l,l,l)],r)
 if(b!=null){o=j.n(a.a?0.18:0.11)
 n=A.r(999)
-p.push(A.v(l,A.c(b,l,l,l,l,l,A.f(l,l,j,l,l,l,l,l,k,l,B.aI,10.5,l,l,B.n,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),B.h,l,l,new A.x(o,l,l,n,l,l,l,B.m),l,l,l,l,B.EQ,l,l,l))}m=A.u(A.a([h,new A.N(l,q,l,l),A.aX(B.a0,p,B.aF,4,6),B.a1,A.c(g,l,2,B.z,l,l,A.f(l,l,i,l,l,l,l,l,k,l,l,11.5,l,l,l,l,1.3,!0,l,l,l,l,l,l,l,l),l,l,l)],r),B.p,l,B.d,B.e,0,B.j)
+p.push(A.v(l,A.c(b,l,l,l,l,l,A.f(l,l,j,l,l,l,l,l,k,l,B.aI,10.5,l,l,B.n,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),B.h,l,l,new A.x(o,l,l,n,l,l,l,B.m),l,l,l,l,B.EQ,l,l,l))}h=A.a([h,new A.N(l,q,l,l),A.aX(B.a0,p,B.aF,4,6)],r)
+if(!s&&B.b.j(g).length!==0)B.c.u(h,A.a([B.a1,A.c(g,l,1,B.z,l,l,A.f(l,l,i,l,l,l,l,l,k,l,l,11.5,l,l,l,l,1.3,!0,l,l,l,l,l,l,l,l),l,l,l)],r))
+m=A.u(h,B.p,l,B.d,B.e,0,B.j)
 h=s?13:18
 r=s?18:20
 return A.X6(m,new A.E(h,h,h,h),r)},
@@ -195077,8 +195080,8 @@ else s=o.b?B.K:B.L
 r=n.c0(n.ry)
 q=k?"\u2198 "+B.f.P(Math.abs(l))+"%":o.d
 if(k){m.toString
-p="vs "+n.c0(m)+" usual pace"}else{p=n.to
-p=p>0?"vs "+n.c0(p)+" prior week":"Trailing 7 days"}return n.Q8(o.c,q,s,B.jf,s,"7-DAY REVENUE",p,r)},
+p="vs "+n.c0(m)+" usual"}else{p=n.to
+p=p>0?"vs "+n.c0(p)+" prior 7d":"Trailing 7 days"}return n.Q8(o.c,q,s,B.jf,s,"7-DAY REVENUE",p,r)},
 $S:24}
 A.bQo.prototype={
 $1(a){var s,r,q,p,o,n,m,l,k,j,i,h,g=new A.au(Date.now(),0,!1)
@@ -195103,7 +195106,7 @@ $1(a){var s,r=this.a,q=r.k2,p=new A.bK(q,A.G(q).i("bK<2>")).d3(0,0,new A.bQl(),t
 q=p>0
 s=r.c0(q?r.ry/p:0)
 if(q){q=p===1?"":"s"
-q="Across "+p+" completed order"+q}else q="No completed orders in 7d"
+q=""+p+" completed order"+q}else q="No orders in 7d"
 return r.aVo(this.b,B.du,this.c,"7-DAY AVG TICKET",q,s)},
 $S:24}
 A.bQl.prototype={
@@ -196758,8 +196761,8 @@ s=i5.$1(j9)
 o=j2.length
 n=o===1?"":h7
 s=i7.$3$label$sub$value("TOTAL COMPANY REVENUE","Across "+o+" branch"+n,s)
-n=i7.$3$label$sub$value("TOTAL ORDERS","Completed transactions",""+j8)
-o=i7.$3$label$sub$value("AVG ORDER VALUE","Revenue per completed order","\u20b1"+B.f.W(i0,0))
+n=i7.$3$label$sub$value("TOTAL ORDERS","Completed orders",""+j8)
+o=i7.$3$label$sub$value("AVG ORDER VALUE","Per completed order","\u20b1"+B.f.W(i0,0))
 i2=i2?h6:i1.b
 if(i2==null)i2="\u2014"
 m=i3?B.f.W(i4,0)+"%":h6
@@ -197047,16 +197050,18 @@ $2$child$padding(a,b){return A.X6(a,b,22)},
 $1$child(a){return this.$2$child$padding(a,B.ar)},
 $S:1219}
 A.c2X.prototype={
-$5$badge$badgeColor$label$sub$value(a,b,c,d,e){var s,r,q,p,o=this,n=null,m=b==null?o.a:b,l=o.b<600,k=l?19:22,j=A.f(n,n,o.c,n,n,n,n,n,n,n,n,k,n,n,B.A,n,1.18,!0,n,n,n,n,n,n,n,n),i=B.b.t(e," ")?A.c(e,n,2,B.z,n,n,j,n,n,n):A.hg(B.aN,A.c(e,n,1,n,n,n,j,n,n,n),B.bY)
-k=l?14:18
-s=l?10:10.5
-r=l?0.6:0.9
+$5$badge$badgeColor$label$sub$value(a,b,c,d,e){var s,r,q,p,o=this,n=null,m=b==null?o.a:b,l=o.b,k=l<600,j=k?19:22,i=A.f(n,n,o.c,n,n,n,n,n,n,n,n,j,n,n,B.A,n,1.18,!0,n,n,n,n,n,n,n,n),h=B.b.t(e," ")?A.c(e,n,2,B.z,n,n,i,n,n,n):A.hg(B.aN,A.c(e,n,1,n,n,n,i,n,n,n),B.bY)
+j=k?14:18
+s=k?10:10.5
+r=k?0.6:0.9
 q=o.e
 r=A.c(c,n,2,B.z,n,n,A.f(n,n,q,n,n,n,n,n,n,n,n,s,n,n,B.n,n,1.25,!0,n,r,n,n,n,n,n,n),n,n,n)
 s=t.p
-p=A.a([i],s)
+p=A.a([h],s)
 if(a!=null)p.push(A.c(a,n,n,n,n,n,A.f(n,n,m,n,n,n,n,n,n,n,n,11,n,n,B.n,n,n,!0,n,n,n,n,n,n,n,n),n,n,n))
-return o.d.$2$child$padding(A.u(A.a([r,B.P,A.aX(B.a0,p,B.aF,2,6),B.a1,A.c(d,n,2,B.z,n,n,A.f(n,n,q,n,n,n,n,n,n,n,n,11.5,n,n,n,n,1.3,!0,n,n,n,n,n,n,n,n),n,n,n)],s),B.p,n,B.d,B.e,0,B.j),new A.E(k,k,k,k))},
+r=A.a([r,B.P,A.aX(B.a0,p,B.aF,2,6)],s)
+if(l>=460&&B.b.j(d).length!==0)B.c.u(r,A.a([B.a1,A.c(d,n,1,B.z,n,n,A.f(n,n,q,n,n,n,n,n,n,n,n,11.5,n,n,n,n,1.3,!0,n,n,n,n,n,n,n,n),n,n,n)],s))
+return o.d.$2$child$padding(A.u(r,B.p,n,B.d,B.e,0,B.j),new A.E(j,j,j,j))},
 $3$label$sub$value(a,b,c){return this.$5$badge$badgeColor$label$sub$value(null,null,a,b,c)},
 $S:1220}
 A.c2V.prototype={
