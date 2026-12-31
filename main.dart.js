@@ -174836,26 +174836,26 @@ $3(a,b,c){var s=this,r=s.b
 return A.fe(s.a.aQ1(s.c,s.r,r,s.e,s.d,s.f),r,!0)},
 $S:1080}
 A.btU.prototype={
-$1(a){var s,r,q,p,o=this,n=null,m=t.w,l=A.ac(a,B.a3,m).w.a.a<900,k=o.a,j=o.b,i=o.c,h=o.d,g=o.e,f=o.f,e=o.r,d=k.aPj(j,e,i,g,l,new A.btR(k,l,j,o.w,o.x,i,h,g,f,e),h,f),c=k.a.y
-m=A.ac(a,B.a3,m).w
-s=c&&m.a.a>=920
+$1(a){var s,r,q,p,o,n=this,m=null,l=n.a,k=l.a.Q==null||A.ac(a,B.a3,t.w).w.a.a<900,j=n.b,i=n.c,h=n.d,g=n.e,f=n.f,e=n.r,d=l.aPj(j,e,i,g,k,new A.btR(l,k,j,n.w,n.x,i,h,g,f,e),h,f),c=l.a.y
+f=A.ac(a,B.a3,t.w).w
+s=c&&f.a.a>=920
 r=c&&!s?92:20
 q=A.S(a).ax.a===B.H?B.aB:B.aC
-m=A.h8(0,d)
-j=s?n:16
-i=s?24:16
-h=s?B.ho:B.bZ
-g=k.fP$.length!==0&&!k.e
-f=t.p
-i=A.a([m,A.cV(r,A.bW(!0,new A.bx(h,n,n,new A.a0n(g,k.guy(),k.gIZ(),e,new A.btS(k),n),n),!0,B.U,!0,!1),n,n,j,i,n,n)],f)
-if(k.e){m=q.c.m(0.88)
-j=q.dL(22)
-h=A.v(n,B.adh,B.h,n,n,new A.x(B.M.m(0.14),n,n,n,n,n,n,B.a2),n,52,n,n,n,n,n,52)
-g=q.w
-e=A.c("Branch is Closed Today",n,n,n,n,n,A.f(n,n,g,n,n,n,n,n,n,n,n,18,n,n,B.A,n,n,!0,n,n,n,n,n,n,n,n),B.R,n,n)
-p=k.f
-p=p.length!==0?"Ordering is paused today ("+p+"). Reopen today in Admin Settings \u2192 Operating Calendar to resume taking orders.":"Ordering is paused because today is marked Closed in the Operating Calendar. Reopen today in Admin Settings to resume taking orders."
-i.push(A.h8(0,A.v(B.E,new A.aI(B.ee,A.v(n,A.t(A.a([h,B.W,e,B.Q,A.c(p,n,n,n,n,n,A.f(n,n,q.x,n,n,n,n,n,n,n,n,13,n,n,n,n,1.45,!0,n,n,n,n,n,n,n,n),B.R,n,n),B.aM,A.fP(B.adg,B.aMk,new A.btT(k),A.e6(n,n,n,n,n,n,n,n,n,g,n,n,B.qt,n,B.aL,new A.a4(q.f,1,B.x,-1),n,n,n,n))],f),B.i,n,B.d,B.q,0,B.j),B.h,n,n,j,n,n,n,n,B.bQ,n,n,n),n),B.h,m,n,n,n,n,n,n,B.a7c,n,n,n)))}return A.bO(B.ar,i,B.t,B.aw,n)},
+j=A.h8(0,d)
+i=s?m:16
+h=s?24:16
+g=s?B.ho:B.bZ
+f=l.fP$.length!==0&&!l.e
+p=t.p
+h=A.a([j,A.cV(r,A.bW(!0,new A.bx(g,m,m,new A.a0n(f,l.guy(),l.gIZ(),e,new A.btS(l),m),m),!0,B.U,!0,!1),m,m,i,h,m,m)],p)
+if(l.e){j=q.c.m(0.88)
+i=q.dL(22)
+g=A.v(m,B.adh,B.h,m,m,new A.x(B.M.m(0.14),m,m,m,m,m,m,B.a2),m,52,m,m,m,m,m,52)
+f=q.w
+e=A.c("Branch is Closed Today",m,m,m,m,m,A.f(m,m,f,m,m,m,m,m,m,m,m,18,m,m,B.A,m,m,!0,m,m,m,m,m,m,m,m),B.R,m,m)
+o=l.f
+o=o.length!==0?"Ordering is paused today ("+o+"). Reopen today in Admin Settings \u2192 Operating Calendar to resume taking orders.":"Ordering is paused because today is marked Closed in the Operating Calendar. Reopen today in Admin Settings to resume taking orders."
+h.push(A.h8(0,A.v(B.E,new A.aI(B.ee,A.v(m,A.t(A.a([g,B.W,e,B.Q,A.c(o,m,m,m,m,m,A.f(m,m,q.x,m,m,m,m,m,m,m,m,13,m,m,m,m,1.45,!0,m,m,m,m,m,m,m,m),B.R,m,m),B.aM,A.fP(B.adg,B.aMk,new A.btT(l),A.e6(m,m,m,m,m,m,m,m,m,f,m,m,B.qt,m,B.aL,new A.a4(q.f,1,B.x,-1),m,m,m,m))],p),B.i,m,B.d,B.q,0,B.j),B.h,m,m,i,m,m,m,m,B.bQ,m,m,m),m),B.h,j,m,m,m,m,m,m,B.a7c,m,m,m)))}return A.bO(B.ar,h,B.t,B.aw,m)},
 $S:1081}
 A.btR.prototype={
 $1(a){var s,r,q,p=this,o=null,n=p.a,m=p.c,l=p.r,k=p.w,j=p.x,i=p.y
